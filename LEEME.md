@@ -50,6 +50,7 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a21_preparar_sensibilidad.py` + `a21_sensibilidad_wsl.sh` | pruebas de sensibilidad: *STIM1* sin alpaca (CmC, M2a_rel, RELAX); *WEE2* con RELAX Bovidae frente a los demás rumiantes y aBSREL en Bovidae | `piloto_seleccion/sensibilidad/` |
 | `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
 | `a23_preparar_ramasitio.py` + `a23_ramasitio_wsl.sh` | modelo A de rama-sitio de codeml en la troncal de Bovidae de *WEE2* (comprobación de aBSREL) | `piloto_seleccion/sensibilidad/codeml/WEE2_ramasitio/` |
+| `a24_camelidos_genoma.py` + `a24_camelidos_wsl.sh` | contraste de las 147 secuencias de camélidos con su genoma: locus RefSeq (miniprot y encadenado) para las 83 XP_, blastn y encadenado sobre el ensamblaje para las 64 reconstrucciones; corrección de la matriz del curso | `locus_camelidos/`, `seleccion/correcciones_camelidos.csv` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -381,7 +382,8 @@ de divergencia en el mismo marco, que se conservaron, y no afectan a camélidos 
   La pregunta adecuada es otra: Bovidae como grupo de prueba frente a los demás rumiantes.
 
 **Límites.**
-- Las secuencias de camélidos vienen del OE1 y en este bloque no se contrastaron con su genoma (sección 3).
+- Las secuencias de camélidos vienen del OE1 y en este bloque no se contrastaron con su genoma (sección 3). Hecho
+  después (sección 7): las de *STIM1* y *WEE2* coinciden con su genoma en los 7 camélidos.
 - Los aportes por sitio no se reoptimizan: sirven para ordenar sitios y estimar la dependencia, no como prueba nueva.
 
 **Pruebas de sensibilidad propuestas** (lanzadas después; resultados en la sección 6d):
@@ -457,8 +459,76 @@ ni cambios múltiples.
 k = 0.46 frente a los demás rumiantes). Ni los camélidos ni una rama concreta de Bovidae muestran selección
 positiva que resista las comprobaciones.
 
+## 7. Contraste de las secuencias de camélidos con su genoma (13 de diciembre de 2026)
+
+Las 147 secuencias de camélidos (7 especies × 21 genes) venían de `rehacer/final` del OE1 sin el contraste de la
+sección 3. Guiones `a24_camelidos_genoma.py` (pasos `descargar`, `preparar`, `regiones`, `leer` y `corregir`) y
+`a24_camelidos_wsl.sh`; salidas en `locus_camelidos/` (`contraste_camelidos.csv`, `diferencias_camelidos.csv`) y
+`seleccion/correcciones_camelidos.csv`. Unos 2 min de máquina.
+
+**Procedencia** (`tablas/OE1_procedencia_294.csv` del OE1, solo lectura). El cuadre es 83 + 64 = 147:
+- **83 de RefSeq (XP_)**: *C. ferus* 21, *C. bactrianus* 20, *C. dromedarius* 21 y *V. pacos* 21. Seis llevan un exón
+  restituido por el OE1 y una (*PLCZ1* de *V. pacos*) un reinicio N-terminal.
+  - *STIMATE* de *C. dromedarius* es `XP_010983437.2` (LOC105093287). Se añadió en el paso 8 del OE1 y no figura en
+    `seleccion_final_isoformas.csv`: por eso esa tabla tiene 20 XP_ del dromedario.
+- **64 reconstrucciones propias**: las 63 de *V. vicugna*, *L. guanicoe* y *L. glama* (sus ensamblajes no tienen
+  anotación) y *WBP2NL* de *C. bactrianus*. En esta última, el único modelo RefSeq lleva un exón 7 espurio con un
+  codón de parada (paso 9 del OE1).
+
+**Método.**
+- **XP_**: el locus del gen se pide a NCBI Datasets por la accesión de la proteína. Los 83 están anotados en un solo
+  ensamblaje por especie: GCF_009834535.1 (*C. ferus*), GCF_048773025.1 (*C. bactrianus*), GCF_036321535.1
+  (*C. dromedarius*) y GCF_048564905.1 (*V. pacos*). Después, miniprot y encadenado exacto del CDS del OE1, como en
+  a05.
+- ***WBP2NL* de *C. bactrianus***: el locus de NCBI acaba en el exón espurio, así que se usa el del OE1 (gen ± 5 kb,
+  NC_133550.1).
+- **Lamini**: blastn del CDS contra el ensamblaje (bases BLAST del OE1). Se toma el bloque colineal con identidad
+  ≥ 95 % que más CDS cubre, se extrae con ±10 kb del `.fna.gz` y se encadena el CDS sobre él.
+  - El filtro del 95 % es necesario: en *CDK1* de vicuña, los primeros aciertos son una retrocopia sin intrones al
+    91 % (scaffold35); el gen está en el scaffold250.
+  - En *L. glama* se prueban los dos ensamblajes, porque el OE1 usó uno u otro según el gen. 16 reconstrucciones
+    coinciden con Fan 2020; las otras 5 (*ACTL9*, *FBXO43*, *MARCKS*, *ORAI1* y *STIM1*), con el ensamblaje
+    cromosómico (HiC).
+
+**Resultado: 141 de 147 coinciden base a base.**
+- **Las 64 reconstrucciones coinciden con su ensamblaje**, y también las 21 de *C. bactrianus* y las 21 de *V. pacos*.
+  Que coincidan es en parte circular: las reconstrucciones salen de esos mismos ensamblajes. Lo que se comprueba es
+  que el CDS se encadena sin diferencias, con empalmes y en el bloque ortólogo, no en una retrocopia.
+- *CALM1* (7 taxones) y *FBXO43* de *C. ferus* encadenan sin diferencias, pero con una cobertura de 0.995-0.999. El
+  primer exón codificante de *CALM1* es solo «ATG», y el encadenado lo resuelve como microexón sin contarlo en la
+  cobertura (sección 3, punto 5).
+- **Las 6 que difieren (7 sitios) son todas de *Camelus*.** miniprot marca los mismos cambios de marco.
+
+| Gen | Taxón | Diferencia frente al genoma | Causa | Corrección en el curso |
+|---|---|---|---|---|
+| *CCNB1* | *C. ferus* | el genoma tiene 1 nt más (codón 31) | XP_ con «frameshifts :: corrected 1 indel» en RefSeq | codones 30-32 enmascarados |
+| *PLK1* | *C. ferus* | 1 nt más (codón 596) | ídem, 1 indel | codones 595-597 enmascarados |
+| *ATP2A2* | *C. ferus* | 1 nt más en los codones 631 y 743 | ídem, «corrected 2 indels» | codones 630-632 y 742-744 enmascarados |
+| *WBP2NL* | *C. ferus* | 1 nt más (G, codón 280) dentro del tramo restituido por el OE1 | el tramo del OE1 se salta una base del genoma; el genoma del dromedario no la tiene | codones 279-281 enmascarados |
+| *PLCZ1* | *C. ferus* y *C. dromedarius* | el genoma tiene un codón GTA (Val360) que el CDS no tiene | la restitución del OE1 tomó el GT de GTA por un donante de empalme | GTA instalado desde el genoma |
+
+- **Los tres XP_ de *C. ferus*** son la misma clase que los 7 modelos de la sección 3, punto 4. El ensamblaje de
+  *C. ferus* (2019) tiene indels de una base que RefSeq compensa en el modelo. **En *CCNB1* la compensación deja un
+  residuo falso:** *C. ferus* tiene A31 y los otros 6 camélidos tienen T31 (ACT). En *PLK1* y *ATP2A2*, el residuo de
+  *C. ferus* es el mismo que el de los demás camélidos.
+- ***PLCZ1***: los otros 5 camélidos tienen V en esa columna (*C. bactrianus* por su propio XP_), y *C. ferus* y
+  *C. dromedarius* tenían un hueco. Con el codón del genoma, el CDS corregido se encadena sin diferencias.
+- **Aplicación.** El enmascarado y el codón instalado ocupan columnas que ya existían. Por eso se parchearon `final/`,
+  `alineamientos/in/`, `prot.aln` y los filtrados (también los `sin_enmascarar` de *WBP2NL*) sin realinear. Al
+  repetir el hilado y el filtro de a09 sobre lo parcheado salen los mismos filtrados, y el filtro conserva las mismas
+  columnas (17 380 codones). En la matriz del curso hay ahora 42 codones enmascarados (27 + 15) y 2 instalados.
+- **Efecto en lo ya corrido.** Los árboles y la selección (secciones 5-6d) se hicieron con la matriz anterior y no se
+  repiten.
+  - *STIM1* y *WEE2* no cambian: sus 7 camélidos coinciden con el genoma.
+  - En *ATP2A2* (CmC, q = 0.016) y *PLK1*, el enmascarado no quita ninguna diferencia de aminoácido.
+  - En *CCNB1* (sin señal) se quita una sustitución falsa en la rama terminal de *C. ferus*.
+  - En *PLCZ1* (sin señal), las dos V nuevas son las de los demás camélidos.
+- **OE1 (no se toca; queda para que el usuario decida).** El OE1 tiene los mismos defectos: la Val360 ausente en
+  *PLCZ1* de *C. ferus* y *C. dromedarius*, la base saltada en *WBP2NL* de *C. ferus* y los tres modelos compensados de
+  *C. ferus* (el A31 de *CCNB1* es un residuo falso).
+
 ## Entornos
 
-MAFFT 7.526 (`~/micromamba/envs/anotacion`), miniprot 0.18-r281 (`envs/camelidos`), ASTER 1.25 (`envs/aster`), IQ-TREE 3.1.4, PAML 4.10.10 y HyPhy 2.5.103
+MAFFT 7.526 y blastn 2.16.0 (`~/micromamba/envs/anotacion`), miniprot 0.18-r281 (`envs/camelidos`), ASTER 1.25 (`envs/aster`), IQ-TREE 3.1.4, PAML 4.10.10 y HyPhy 2.5.103
 (`bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux`), Python 3.14 de Windows sin dependencias externas. WSL se llama
 con `MSYS_NO_PATHCONV=1 wsl -e bash -lc '...'`.

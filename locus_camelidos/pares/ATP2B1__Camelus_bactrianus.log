@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.018*0.24] read 115599 bases in 1 contigs
+[M::mp_idx_build@0.021*0.21] 904 blocks
+[M::mp_idx_build@0.027*0.27] collected syncmers
+[M::mp_idx_build@0.246*0.90] 45052 kmer-block pairs
+[M::mp_idx_print_stat] 42490 distinct k-mers; mean occ of infrequent k-mers: 1.06; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.276*0.85] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ATP2B1__Camelus_bactrianus.locus.fna ATP2B1__Camelus_bactrianus.q.faa
+[M::main] Real time: 0.308 sec; CPU: 0.241 sec; Peak RSS: 0.066 GB

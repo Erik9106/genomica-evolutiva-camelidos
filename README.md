@@ -15,11 +15,12 @@ El registro del piloto de selección está en
 
 | Carpeta | Contenido |
 |---|---|
-| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a18`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
+| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a24`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
 | `datos_ncbi/` | Descarga de NCBI Datasets (API REST v2): ortólogos, tabla de genes y paquete con proteína, CDS y locus |
 | `base/` | Los 19 taxones de partida (14 del proyecto previo, con *Bos taurus* corregida contra su genoma, y 5 bóvidos) |
 | `seleccion/` | Elección de isoforma, procedencia de cada secuencia y correcciones hechas desde el genoma |
 | `locus/` | Contraste de cada secuencia con el locus de su propio genoma (miniprot y encadenado exacto del CDS) |
+| `locus_camelidos/` | Contraste de las 147 secuencias de camélidos (del proyecto previo) con su genoma |
 | `reconstruccion/` | Genes reconstruidos desde el genoma cuando la anotación no los tenía o estaban mal |
 | `final/` | Matriz final: proteína y CDS de 21 genes × 33 taxones |
 | `alineamientos/` | MAFFT L-INS-i, hilado de codones, filtro de ocupación y control de tramos aberrantes y de marco |
@@ -43,12 +44,21 @@ El registro del piloto de selección está en
    - codeml: M0, modelo de rama con las troncales de Camelidae y Bovidae, modelo C de clados frente a M2a_rel, y
      sensibilidad a la topología.
    - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
+8. **Contraste de los camélidos con su genoma** (`a24`). Las 147 secuencias de camélidos vienen del proyecto previo:
+   83 modelos RefSeq contra su locus y 64 reconstrucciones contra su ensamblaje (blastn y encadenado exacto).
 
 ## Resultados principales hasta ahora
 
 - **El contraste con el genoma importa.** 7 de 12 secuencias `NP_` de *Sus scrofa* llevan bases que no están en
   su ensamblaje nuevo (GCF_054392235.1), y 7 de los 8 residuos afectados no los tiene ningún otro taxón. Es el
   mismo patrón de error de cDNA antiguo que se encontró en *Bos taurus*.
+- **Camélidos frente a su genoma** (`a24`, `LEEME.md` sección 7): 141 de 147 secuencias coinciden base a base.
+  - Difieren 6, todas de *Camelus*. Tres son modelos de *C. ferus* que RefSeq compensó por indels de su ensamblaje:
+    se enmascaran los codones, y en *CCNB1* eso quita un residuo falso (A31).
+  - Las otras tres vienen de dos exones restituidos en el proyecto previo. En *PLCZ1* de *C. ferus* y
+    *C. dromedarius* faltaba un codón del genoma (Val360), que se instala; en *WBP2NL* de *C. ferus* se enmascara una
+    base saltada.
+  - *STIM1* y *WEE2* no cambian, y la selección no se repite.
 - **El árbol de especies dentro de Cetartiodactyla es idéntico** con los cinco métodos: concatenado, concatenado
   sin ITPR y las tres variantes de ASTRAL. Solo cambia la posición de *Myotis*, que está en la zona anómala de
   Laurasiatheria y no afecta a las ramas que se prueban.

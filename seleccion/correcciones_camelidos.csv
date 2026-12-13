@@ -1,0 +1,8 @@
+gen,taxon,proteina_OE1,accion,codones / cambio
+ATP2A2,Camelus_ferus,XP_032327499.1,enmascarar,630 631 632
+ATP2A2,Camelus_ferus,XP_032327499.1,enmascarar,742 743 744
+CCNB1,Camelus_ferus,XP_006185246.1,enmascarar,30 31 32
+PLCZ1,Camelus_dromedarius,XP_010987151.2,instalar genoma,"+V360 (GTA, columna 411 de prot.aln)"
+PLCZ1,Camelus_ferus,XP_032329023.1,instalar genoma,"+V360 (GTA, columna 411 de prot.aln)"
+PLK1,Camelus_ferus,XP_032316761.1,enmascarar,595 596 597
+WBP2NL,Camelus_ferus,XP_006174788.2,enmascarar,279 280 281

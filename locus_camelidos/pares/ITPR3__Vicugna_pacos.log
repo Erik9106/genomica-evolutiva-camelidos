@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.009*0.33] read 64297 bases in 1 contigs
+[M::mp_idx_build@0.010*0.31] 504 blocks
+[M::mp_idx_build@0.013*0.41] collected syncmers
+[M::mp_idx_build@0.106*0.92] 42056 kmer-block pairs
+[M::mp_idx_print_stat] 40524 distinct k-mers; mean occ of infrequent k-mers: 1.04; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.128*0.88] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ITPR3__Vicugna_pacos.locus.fna ITPR3__Vicugna_pacos.q.faa
+[M::main] Real time: 0.154 sec; CPU: 0.124 sec; Peak RSS: 0.067 GB

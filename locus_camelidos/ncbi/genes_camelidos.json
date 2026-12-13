@@ -1,0 +1,1164 @@
+{
+ "XP_006180847.2": {
+  "gene_id": "102523914",
+  "simbolo": "ACTL7A",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045699.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032327499.1": {
+  "gene_id": "102506121",
+  "simbolo": "ATP2A2",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045727.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032338392.1": {
+  "gene_id": "102512690",
+  "simbolo": "CALM1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045701.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032349536.1": {
+  "gene_id": "102514915",
+  "simbolo": "ATP2B1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045707.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072829350.1": {
+  "gene_id": "102525650",
+  "simbolo": "ATP2B1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132998.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006208256.1": {
+  "gene_id": "102539425",
+  "simbolo": "CALM1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132992.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074231412.1": {
+  "gene_id": "105067005",
+  "simbolo": "ATP2B1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133550.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010966987.1": {
+  "gene_id": "105079857",
+  "simbolo": "CALM1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133544.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031318899.1": {
+  "gene_id": "105094859",
+  "simbolo": "ATP2B1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087446.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010986526.2": {
+  "gene_id": "105096001",
+  "simbolo": "CALM1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087440.1"
+    ]
+   ]
+  ]
+ },
+ "XP_064337304.1": {
+  "gene_id": "105102497",
+  "simbolo": "ATP2A2",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087466.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032322201.1": {
+  "gene_id": "102523414",
+  "simbolo": "ACTL9",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045717.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006204921.1": {
+  "gene_id": "102537306",
+  "simbolo": "ATP2A2",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133018.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074212041.1": {
+  "gene_id": "105080703",
+  "simbolo": "ATP2A2",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133570.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010977009.2": {
+  "gene_id": "105087926",
+  "simbolo": "ACTL7A",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087445.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006213441.2": {
+  "gene_id": "102534129",
+  "simbolo": "ACTL7A",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132990.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006220222.3": {
+  "gene_id": "102538355",
+  "simbolo": "ACTL9",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133008.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010965147.2": {
+  "gene_id": "105078308",
+  "simbolo": "ACTL9",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133560.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010968402.1": {
+  "gene_id": "105080975",
+  "simbolo": "ACTL7A",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133542.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010976578.1": {
+  "gene_id": "105087589",
+  "simbolo": "ACTL9",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087462.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006182415.1": {
+  "gene_id": "102511381",
+  "simbolo": "CDK1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045706.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006185246.1": {
+  "gene_id": "102522147",
+  "simbolo": "CCNB1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045698.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032349945.1": {
+  "gene_id": "102509070",
+  "simbolo": "CDC20",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045708.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006192876.1": {
+  "gene_id": "102515138",
+  "simbolo": "FBXO43",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045720.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032326046.1": {
+  "gene_id": "102522167",
+  "simbolo": "CAMK2G",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045724.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006209161.1": {
+  "gene_id": "102525632",
+  "simbolo": "CDK1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132997.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072805645.1": {
+  "gene_id": "102537327",
+  "simbolo": "FBXO43",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133011.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031539986.1": {
+  "gene_id": "102539307",
+  "simbolo": "CDC20",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132999.1"
+    ]
+   ]
+  ]
+ },
+ "XP_045373162.2": {
+  "gene_id": "105069614",
+  "simbolo": "FBXO43",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133563.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010956239.1": {
+  "gene_id": "105071301",
+  "simbolo": "CDK1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133549.1"
+    ]
+   ]
+  ]
+ },
+ "XP_045376159.1": {
+  "gene_id": "105072716",
+  "simbolo": "CDC20",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133551.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010973245.3": {
+  "gene_id": "105084760",
+  "simbolo": "CCNB1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087438.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031295146.1": {
+  "gene_id": "105090571",
+  "simbolo": "FBXO43",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087455.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031320841.1": {
+  "gene_id": "105090909",
+  "simbolo": "CDC20",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087449.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010984076.1": {
+  "gene_id": "105093852",
+  "simbolo": "CDK1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087443.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006197606.1": {
+  "gene_id": "102533213",
+  "simbolo": "CCNB1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132989.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072827385.1": {
+  "gene_id": "102541361",
+  "simbolo": "CAMK2G",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132997.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010947653.2": {
+  "gene_id": "105064414",
+  "simbolo": "CCNB1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133541.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074230349.1": {
+  "gene_id": "105075360",
+  "simbolo": "CAMK2G",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133549.1"
+    ]
+   ]
+  ]
+ },
+ "XP_064344108.1": {
+  "gene_id": "105092453",
+  "simbolo": "CAMK2G",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087443.1"
+    ]
+   ]
+  ]
+ },
+ "XP_014415561.2": {
+  "gene_id": "102521814",
+  "simbolo": "ITPR1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045712.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031312049.2": {
+  "gene_id": "105099220",
+  "simbolo": "MARCKS",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087441.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032340623.1": {
+  "gene_id": "116665339",
+  "simbolo": "MARCKS",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045703.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074224570.1": {
+  "gene_id": "123619754",
+  "simbolo": "MARCKS",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133546.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072821868.1": {
+  "gene_id": "140697699",
+  "simbolo": "MARCKS",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132994.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032327298.1": {
+  "gene_id": "102503461",
+  "simbolo": "ORAI1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045727.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032328804.1": {
+  "gene_id": "102517295",
+  "simbolo": "ITPR2",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045729.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032318731.1": {
+  "gene_id": "102524078",
+  "simbolo": "ITPR3",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045715.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006202170.1": {
+  "gene_id": "102527986",
+  "simbolo": "ITPR3",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133006.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072810874.1": {
+  "gene_id": "102529461",
+  "simbolo": "ITPR2",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133020.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072797852.1": {
+  "gene_id": "102535688",
+  "simbolo": "ITPR1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133003.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074214020.1": {
+  "gene_id": "105062304",
+  "simbolo": "ITPR2",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133572.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074204604.1": {
+  "gene_id": "105064212",
+  "simbolo": "ITPR3",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133558.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074200535.1": {
+  "gene_id": "105074761",
+  "simbolo": "ITPR1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133555.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031326636.1": {
+  "gene_id": "105093156",
+  "simbolo": "ITPR1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087452.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010992831.2": {
+  "gene_id": "105101373",
+  "simbolo": "ITPR3",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087454.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031299770.1": {
+  "gene_id": "105102013",
+  "simbolo": "ITPR2",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087460.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006209577.3": {
+  "gene_id": "102534427",
+  "simbolo": "LOC102534427",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133018.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010967970.2": {
+  "gene_id": "105080629",
+  "simbolo": "LOC105080629",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133570.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010994191.2": {
+  "gene_id": "105102512",
+  "simbolo": "LOC105102512",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087466.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032316761.1": {
+  "gene_id": "102512097",
+  "simbolo": "PLK1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045713.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032329023.1": {
+  "gene_id": "102506863",
+  "simbolo": "PLCZ1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045729.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006181710.1": {
+  "gene_id": "102514066",
+  "simbolo": "STIM1",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045705.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006201270.1": {
+  "gene_id": "102525910",
+  "simbolo": "PLK1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133004.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072810296.1": {
+  "gene_id": "102527359",
+  "simbolo": "PLCZ1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133020.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006203463.2": {
+  "gene_id": "102540212",
+  "simbolo": "STIM1",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132996.1"
+    ]
+   ]
+  ]
+ },
+ "XP_045366338.1": {
+  "gene_id": "105062270",
+  "simbolo": "PLCZ1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133572.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010945749.2": {
+  "gene_id": "105063014",
+  "simbolo": "WEE2",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133545.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010959310.1": {
+  "gene_id": "105073670",
+  "simbolo": "PLK1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133556.1"
+    ]
+   ]
+  ]
+ },
+ "XP_074228614.1": {
+  "gene_id": "105083268",
+  "simbolo": "STIM1",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133548.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010985231.2": {
+  "gene_id": "105094832",
+  "simbolo": "PLK1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087459.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010987151.2": {
+  "gene_id": "105096497",
+  "simbolo": "PLCZ1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087460.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010987190.1": {
+  "gene_id": "105096529",
+  "simbolo": "STIM1",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087447.1"
+    ]
+   ]
+  ]
+ },
+ "XP_032314225.1": {
+  "gene_id": "102513852",
+  "simbolo": "STIMATE",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045712.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006174788.2": {
+  "gene_id": "102520635",
+  "simbolo": "WBP2NL",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045707.1"
+    ]
+   ]
+  ]
+ },
+ "XP_031542289.2": {
+  "gene_id": "102528396",
+  "simbolo": "STIMATE",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_133003.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072829717.1": {
+  "gene_id": "102533422",
+  "simbolo": "WBP2NL",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132998.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010967355.3": {
+  "gene_id": "105080164",
+  "simbolo": "STIMATE",
+  "taxon": "Camelus bactrianus",
+  "anotaciones": [
+   [
+    "GCF_048773025.1",
+    "GCF_048773025.1-RS_2025_06",
+    [
+     "NC_133555.1"
+    ]
+   ]
+  ]
+ },
+ "XP_064347363.1": {
+  "gene_id": "105091984",
+  "simbolo": "WBP2NL",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087446.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010983437.2": {
+  "gene_id": "105093287",
+  "simbolo": "LOC105093287",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087452.1"
+    ]
+   ]
+  ]
+ },
+ "XP_006185420.2": {
+  "gene_id": "102503919",
+  "simbolo": "WEE2",
+  "taxon": "Camelus ferus",
+  "anotaciones": [
+   [
+    "GCF_009834535.1",
+    "NCBI Camelus ferus Annotation Release 102",
+    [
+     "NC_045702.1"
+    ]
+   ]
+  ]
+ },
+ "XP_072821494.1": {
+  "gene_id": "102529869",
+  "simbolo": "WEE2",
+  "taxon": "Vicugna pacos",
+  "anotaciones": [
+   [
+    "GCF_048564905.1",
+    "GCF_048564905.1-RS_2025_04",
+    [
+     "NC_132993.1"
+    ]
+   ]
+  ]
+ },
+ "XP_010988149.3": {
+  "gene_id": "105097323",
+  "simbolo": "WEE2",
+  "taxon": "Camelus dromedarius",
+  "anotaciones": [
+   [
+    "GCF_036321535.1",
+    "GCF_036321535.1-RS_2024_04",
+    [
+     "NC_087442.1"
+    ]
+   ]
+  ]
+ }
+}

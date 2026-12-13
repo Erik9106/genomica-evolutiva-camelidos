@@ -1,6 +1,8 @@
 # Copia descomprimida de datos_ncbi/paquete.zip (38 MB): se regenera con
 #   unzip datos_ncbi/paquete.zip -d datos_ncbi
 datos_ncbi/ncbi_dataset/
+# Lo mismo para el paquete de los camelidos (a24): unzip locus_camelidos/ncbi/paquete.zip -d locus_camelidos/ncbi
+locus_camelidos/ncbi/ncbi_dataset/
 
 # Puntos de control binarios de IQ-TREE (se rehacen al relanzar)
 *.ckp.gz

@@ -1,0 +1,8 @@
+gen,taxon,origen,secuencia_genomica,tipo,nt_cds,cds,locus,efecto
+ATP2A2,Camelus_ferus,XP_032327499.1,NC_045727.1:3240581-3293435,exon,1891,,T,indel -1 nt en el CDS @codon631 (cambio de marco)
+ATP2A2,Camelus_ferus,XP_032327499.1,NC_045727.1:3240581-3293435,exon,2227,,C,indel -1 nt en el CDS @codon743 (cambio de marco)
+CCNB1,Camelus_ferus,XP_006185246.1,NC_045698.1:46390805-46397618,exon,91,,A,indel -1 nt en el CDS @codon31 (cambio de marco)
+PLCZ1,Camelus_dromedarius,XP_010987151.2,NC_087460.1:c11640908-11604973,exon,1078,,GTA,indel -3 nt en el CDS @codon360
+PLCZ1,Camelus_ferus,XP_032329023.1,NC_045729.1:9846499-9882491,exon,1078,,GTA,indel -3 nt en el CDS @codon360
+PLK1,Camelus_ferus,XP_032316761.1,NC_045713.1:c30888890-30867895,exon,1786,,T,indel -1 nt en el CDS @codon596 (cambio de marco)
+WBP2NL,Camelus_ferus,XP_006174788.2,NC_045707.1:6609881-6641947,exon,838,,G,indel -1 nt en el CDS @codon280 (cambio de marco)

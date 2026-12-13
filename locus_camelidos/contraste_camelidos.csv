@@ -1,0 +1,148 @@
+gen,taxon,procedencia_OE1,proteina,gene_id,secuencia_genomica,aa,identidad_miniprot,cambios_marco_miniprot,exones_miniprot,exones_encadenado,cds_encadenado,diferencias_cds_locus,efecto (proteina-codon-genoma),XP_ vigente en RefSeq / bloque blastn,estado
+ACTL7A,Camelus_ferus,RefSeq integro,XP_006180847.2,102523914,NC_045699.1:53563487-53565014,440,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL7A,Camelus_bactrianus,RefSeq integro,XP_010968402.1,105080975,NC_133542.1:56071360-56072709,440,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL7A,Camelus_dromedarius,RefSeq integro,XP_010977009.2,105087926,NC_087445.1:57054422-57055949,440,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL7A,Vicugna_pacos,RefSeq integro,XP_006213441.2,102534129,NC_132990.1:58186249-58190363,523,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+ACTL7A,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063218.1:895529-919491(+),522,,,,2,1.0000,0,,bloque blastn: 1566 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ACTL7A,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054693.1:17993692-18017655(-),523,,,,2,1.0000,0,,bloque blastn: 1569 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ACTL7A,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU051181.1:2460645-2484607(+),523,,,,2,1.0000,0,,bloque blastn: 1569 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ACTL9,Camelus_ferus,RefSeq integro,XP_032322201.1,102523414,NC_045717.1:21670646-21672188,416,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL9,Camelus_bactrianus,RefSeq integro,XP_010965147.2,105078308,NC_133560.1:26201679-26202929,416,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL9,Camelus_dromedarius,RefSeq integro,XP_010976578.1,105087589,NC_087462.1:c5497461-5495995,416,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL9,Vicugna_pacos,RefSeq integro,XP_006220222.3,102538355,NC_133008.1:27059292-27060710,452,1.0000,0,1,1,1.0000,0,,igual,COINCIDE
+ACTL9,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU060887.1:2116016-2137371(+),452,,,,1,1.0000,0,,bloque blastn: 1356 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ACTL9,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054338.1:5676722-5698077(-),452,,,,1,1.0000,0,,bloque blastn: 1356 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ACTL9,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_chrom),,CM052826.1:19454021-19475376(+),452,,,,1,1.0000,0,,bloque blastn: 1356 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2A2,Camelus_ferus,RefSeq + exon restituido,XP_032327499.1,102506121,NC_045727.1:3240581-3293435,1042,0.9994,2,20,20,1.0000,2,indel -1 nt en el CDS @codon631 (cambio de marco) | indel -1 nt en el CDS @codon743 (cambio de marco),distinta (997 aa frente a 1042),DIFIERE
+ATP2A2,Camelus_bactrianus,RefSeq integro,XP_074212041.1,105080703,NC_133570.1:7074118-7127131,1042,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2A2,Camelus_dromedarius,RefSeq integro,XP_064337304.1,105102497,NC_087466.1:c18081052-18028042,1042,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2A2,Vicugna_pacos,RefSeq integro,XP_006204921.1,102537306,NC_133018.1:c18279556-18227318,1042,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2A2,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063764.1:193958-261038(+),1042,,,,20,1.0000,0,,bloque blastn: 3110 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2A2,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU055785.1:8909599-8976785(-),1042,,,,20,1.0000,0,,bloque blastn: 3110 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2A2,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU049933.1:5489802-5558194(+),1042,,,,20,1.0000,0,,bloque blastn: 3110 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2B1,Camelus_ferus,RefSeq integro,XP_032349536.1,102514915,NC_045707.1:49851886-49979041,1220,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2B1,Camelus_bactrianus,RefSeq integro,XP_074231412.1,105067005,NC_133550.1:43230352-43345950,1220,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2B1,Camelus_dromedarius,RefSeq integro,XP_031318899.1,105094859,NC_087446.1:c27079749-26964307,1220,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2B1,Vicugna_pacos,RefSeq integro,XP_072829350.1,102525650,NC_132998.1:39334872-39449377,1220,1.0000,0,20,20,1.0000,0,,igual,COINCIDE
+ATP2B1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU058844.1:3233771-3311074(+),1220,,,,20,1.0000,0,,bloque blastn: 3630 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2B1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU056905.1:30840477-30917546(+),1220,,,,20,1.0000,0,,bloque blastn: 3630 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ATP2B1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU050595.1:12685044-12762159(-),1220,,,,20,1.0000,0,,bloque blastn: 3630 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CALM1,Camelus_ferus,RefSeq integro,XP_032338392.1,102512690,NC_045701.1:81864178-81872409,149,1.0000,0,5,5,0.9955,0,,igual,COINCIDE
+CALM1,Camelus_bactrianus,RefSeq integro,XP_010966987.1,105079857,NC_133544.1:c12582256-12571405,149,1.0000,0,5,5,0.9955,0,,igual,COINCIDE
+CALM1,Camelus_dromedarius,RefSeq integro,XP_010986526.2,105096001,NC_087440.1:82036479-82047325,149,1.0000,0,5,5,0.9955,0,,igual,COINCIDE
+CALM1,Vicugna_pacos,RefSeq integro,XP_006208256.1,102539425,NC_132992.1:83518422-83529260,149,1.0000,0,5,5,0.9955,0,,igual,COINCIDE
+CALM1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063554.1:2861684-2884718(+),149,,,,5,0.9955,0,,bloque blastn: 388 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CALM1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054648.1:6729415-6752449(+),149,,,,5,0.9955,0,,bloque blastn: 388 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CALM1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU048360.1:1017549-1040583(-),149,,,,5,0.9955,0,,bloque blastn: 388 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CAMK2G,Camelus_ferus,RefSeq integro,XP_032326046.1,102522167,NC_045724.1:16245453-16298434,518,1.0000,0,19,19,1.0000,0,,igual,COINCIDE
+CAMK2G,Camelus_bactrianus,RefSeq integro,XP_074230349.1,105075360,NC_133549.1:c69088316-69035356,518,1.0000,0,19,19,1.0000,0,,igual,COINCIDE
+CAMK2G,Camelus_dromedarius,RefSeq integro,XP_064344108.1,105092453,NC_087443.1:30802748-30855671,518,1.0000,0,19,19,1.0000,0,,igual,COINCIDE
+CAMK2G,Vicugna_pacos,RefSeq integro,XP_072827385.1,102541361,NC_132997.1:49020009-49073044,518,1.0000,0,19,19,1.0000,0,,igual,COINCIDE
+CAMK2G,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU060970.1:8878183-8947115(+),496,,,,18,1.0000,0,,bloque blastn: 1488 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CAMK2G,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054413.1:8846056-8916567(+),518,,,,19,1.0000,0,,bloque blastn: 1554 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CAMK2G,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU049092.1:4670653-4741168(+),518,,,,19,1.0000,0,,bloque blastn: 1554 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CCNB1,Camelus_ferus,RefSeq integro,XP_006185246.1,102522147,NC_045698.1:46390805-46397618,439,0.9992,1,9,9,1.0000,1,indel -1 nt en el CDS @codon31 (cambio de marco),igual,DIFIERE
+CCNB1,Camelus_bactrianus,RefSeq integro,XP_010947653.2,105064414,NC_133541.1:48130394-48137204,441,1.0000,0,9,9,1.0000,0,,igual,COINCIDE
+CCNB1,Camelus_dromedarius,RefSeq integro,XP_010973245.3,105084760,NC_087438.1:46394646-46401990,441,1.0000,0,9,9,1.0000,0,,igual,COINCIDE
+CCNB1,Vicugna_pacos,RefSeq integro,XP_006197606.1,102533213,NC_132989.1:c74382676-74375927,447,1.0000,0,9,9,1.0000,0,,igual,COINCIDE
+CCNB1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU060007.1:18027849-18053603(-),447,,,,9,1.0000,0,,bloque blastn: 1321 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CCNB1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054843.1:16418248-16443987(+),441,,,,9,1.0000,0,,bloque blastn: 1303 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CCNB1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU051045.1:1392401-1418140(+),441,,,,9,1.0000,0,,bloque blastn: 1303 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDC20,Camelus_ferus,RefSeq integro,XP_032349945.1,102509070,NC_045708.1:31131292-31135495,499,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+CDC20,Camelus_bactrianus,RefSeq integro,XP_045376159.1,105072716,NC_133551.1:c48389617-48385490,499,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+CDC20,Camelus_dromedarius,RefSeq integro,XP_031320841.1,105090909,NC_087449.1:c39987519-39983400,499,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+CDC20,Vicugna_pacos,RefSeq integro,XP_031539986.1,102539307,NC_132999.1:c36188342-36184212,499,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+CDC20,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061852.1:3957793-3981507(-),499,,,,10,1.0000,0,,bloque blastn: 1497 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDC20,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU055609.1:12772576-12796289(-),499,,,,10,1.0000,0,,bloque blastn: 1497 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDC20,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU050124.1:141676-165389(+),499,,,,10,1.0000,0,,bloque blastn: 1497 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDK1,Camelus_ferus,RefSeq integro,XP_006182415.1,102511381,NC_045706.1:43163918-43175159,297,1.0000,0,7,7,1.0000,0,,igual,COINCIDE
+CDK1,Camelus_bactrianus,RefSeq integro,XP_010956239.1,105071301,NC_133549.1:59172436-59183568,297,1.0000,0,7,7,1.0000,0,,igual,COINCIDE
+CDK1,Camelus_dromedarius,RefSeq integro,XP_010984076.1,105093852,NC_087443.1:c40720406-40709300,297,1.0000,0,7,7,1.0000,0,,igual,COINCIDE
+CDK1,Vicugna_pacos,RefSeq integro,XP_006209161.1,102525632,NC_132997.1:c58938673-58925832,297,1.0000,0,7,7,1.0000,0,,igual,COINCIDE
+CDK1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061617.1:1314427-1343240(+),297,,,,7,1.0000,0,,bloque blastn: 891 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDK1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU057355.1:3470329-3499076(-),297,,,,7,1.0000,0,,bloque blastn: 891 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+CDK1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU052007.1:1695225-1724083(-),297,,,,7,1.0000,0,,bloque blastn: 891 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+FBXO43,Camelus_ferus,RefSeq integro,XP_006192876.1,102515138,NC_045720.1:30604871-30615925,681,1.0000,0,4,4,0.9990,0,,igual,COINCIDE
+FBXO43,Camelus_bactrianus,RefSeq + exon restituido,XP_045373162.2,105069614,NC_133563.1:c8493608-8473487,852,0.9977,0,7,7,1.0000,0,,distinta (882 aa frente a 852),COINCIDE
+FBXO43,Camelus_dromedarius,RefSeq + exon restituido,XP_031295146.1,105090571,NC_087455.1:30570847-30579354,673,0.9956,0,4,4,1.0000,0,,distinta (706 aa frente a 673),COINCIDE
+FBXO43,Vicugna_pacos,RefSeq integro,XP_072805645.1,102537327,NC_133011.1:c9599980-9588345,675,1.0000,0,4,4,1.0000,0,,igual,COINCIDE
+FBXO43,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU060547.1:9912583-9941066(+),675,,,,4,1.0000,0,,bloque blastn: 2025 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+FBXO43,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU057352.1:3340235-3368706(-),675,,,,4,1.0000,0,,bloque blastn: 2025 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+FBXO43,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_chrom),,CM052842.1:27203498-27231970(+),675,,,,4,1.0000,0,,bloque blastn: 2025 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR1,Camelus_ferus,RefSeq integro,XP_014415561.2,102521814,NC_045712.1:c1944141-1644331,2694,0.9993,0,56,56,1.0000,0,,igual,COINCIDE
+ITPR1,Camelus_bactrianus,RefSeq integro,XP_074200535.1,105074761,NC_133555.1:c10202093-9902262,2694,0.9993,0,56,56,1.0000,0,,igual,COINCIDE
+ITPR1,Camelus_dromedarius,RefSeq integro,XP_031326636.1,105093156,NC_087452.1:c10027802-9727821,2694,0.9993,0,56,56,1.0000,0,,igual,COINCIDE
+ITPR1,Vicugna_pacos,RefSeq integro,XP_072797852.1,102535688,NC_133003.1:45467827-45766055,2709,1.0000,0,57,57,1.0000,0,,igual,COINCIDE
+ITPR1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061668.1:7950207-8246712(-),2709,,,,57,1.0000,0,,bloque blastn: 8127 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054925.1:24660224-24954913(+),2709,,,,57,1.0000,0,,bloque blastn: 8127 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU052728.1:832983-1134610(-),2709,,,,57,1.0000,0,,bloque blastn: 8127 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR2,Camelus_ferus,RefSeq integro,XP_032328804.1,102517295,NC_045729.1:4409532-4827174,2701,1.0000,0,57,57,1.0000,0,,igual,COINCIDE
+ITPR2,Camelus_bactrianus,RefSeq integro,XP_074214020.1,105062304,NC_133572.1:c17125661-16708053,2701,1.0000,0,57,57,1.0000,0,,igual,COINCIDE
+ITPR2,Camelus_dromedarius,RefSeq integro,XP_031299770.1,105102013,NC_087460.1:c17074205-16655188,2701,1.0000,0,57,57,1.0000,0,,igual,COINCIDE
+ITPR2,Vicugna_pacos,RefSeq integro,XP_072810874.1,102529461,NC_133020.1:5342232-5761984,2701,1.0000,0,57,57,1.0000,0,,igual,COINCIDE
+ITPR2,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061750.1:2902220-3340064(-),2701,,,,57,1.0000,0,,bloque blastn: 8103 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR2,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU056243.1:4436694-4874495(+),2701,,,,57,1.0000,0,,bloque blastn: 8103 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR2,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU049607.1:944048-1384269(+),2701,,,,57,1.0000,0,,bloque blastn: 8103 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR3,Camelus_ferus,RefSeq integro,XP_032318731.1,102524078,NC_045715.1:22256243-22320717,2671,1.0000,0,58,58,1.0000,0,,igual,COINCIDE
+ITPR3,Camelus_bactrianus,RefSeq integro,XP_074204604.1,105064212,NC_133558.1:21462934-21527402,2671,1.0000,0,58,58,1.0000,0,,igual,COINCIDE
+ITPR3,Camelus_dromedarius,RefSeq integro,XP_010992831.2,105101373,NC_087454.1:21485371-21549729,2671,1.0000,0,58,58,1.0000,0,,igual,COINCIDE
+ITPR3,Vicugna_pacos,RefSeq integro,XP_006202170.1,102527986,NC_133006.1:c22135935-22071639,2671,1.0000,0,58,58,1.0000,0,,igual,COINCIDE
+ITPR3,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU058540.1:551996-635230(+),2671,,,,58,1.0000,0,,bloque blastn: 7956 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR3,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU056816.1:2552300-2635906(-),2671,,,,58,1.0000,0,,bloque blastn: 7959 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ITPR3,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU049620.1:603017-687229(+),2671,,,,58,1.0000,0,,bloque blastn: 7956 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+MARCKS,Camelus_ferus,RefSeq integro,XP_032340623.1,116665339,NC_045703.1:33433493-33437938,333,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+MARCKS,Camelus_bactrianus,RefSeq integro,XP_074224570.1,123619754,NC_133546.1:c41296130-41291681,333,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+MARCKS,Camelus_dromedarius,RefSeq integro,XP_031312049.2,105099220,NC_087441.1:c41225380-41220917,334,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+MARCKS,Vicugna_pacos,RefSeq integro,XP_072821868.1,140697699,NC_132994.1:37867004-37873028,333,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+MARCKS,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061748.1:23038232-23061047(-),333,,,,2,1.0000,0,,bloque blastn: 999 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+MARCKS,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054469.1:20646646-20669466(+),333,,,,2,1.0000,0,,bloque blastn: 999 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+MARCKS,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_chrom),,CM052829.1:38903867-38926688(-),333,,,,2,1.0000,0,,bloque blastn: 999 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ORAI1,Camelus_ferus,RefSeq integro,XP_032327298.1,102503461,NC_045727.1:c2757896-2744665,306,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+ORAI1,Camelus_bactrianus,RefSeq integro,XP_010967970.2,105080629,NC_133570.1:c6591537-6579791,306,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+ORAI1,Camelus_dromedarius,RefSeq integro,XP_010994191.2,105102512,NC_087466.1:18563673-18575370,306,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+ORAI1,Vicugna_pacos,RefSeq integro,XP_006209577.3,102534427,NC_133018.1:18768437-18780207,306,1.0000,0,2,2,1.0000,0,,igual,COINCIDE
+ORAI1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU061827.1:3193329-3224385(-),306,,,,2,1.0000,0,,bloque blastn: 918 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ORAI1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU055785.1:9438965-9470009(+),306,,,,2,1.0000,0,,bloque blastn: 918 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+ORAI1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_chrom),,CM052849.1:15572339-15603382(+),306,,,,2,1.0000,0,,bloque blastn: 918 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLCZ1,Camelus_ferus,RefSeq + exon restituido,XP_032329023.1,102506863,NC_045729.1:9846499-9882491,647,0.9938,0,12,12,1.0000,1,indel -3 nt en el CDS @codon360,distinta (621 aa frente a 647),DIFIERE
+PLCZ1,Camelus_bactrianus,RefSeq integro,XP_045366338.1,105062270,NC_133572.1:c11689290-11653336,644,1.0000,0,12,12,1.0000,0,,igual,COINCIDE
+PLCZ1,Camelus_dromedarius,RefSeq + exon restituido,XP_010987151.2,105096497,NC_087460.1:c11640908-11604973,647,0.9938,0,12,12,1.0000,1,indel -3 nt en el CDS @codon360,distinta (621 aa frente a 647),DIFIERE
+PLCZ1,Vicugna_pacos,RefSeq con reinicio N-term,XP_072810296.1,102527359,NC_133020.1:10783072-10820685,634,1.0000,0,12,12,1.0000,0,,distinta (634 aa frente a 634),COINCIDE
+PLCZ1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063888.1:5412505-5468379(-),634,,,,12,1.0000,0,,bloque blastn: 1902 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLCZ1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU055770.1:3022753-3078519(+),634,,,,12,1.0000,0,,bloque blastn: 1902 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLCZ1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU050023.1:2603368-2663635(+),634,,,,12,1.0000,0,,bloque blastn: 1902 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLK1,Camelus_ferus,RefSeq integro,XP_032316761.1,102512097,NC_045713.1:c30888890-30867895,604,0.9994,1,10,10,1.0000,1,indel -1 nt en el CDS @codon596 (cambio de marco),igual,DIFIERE
+PLK1,Camelus_bactrianus,RefSeq integro,XP_010959310.1,105073670,NC_133556.1:c18027264-18005903,604,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+PLK1,Camelus_dromedarius,RefSeq integro,XP_010985231.2,105094832,NC_087459.1:18112905-18134287,604,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+PLK1,Vicugna_pacos,RefSeq integro,XP_006201270.1,102525910,NC_133004.1:29326817-29346877,604,1.0000,0,10,10,1.0000,0,,igual,COINCIDE
+PLK1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU058198.1:3403760-3433397(+),604,,,,10,1.0000,0,,bloque blastn: 1812 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLK1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU056960.1:4418492-4448129(+),604,,,,10,1.0000,0,,bloque blastn: 1812 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+PLK1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU051188.1:2017105-2046741(+),604,,,,10,1.0000,0,,bloque blastn: 1812 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIM1,Camelus_ferus,RefSeq integro,XP_006181710.1,102514066,NC_045705.1:c57026762-56856525,685,1.0000,0,12,12,1.0000,0,,igual,COINCIDE
+STIM1,Camelus_bactrianus,RefSeq integro,XP_074228614.1,105083268,NC_133548.1:c46636020-46466186,685,1.0000,0,12,12,1.0000,0,,igual,COINCIDE
+STIM1,Camelus_dromedarius,RefSeq integro,XP_010987190.1,105096529,NC_087447.1:c46631453-46461729,685,1.0000,0,12,12,1.0000,0,,igual,COINCIDE
+STIM1,Vicugna_pacos,RefSeq integro,XP_006203463.2,102540212,NC_132996.1:28627757-28799118,685,1.0000,0,12,12,1.0000,0,,igual,COINCIDE
+STIM1,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU059967.1:1848547-2037716(+),685,,,,12,1.0000,0,,bloque blastn: 2055 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIM1,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU055415.1:14210616-14399533(+),685,,,,12,1.0000,0,,bloque blastn: 2055 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIM1,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_chrom),,CM052851.1:42235884-42426376(-),685,,,,12,1.0000,0,,bloque blastn: 2055 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIMATE,Camelus_ferus,RefSeq integro,XP_032314225.1,102513852,NC_045712.1:23234168-23285660,294,1.0000,0,8,8,1.0000,0,,igual,COINCIDE
+STIMATE,Camelus_bactrianus,RefSeq integro,XP_010967355.3,105080164,NC_133555.1:31558226-31609751,294,1.0000,0,8,8,1.0000,0,,igual,COINCIDE
+STIMATE,Camelus_dromedarius,RefSeq integro,XP_010983437.2,105093287,NC_087452.1:31341053-31395919,294,1.0000,0,8,8,1.0000,0,,igual,COINCIDE
+STIMATE,Vicugna_pacos,RefSeq integro,XP_031542289.2,102528396,NC_133003.1:c24222084-24173564,294,1.0000,0,8,8,1.0000,0,,igual,COINCIDE
+STIMATE,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063499.1:3169761-3237467(-),294,,,,8,1.0000,0,,bloque blastn: 882 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIMATE,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU054925.1:3284089-3351828(-),294,,,,8,1.0000,0,,bloque blastn: 882 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+STIMATE,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU050975.1:1179897-1248548(+),294,,,,8,1.0000,0,,bloque blastn: 882 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WBP2NL,Camelus_ferus,RefSeq + exon restituido,XP_006174788.2,102520635,NC_045707.1:6609881-6641947,311,0.9989,1,7,7,1.0000,1,indel -1 nt en el CDS @codon280 (cambio de marco),distinta (282 aa frente a 311),DIFIERE
+WBP2NL,Camelus_bactrianus,reconstruccion propia,reconstruccion OE1,105073191,NC_133550.1,314,1.0000,0,7,7,1.0000,0,,no aplica,COINCIDE
+WBP2NL,Camelus_dromedarius,RefSeq integro,XP_064347363.1,105091984,NC_087446.1:c6054835-6028692,314,1.0000,0,7,7,1.0000,0,,igual,COINCIDE
+WBP2NL,Vicugna_pacos,RefSeq integro,XP_072829717.1,102533422,NC_132998.1:60536351-60569699,304,1.0000,0,6,6,1.0000,0,,igual,COINCIDE
+WBP2NL,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU059176.1:2342848-2388773(+),304,,,,6,1.0000,0,,bloque blastn: 912 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WBP2NL,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU053934.1:6521826-6567731(+),304,,,,6,1.0000,0,,bloque blastn: 912 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WBP2NL,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU049986.1:1917408-1963307(-),304,,,,6,1.0000,0,,bloque blastn: 912 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WEE2,Camelus_ferus,RefSeq integro,XP_006185420.2,102503919,NC_045702.1:17804762-17825671,564,1.0000,0,11,11,1.0000,0,,igual,COINCIDE
+WEE2,Camelus_bactrianus,RefSeq integro,XP_010945749.2,105063014,NC_133545.1:c11474773-11452885,564,1.0000,0,11,11,1.0000,0,,igual,COINCIDE
+WEE2,Camelus_dromedarius,RefSeq integro,XP_010988149.3,105097323,NC_087442.1:c11492645-11471826,564,1.0000,0,11,11,1.0000,0,,igual,COINCIDE
+WEE2,Vicugna_pacos,RefSeq integro,XP_072821494.1,102529869,NC_132993.1:c11389997-11368282,564,1.0000,0,11,11,1.0000,0,,igual,COINCIDE
+WEE2,Vicugna_vicugna,reconstruccion propia,reconstruccion OE1 (V.vicugna),,MU063893.1:3721718-3762476(+),564,,,,11,1.0000,0,,bloque blastn: 1692 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WEE2,Lama_guanicoe,reconstruccion propia,reconstruccion OE1 (L.guanicoe),,MU057222.1:310333-351104(-),564,,,,11,1.0000,0,,bloque blastn: 1692 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE
+WEE2,Lama_glama,reconstruccion propia,reconstruccion OE1 (L.glama_Fan2020),,MU050370.1:663960-705063(+),564,,,,11,1.0000,0,,bloque blastn: 1692 nt de CDS a >= 95 %; segundo bloque 0 nt,COINCIDE

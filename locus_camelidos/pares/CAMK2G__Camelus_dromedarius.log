@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.021*0.19] read 52924 bases in 1 contigs
+[M::mp_idx_build@0.022*0.19] 414 blocks
+[M::mp_idx_build@0.024*0.25] collected syncmers
+[M::mp_idx_build@0.089*0.77] 31695 kmer-block pairs
+[M::mp_idx_print_stat] 30830 distinct k-mers; mean occ of infrequent k-mers: 1.03; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.127*0.77] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans CAMK2G__Camelus_dromedarius.locus.fna CAMK2G__Camelus_dromedarius.q.faa
+[M::main] Real time: 0.170 sec; CPU: 0.114 sec; Peak RSS: 0.066 GB
