@@ -1,0 +1,266 @@
+# Matriz ampliada: 21 genes × 33 taxones con grupos externos de Laurasiatheria (12 de diciembre de 2026)
+
+**Material del curso de genómica evolutiva, no de la tesis.** Bloque descrito en `../TRASPASO_ampliacion_taxones.md`.
+No se modificó ningún dato ni documento del OE1 (`rehacer/`, `tablas/`, `figuras/`, `OE1_ESTADO.md`, `HISTORIAL_OE1.md`,
+`INDICE.md`, Avance 1): el OE1 solo se lee. Todo está en esta carpeta.
+
+**Hecho**: descarga, elección de isoforma, contraste de cada secuencia con su locus genómico, revisión de *Sus scrofa*
+contra GCF_054392235.1, alineamientos filtrados, árboles por gen, concatenado y factores de concordancia.
+**No hecho (a la espera del visto bueno del usuario)**: codeml y HyPhy (estimación de tiempo en la sección 6),
+polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY (paso 8).
+
+## 1. Taxones (33)
+
+| Grupo | Taxones | Fuente |
+|---|---|---|
+| OE1 (14) | *Homo*, *Mus*, *Sus*, *Bos taurus*, *Capra*, *Ovis*, *Tursiops*, 3 *Camelus*, 2 *Vicugna*, 2 *Lama* | `bioinformatica_OE1/rehacer/final`; *Bos taurus* de `../correccion_bos_taurus/estado_corregido/rehacer/final` en sus 8 genes (26 residuos); *Sus* revisada (sección 3) |
+| Bóvidos (5) | *Bos indicus*, *Bos grunniens*, *Bubalus bubalis*, *Bison bison* (haplotipo de bisonte del F1), *Bison bonasus* | `../alineamientos/in` (matriz de 23) |
+| Cetartiodactyla (8) | *Phacochoerus africanus*, *Hippopotamus amphibius*, *Delphinapterus leucas*, *Balaenoptera musculus*, *Cervus elaphus*, *Odocoileus virginianus*, *Giraffa tippelskirchi*, *Moschus berezovskii* | RefSeq, ensamblajes de la sección 3b del traspaso |
+| Fuera de Cetartiodactyla (6) | *Equus caballus*, *Ceratotherium simum*, *Canis lupus familiaris*, *Felis catus*, *Manis javanica*, *Myotis myotis* | ídem |
+
+- **Beluga en vez de orca**: las dos tienen los 21 genes y coinciden con su genoma. *Delphinapterus* (Monodontidae) rompe
+  la rama de Odontoceti fuera de la familia de *Tursiops* (Delphinidae). La orca se descargó y contrastó igualmente.
+- **Huecos de la matriz**: *ACTL9* de *Equus* (único modelo, LOC100064595, con paradas en los codones 33 y 73) y
+  *WBP2NL* de *Bos grunniens* (heredado). El resto está completo: 21 genes × 33, menos esos dos.
+- Procedencia de cada secuencia: `seleccion/procedencia_33.csv`.
+
+## 2. Pasos y guiones (`scripts/`, rutas resueltas en `comun.py`)
+
+| Guion | Qué hace | Salida |
+|---|---|---|
+| `a01_descargar.py` | API REST de NCBI Datasets v2 (no hay CLI): ortólogos desde el GeneID de *Bos* y descarga de proteína, CDS y locus (`FASTA_GENE`). *ORAI1* (sin grupo NCBI Ortholog para *Bos*), *STIMATE* de ciervo y perro y varios LOC se buscaron por símbolo o nombre; quedan anotados en el guion | `datos_ncbi/` |
+| `a02_emparejar.py` | proteína ↔ CDS por traducción exacta (1 635 isoformas; 3 sin pareja: modelos con X en codones de parada) | `seleccion/isoformas.json` |
+| `a03_base.py` | base fija de 19 taxones (comprueba que de la corrección de *Bos* solo cambia *Bos*) | `base/` |
+| `a04_elegir_isoforma.py` + `a04_mafft_wsl.sh` | coste de huecos frente a los 19 fijos (MAFFT `--auto`), desempate NP_ > XP_ y longitud | `seleccion/seleccion_isoformas.csv` |
+| `a05_locus.py` + `a05_miniprot_wsl.sh` + `encadenar.py` | contraste de cada secuencia con su locus: miniprot 0.18 (estructura) y encadenado exacto del CDS sobre el locus, nucleótido a nucleótido (diferencias) | `locus/contraste_locus.csv`, `locus/diferencias.csv` |
+| `a05b_perro.py` | modelos del perro frente a los 5 ensamblajes de su anotación | `locus/perro_cinco_ensamblajes.csv` |
+| `a06_regiones.py`, `a07_leer_reconstruccion.py` | reconstrucción con miniprot sobre regiones sinténicas (con control de parálogo) | `reconstruccion/` |
+| `a08_ensamblar.py`, `a08b_sus_residuos.py` | matriz de 33 con las correcciones; residuos de *Sus* frente a los demás taxones | `final/`, `seleccion/correcciones_genoma.csv`, `seleccion/sus_residuos_np.csv` |
+| `a09_alinear.py` + `a09_mafft_wsl.sh` | MAFFT 7.526 L-INS-i, hilado verificado, filtro ≥ ceil(n·12/14), barrido de tramos | `alineamientos/` |
+| `a10_marcos.py` | ¿los tramos marcados están en otro marco de lectura? Si sí, se enmascaran | `alineamientos/tramos_marco.csv` |
+| `a11_arboles_wsl.sh` | IQ-TREE 3.1.4: 21 árboles de CDS (ModelFinder, 1000 UFBoot, **1 hilo por árbol**, semilla 12345), concatenado por particiones, gCF y sCF con **`--scfl 100`** | `arboles/` |
+| `a12_clados.py`, `a13_concordancia.py` | clados conocidos en cada árbol de gen; UFBoot, gCF y sCF por nodo | `arboles/clados_*.csv`, `arboles/concordancia_nodos.csv` |
+| `a14_colapsar.py` + `a14_contrastes_wsl.sh` | ASTRAL-IV con árboles ML y con ramas UFBoot ≤ 10 colapsadas, wASTRAL híbrido, concatenado particionado sin ITPR1-3 | `arboles/contrastes/` |
+| `a15_comparar_topologias.py` | biparticiones de los 5 árboles de especies, RF frente al concatenado y frecuencias de cuarteto | `arboles/contrastes/comparacion_topologias.csv`, `resumen_rf.csv` |
+| `a16_candidatas.py` + `a16_pruebas_wsl.sh` + `a16b_resumen.py` | 4 posiciones de *Myotis* (incluida la de Foley et al. 2023): prueba AU con y sin ITPR, puntuación de cuartetos ASTRAL | `arboles/contrastes/pruebas_topologia.csv` |
+| `a17_preparar_seleccion.py` + `a17_piloto_wsl.sh` | piloto de selección con límite de 7 h: codeml (M0, modelo de rama con las troncales de Camelidae y Bovidae, CmC frente a M2a_rel, rama con T4) y RELAX (Camelidae frente a Bovidae) | `piloto_seleccion/` |
+| `a18_resumir_piloto.py` | LRT, BH, k de RELAX, concordancia entre réplicas, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
+
+Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
+
+## 3. Contraste con el genoma (lección de *Bos taurus*)
+
+Se contrastaron **332 secuencias** (312 modelos elegidos de los 15 taxones nuevos y las 20 de *Sus* del OE1 que tienen
+locus RefSeq) con el locus de su propio gen. **300 coinciden base a base. Las 32 restantes:**
+
+1. **Los 5 NP_ elegidos en los taxones nuevos**: 4 no coinciden con su genoma. El de *ATP2A2* del gato
+   (`NP_001009216.1`) lleva **K435E y F437V**: el genoma tiene E y V, como el consenso de SERCA2. Los otros 3
+   (*ATP2A2* de caballo y perro, *ATP2B1* de perro) solo difieren en una base sinónima. Se instalaron las bases del
+   genoma. El quinto (*PLCZ1* de caballo) coincide.
+2. ***Sus scrofa* frente al ensamblaje nuevo (GCF_054392235.1, RS_2026_06).** Las 20 accesiones del OE1 siguen en
+   la anotación con la misma secuencia. Pero 7 de sus 12 NP_ llevan bases que el ensamblaje nuevo no tiene:
+   - *ATP2B1* D33E y V34L, *PLCZ1* Q34R, P81S, D137Y, N184D y L254P, y *STIM1* P400S, más sinónimas en *ATP2A2*,
+     *CDC20*, *ORAI1* y *WEE2*.
+   - **7 de los 8 residuos de NP_ no aparecen en ningún otro de los 32 taxones**, y el residuo del genoma es el de
+     *Phacochoerus* y el de todos los demás (`seleccion/sus_residuos_np.csv`). Es el mismo patrón de error de cDNA
+     que en *Bos*. Solo *PLCZ1* Q34R es ambiguo (Q en 11 taxones).
+   - Se instalaron las bases del genoma nuevo. El CDS corregido se encadena sobre el locus sin ninguna diferencia.
+   - ***ACTL7A* de *Sus***: la proteína del OE1 (`KAO0126703.1`) es idéntica en el ensamblaje nuevo (miniprot,
+     identidad 1.0); el CDS difiere en un codón sinónimo (11) y en el codón de parada. Se usa el del ensamblaje nuevo. Sigue sin modelo RefSeq;
+     en RS_2026_06 el modelo de *ACTL7B* (`XP_084848520.1`, 569 aa) tiene un exón 5' que solapa el locus de *ACTL7A*
+     en la hebra contraria.
+   - **No se tocó el OE1.** Si se quiere adoptar, *ATP2B1*, *PLCZ1* y *STIM1* son los genes que cambian de proteína.
+3. **Perro**: la Release 106 anota cinco ensamblajes y sus modelos son un mosaico de razas. 16 de 21 difieren de
+   UU_Cfam_GSD_1.0 (el verificado), casi siempre en bases sinónimas, pero **18 de 21 coinciden exactamente con algún
+   ensamblaje de perro** y se conservan. Los 3 restantes:
+   - *ATP2A2* y *ATP2B1* (NP_): bases de UU instaladas.
+   - *MARCKS*: un indel en marco dentro de la repetición de alaninas en los cinco ensamblajes; se usa la versión de
+     UU, con +30 nt.
+4. **XP_ que RefSeq modificó para compensar un indel del ensamblaje**: 7 modelos con cambio de marco frente a su
+   locus. Son *ACTL9* de rinoceronte, *CCNB1* y *CDC20* de facóquero, *FBXO43* de gato y pangolín, *ITPR1* del
+   rorcual y *ORAI1* del hipopótamo (este último con 3 sitios). No se inventan bases: **se enmascaran el codón del
+   sitio y sus dos vecinos** (NNN), en total 27 codones.
+5. **Artefactos del método, resueltos y documentados en `encadenar.py`**:
+   - el primer exón codificante de *CALM1* es solo «ATG»;
+   - el primer intrón de *PLCZ1* es un **intrón U12 de tipo AT-AC** (exón 1 = `ATGGAGAACAA`);
+   - límites de exón ambiguos (…AG|G…).
+
+**Retrocopias**: el número de exones codificantes es idéntico en todos los taxones para *CALM1* (5), *CCNB1* (9) y
+*ORAI1* (2). Ningún modelo elegido es una copia procesada. Los *ORAI1* anotados como LOC (6 taxones) se agrupan donde
+deben en el árbol del gen.
+
+**Reconstrucciones desde el genoma** (`reconstruccion/reconstrucciones.csv`):
+- ***FBXO43* de caballo**: el gen no está anotado en el ensamblaje T2T (GCF_041296265.1), pero **está intacto**:
+  4 exones, 672 aa, sin paradas ni cambios de marco, identidad 0.90 con el rinoceronte. Cae dentro del intervalo
+  anotado de *RGS22*, que es su vecino en perro y humano. Es un fallo de anotación, no una pérdida.
+- ***ACTL7A* del rinoceronte**: ORF sin intrones de 448 aa, a 3.7 kb de *ACTL7B*. Identidad 0.92 con el *ACTL7A* de
+  *Bos* frente a 0.60 con *ACTL7B*.
+
+## 4. Alineamientos
+
+- **Barrido de tramos**: marca 15 pares gen × taxón. Siete son de *Mus*, como en los bloques anteriores (la rama larga
+  del grupo externo). `a10_marcos.py` traduce cada tramo en los tres marcos:
+  - **Dos están leídos en otro marco que el resto de mamíferos**: el extremo C de *WBP2NL* (la región de repeticiones
+    PPxY) del **gato** (columnas 170-236) y del **facóquero** (165-288). Los dos modelos coinciden con su genoma.
+    Se enmascaran en los alineamientos filtrados; las versiones sin enmascarar están en `*.filt.sin_enmascarar.fasta`.
+  - **Interesa para el paso 8 (motivo PPxY)**. Queda por ver si es un cambio de marco real o un error de ensamblaje en
+    una repetición; el facóquero es un ensamblaje de lecturas cortas.
+  - El resto de los tramos está en el marco correcto: es divergencia real y se conserva, como las marcas de *Mus*.
+    Son el extremo N de *ACTL7A* de *Manis*, *FBXO43* de *Myotis*, la repetición de *MARCKS* del perro, el conector
+    de *PLCZ1* del perro, el C-terminal de *WBP2NL* del perro y *WEE2* de *Manis* y *Myotis*.
+- ***ATP2A2***: perro, gato, pangolín, murciélago y *Odocoileus* solo tienen SERCA2a (997 aa) en RefSeq. El filtro de
+  ocupación retira la cola de SERCA2b; quedan 997 columnas.
+
+## 5. Árboles
+
+- **21 árboles de gen** (`arboles/genes/`, `arboles/gene_trees.cds.nwk`). Los clados conocidos se recuperan en casi
+  todos los genes (`arboles/clados_resumen.csv`):
+
+  | Clado | Genes | Clado | Genes |
+  |---|---|---|---|
+  | Camelidae | 21/21 | Cetacea | 20/21 |
+  | Suina | 21/21 | Cetartiodactyla | 18/21 |
+  | Ruminantia | 21/21 | Laurasiatheria | 18/21 |
+  | Cervidae | 21/21 | Artiofabula | 14/21 |
+  | Lamini | 20/21 | Ferae | 11/21 |
+
+  Fallan los nodos profundos y cortos en genes cortos (*CALM1*, *CDK1*). En algunos genes *Homo* + *Mus* no salen
+  juntos (aviso de IQ-TREE «Branch separating outgroup is not found»).
+- **Concatenado** (lnL −249 299.5, `arboles/concat/`): Camelidae, hermano del resto de Artiodactyla; Suina;
+  Whippomorpha + Ruminantia; *Moschus* + Bovidae; Perissodactyla + Ferae (UFBoot 56); *Myotis* como hermano de
+  Cetartiodactyla (UFBoot 76; en una versión anterior de este texto ponía, por error, «en la base de
+  Fereuungulata»). Ver los contrastes en la sección 5b. Concordancia (`arboles/concordancia_nodos.csv`):
+
+| Nodo | UFBoot | gCF | sCF |
+|---|---|---|---|
+| Camelidae | 100 | 100 | 95.1 |
+| Lamini | 100 | 95.2 | 93.4 |
+| Alpaca + *Lama* | 99 | **47.6** | 61.2 |
+| Suina | 100 | 100 | 96.5 |
+| Ruminantia | 100 | 100 | 89.1 |
+| Bovidae | 100 | 85.7 | 56.3 |
+| Whippomorpha | 100 | 71.4 | 40.8 |
+| Artiofabula | 100 | 66.7 | **37.2** |
+| Cetartiodactyla | 100 | 85.7 | **44.2** |
+| Laurasiatheria | 100 | 85.7 | 50.6 |
+| Perissodactyla + Ferae | 56 | 19.0 | 30.8 |
+
+**Lectura**:
+- El nodo alpaca + *Lama* sigue en el ≈ 50 % del OE1.
+- Los nodos que polarizan la rama troncal camélida son cortos y discordantes en sitios (sCF 37-44, cerca del
+  33 % de tres topologías igual de apoyadas). Es la separación rápida de Cetartiodactyla.
+- Para codeml y RELAX conviene usar el árbol de especies fijo (el concatenado) y no los árboles de gen.
+
+## 5b. Contrastes del árbol de especies (`arboles/contrastes/`)
+
+Motivo: elegir el árbol fijo de codeml y RELAX. En los concatenados pueden pesar mucho unos pocos genes (Shen et al.
+2017, doi:10.1038/s41559-017-0126), y los ITPR1-3 aportan el 46 % de los codones. ASTRAL resume árboles de gen y es
+consistente bajo separación incompleta de linajes. Herramientas: ASTER 1.25 (astral4 v1.25.4.8, wastral v1.25.3.8;
+entorno micromamba `aster`, no hay Java en WSL) e IQ-TREE 3.1.4.
+
+| Árbol | Qué es | RF frente al concatenado |
+|---|---|---|
+| ASTRAL A | 21 árboles ML por gen | 2 |
+| ASTRAL B | ramas con UFBoot ≤ 10 o sin soporte colapsadas (13 ramas en 5 genes: CALM1 6, CDK1 3, STIMATE 2, CDC20 1, MARCKS 1; Zhang et al. 2018) | 2 |
+| wASTRAL C | cuartetos ponderados por UFBoot y longitud de rama | 2 |
+| Concatenado sin ITPR | 18 particiones, MFP, 1000 UFBoot (lnL −138 173.6) | 4 |
+
+**Todo Cetartiodactyla es idéntico en los cinco árboles.** Las diferencias están solo en la posición de *Myotis*
+respecto de Cetartiodactyla (CET), Perissodactyla + Ferae (ZOO) y Ferae:
+
+| Topología | Prueba AU con 21 genes (ΔlnL) | Prueba AU sin ITPR (ΔlnL) | Cuartetos ASTRAL (normalizado) |
+|---|---|---|---|
+| T1 concatenado: ((CET, *Myotis*), ZOO) | **1** (0) | 0.086 (15.8) | 0.94403 |
+| T2 ASTRAL A, B y C: (CET, (ZOO, *Myotis*)) | 0.236 (10.4) | 0.244 (6.5) | **0.94424** |
+| T3 concatenado sin ITPR: (CET, (PER, (FER, *Myotis*))) | 0.317 (9.2) | **1** (0) | 0.94416 |
+| T4 Foley et al. 2023: (*Myotis*, (CET, ZOO)) | 0.075 (13.9) | **0.025** (18.0) | 0.94331 |
+
+Prueba AU con 10 000 réplicas RELL y modelos por partición ya ajustados (`best_model.nex`). Con `best_scheme.nex`,
+la optimización con `-n 0` se cortaba en 100 pasos sin converger: lnL −249 351 frente a −249 299; la ordenación
+era la misma.
+
+- **Interpretación:**
+  - T4 es la topología del análisis de 241 genomas de Zoonomia (Scrotifera, Fereuungulata y Zooamata, con poca
+    discordancia; Foley et al. 2023, doi:10.1126/science.abl8189). Estos 21 genes codificantes no la recuperan y,
+    sin los ITPR, la rechazan.
+  - Es la «zona anómala» de Laurasiatheria. Los exones dan señales contradictorias ahí (Doronina et al. 2017,
+    doi:10.1101/gr.210948.116; 2022, doi:10.3390/genes13050766), y el nodo CET + *Myotis* tiene frecuencias de
+    cuarteto de 0.36 / 0.24 / 0.40 (`comparacion_topologias.csv`).
+  - Estos genes no dan información fiable sobre la posición de *Myotis*, y no hace falta: las ramas de interés
+    (troncales de Camelidae y Bovidae) son iguales en las cuatro topologías.
+- **Lamini:**
+  - Alpaca + *Lama* sale en los cinco árboles, con probabilidad posterior local de ASTRAL de 0.61 a 0.76 y cuartetos
+    de 0.50 / 0.10 / 0.40.
+  - La alpaca desciende de la vicuña (Kadwell et al. 2001, doi:10.1098/rspb.2001.1774), pero los genomas de alpaca
+    llevan introgresión de llama (Pallotti et al. 2023, doi:10.1186/s12864-023-09547-3). Este clado refleja
+    probablemente esa introgresión y no la historia de las especies.
+  - Las sustituciones polarizadas en las ramas de alpaca, *Lama* y vicuña (paso 6) son las más expuestas a la
+    hemiplasia (Hibbins et al. 2020, doi:10.7554/eLife.63753).
+- **Para codeml y RELAX:**
+  - Árbol principal: T1 (`arboles/concat/concat.treefile`), que es el de máxima verosimilitud de estos datos.
+  - Sensibilidad: el modelo de rama con T4 (`topologias_candidatas.nwk`, línea 4). Si la omega de la troncal camélida
+    no cambia, la elección entre topologías es indiferente.
+
+## 6. Piloto de selección (7 h, 12-13 de diciembre de 2026)
+
+Guiones `a17_preparar_seleccion.py` (entradas, árboles marcados, `codeml.ctl`), `a17_piloto_wsl.sh` (dos colas con
+hora límite) y `a18_resumir_piloto.py` (pruebas, BH y tiempos). Todo en `piloto_seleccion/`; las tablas completas,
+en `piloto_seleccion/resultados/RESUMEN.md`. Árbol fijo: T1 (`arboles/concat/concat.treefile`).
+
+**Ejecución.** Del 12 de diciembre a las 23:33:44 al 13 a las 06:33:44 (-05). 14 procesos de codeml y 2 trabajos de
+RELAX de 5 hilos (24 núcleos, 15 GB).
+- codeml: **168 de 168** análisis terminados (21 genes × M0, rama T1 ×2, CmC ×2, M2a_rel ×2, rama T4). La cola acabó
+  a las 02:05.
+- RELAX: **10 de 21** genes. *PLK1* y *WEE2* se cortaron a la hora límite; 8 no llegaron a empezar (los 5 más
+  largos, entre ellos los tres ITPR).
+- RELAX de *MARCKS* falló al primer segundo de cálculo: HyPhy detuvo el ajuste GTR inicial porque la verosimilitud
+  guardada y la recalculada diferían en 4 × 10⁻⁴ (error numérico interno, `relax/MARCKS.relax.log`). Se repite
+  con `ENV=TOLERATE_NUMERICAL_ERRORS=1`, como sugiere el propio mensaje.
+
+**Tiempo.** Con 33 taxones cada análisis tardó una mediana de **12 a 15 veces** lo que tardaba con los 14 taxones
+del OE1 (intervalo 6-29), no 3 a 6 veces como se había estimado en el traspaso. RELAX tardó 9-10 s por codón y
+trabajo de 5 hilos sin codeml en paralelo (17-23 s con la máquina llena).
+
+**codeml** (mejor réplica; LRT con 2 g. l.; q de BH sobre 21 genes):
+- *Modelo de rama* (troncal Camelidae y troncal Bovidae frente al fondo): ningún gen pasa q < 0.05. Los p más bajos
+  son los de *WEE2* (p = 0.0096, q = 0.20) e *ITPR1* (p = 0.025, q = 0.26). Las troncales tienen pocas sustituciones: ω = 0.0001 (ninguna no
+  sinónima) y ω = 999 (ninguna sinónima, en *MARCKS* y *WEE2*) son estimaciones en el borde, no valores reales.
+- *Modelo C de clados frente a M2a_rel*: 4 genes con q = 0.016. Esta prueba mide si la clase de sitios divergente
+  tiene distinto ω en Camelidae, en Bovidae y en el fondo; no es una prueba de selección positiva.
+
+  | Gen | LRT | ω2 fondo / Camelidae / Bovidae | Sitios en la clase | Réplicas |
+  |---|---|---|---|---|
+  | *STIM1* | 11.8 | 0.36 / **1.16** / 0.04 | 10 % | coinciden |
+  | *CDC20* | 12.6 | 0.16 / 0.17 / 0.0001 | 28 % | CmC: r1 en un óptimo 19 unidades peor |
+  | *WEE2* | 14.3 | 0.29 / 0.07 / 0.46 | 44 % | difieren (8.6 unidades en CmC) |
+  | *ATP2A2* | 11.6 | 3.3 / 1.1 / 19.3 | **0.2 %** | difieren (10.7 en CmC y 5.6 en M2a_rel); r0 de cada modelo queda en otro óptimo |
+
+  *STIM1* es el único resultado estable: las dos réplicas llegan al mismo óptimo y la clase divergente de
+  Camelidae tiene ω ≈ 1. El de *ATP2A2* descansa en unos pocos codones con ω alto y no debe leerse hasta revisar
+  esos sitios en el alineamiento.
+- **Convergencia: el punto débil del piloto.** En 22 pares de réplicas la lnL difiere en más de 0.01, casi todos de
+  CmC y M2a_rel. En los ITPR la diferencia llega a 86 y 184 unidades. Con dos puntos de partida no basta: en la
+  corrida completa CmC y M2a_rel necesitan al menos 5 réplicas, alguna con ω2 inicial pequeño, y la comprobación
+  de que CmC y M2a_rel llegan al mismo tipo de solución.
+- *Sensibilidad a la topología*: el ω de la troncal de Camelidae con T4 (Foley et al. 2023) cambia menos de 0.006
+  en todos los genes; los mayores cambios son los de *STIMATE* (0.061 → 0.066) y *ATP2B1* (0.041 → 0.038).
+
+**RELAX** (Camelidae como prueba, Bovidae como referencia): en los 10 genes terminados ninguno tiene q < 0.3. Los
+valores de p más bajos son los de *CDC20* (k = 0.26, p = 0.041) y *WBP2NL* (k = 0.25, p = 0.062); en los dos, k < 1
+apuntaría a relajación en Camelidae. Con 11 genes pendientes, los q cambiarán.
+
+**Lo que falta y cuánto tardaría** (medido en este piloto, misma máquina):
+- RELAX de los 11 genes pendientes (13 754 codones): unas 36 h-trabajo a 9.5 s por codón. Con 4 trabajos de 5 hilos,
+  **10-14 h**; los tres ITPR (unas 7 h cada uno) marcan el mínimo.
+- 3 réplicas más de CmC y M2a_rel para los 21 genes: unas 37 CPU-h (las dos del piloto sumaron 25). Con 14 procesos,
+  **unas 3-4 h**, compartiendo la máquina con RELAX.
+- En total, **12-16 h** de máquina si se lanzan juntos. No se lanza sin el visto bueno del usuario.
+
+Después, como antes: polarizar las sustituciones de linaje (paso 6); motivo PPxY de *WBP2NL* en los taxones nuevos,
+con el cambio de marco del gato y del facóquero (paso 8); *WBP2NL* del yak.
+
+## Entornos
+
+MAFFT 7.526 (`~/micromamba/envs/anotacion`), miniprot 0.18-r281 (`envs/camelidos`), ASTER 1.25 (`envs/aster`), IQ-TREE 3.1.4, PAML 4.10.10 y HyPhy 2.5.103
+(`bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux`), Python 3.14 de Windows sin dependencias externas. WSL se llama
+con `MSYS_NO_PATHCONV=1 wsl -e bash -lc '...'`.

@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.007*0.52] read 8245 bases in 1 contigs
+[M::mp_idx_build@0.008*0.47] 66 blocks
+[M::mp_idx_build@0.010*0.43] collected syncmers
+[M::mp_idx_build@0.071*0.91] 5105 kmer-block pairs
+[M::mp_idx_print_stat] 5035 distinct k-mers; mean occ of infrequent k-mers: 1.01; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.084*0.85] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans MARCKS__Equus_caballus.locus.fna MARCKS__Equus_caballus.q.faa
+[M::main] Real time: 0.097 sec; CPU: 0.078 sec; Peak RSS: 0.065 GB

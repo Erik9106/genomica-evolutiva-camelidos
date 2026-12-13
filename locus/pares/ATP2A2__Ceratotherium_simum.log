@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.024*0.16] read 61659 bases in 1 contigs
+[M::mp_idx_build@0.026*0.15] 482 blocks
+[M::mp_idx_build@0.029*0.18] collected syncmers
+[M::mp_idx_build@0.103*0.76] 27068 kmer-block pairs
+[M::mp_idx_print_stat] 25052 distinct k-mers; mean occ of infrequent k-mers: 1.08; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.125*0.74] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ATP2A2__Ceratotherium_simum.locus.fna ATP2A2__Ceratotherium_simum.q.faa
+[M::main] Real time: 0.180 sec; CPU: 0.123 sec; Peak RSS: 0.066 GB

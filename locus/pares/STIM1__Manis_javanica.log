@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.021*0.16] read 203824 bases in 1 contigs
+[M::mp_idx_build@0.022*0.16] 1594 blocks
+[M::mp_idx_build@0.028*0.30] collected syncmers
+[M::mp_idx_build@0.130*0.84] 92174 kmer-block pairs
+[M::mp_idx_print_stat] 81673 distinct k-mers; mean occ of infrequent k-mers: 1.13; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.171*0.82] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans STIM1__Manis_javanica.locus.fna STIM1__Manis_javanica.q.faa
+[M::main] Real time: 0.189 sec; CPU: 0.148 sec; Peak RSS: 0.069 GB

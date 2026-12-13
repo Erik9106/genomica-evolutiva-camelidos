@@ -1,0 +1,9 @@
+gen,cambio (NP_-pos-genoma),Phacochoerus,otros_con_residuo_NP,otros_con_residuo_genoma,otros_con_residuo,recuento
+ATP2B1,D33E,E,0,32,32,E:32
+ATP2B1,V34L,L,0,32,32,L:32
+PLCZ1,Q34R,R,11,17,30,R:17 Q:11 P:2
+PLCZ1,P81S,S,0,29,31,S:29 T:1 A:1
+PLCZ1,D137Y,Y,0,23,32,Y:23 F:9
+PLCZ1,N184D,D,0,32,32,D:32
+PLCZ1,L254P,P,0,30,32,P:30 T:1 A:1
+STIM1,P400S,S,0,32,32,S:32

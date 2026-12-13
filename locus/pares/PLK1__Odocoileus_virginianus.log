@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.005*0.52] read 17109 bases in 1 contigs
+[M::mp_idx_build@0.005*0.47] 134 blocks
+[M::mp_idx_build@0.007*0.45] collected syncmers
+[M::mp_idx_build@0.083*0.95] 9611 kmer-block pairs
+[M::mp_idx_print_stat] 9528 distinct k-mers; mean occ of infrequent k-mers: 1.01; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.104*0.84] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans PLK1__Odocoileus_virginianus.locus.fna PLK1__Odocoileus_virginianus.q.faa
+[M::main] Real time: 0.124 sec; CPU: 0.093 sec; Peak RSS: 0.066 GB

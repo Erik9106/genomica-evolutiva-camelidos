@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.014*0.13] read 14248 bases in 1 contigs
+[M::mp_idx_build@0.015*0.13] 112 blocks
+[M::mp_idx_build@0.016*0.15] collected syncmers
+[M::mp_idx_build@0.065*0.78] 8624 kmer-block pairs
+[M::mp_idx_print_stat] 8470 distinct k-mers; mean occ of infrequent k-mers: 1.02; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.075*0.77] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ORAI1__Balaenoptera_musculus.locus.fna ORAI1__Balaenoptera_musculus.q.faa
+[M::main] Real time: 0.109 sec; CPU: 0.081 sec; Peak RSS: 0.066 GB

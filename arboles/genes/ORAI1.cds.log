@@ -1,0 +1,196 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
+Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ORAI1.codon.filt.fasta -m MFP -B 1000 -o Homo_sapiens,Mus_musculus -T 1 --seed 12345 --prefix ORAI1.cds -quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 12 22:24:36 2026
+Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ORAI1.codon.filt.fasta ... Fasta format detected
+Reading fasta file: done in 0.00670791 secs
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00129199 secs
+Alignment has 33 sequences with 903 columns, 227 distinct patterns
+171 parsimony-informative, 103 singleton sites, 629 constant sites
+                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.62125e-05 secs
+   1  Homo_sapiens              0.33%    passed     99.20%
+   2  Mus_musculus              0.00%    passed     33.26%
+   3  Sus_scrofa                0.00%    passed     99.92%
+   4  Bos_taurus                0.00%    passed     85.95%
+   5  Capra_hircus              0.00%    passed     94.65%
+   6  Ovis_aries                0.00%    passed     99.08%
+   7  Tursiops_truncatus        0.00%    passed     91.22%
+   8  Camelus_ferus             0.00%    passed     95.99%
+   9  Camelus_bactrianus        0.00%    passed     95.99%
+  10  Camelus_dromedarius       0.00%    passed     93.13%
+  11  Vicugna_pacos             0.00%    passed     96.88%
+  12  Vicugna_vicugna           0.00%    passed     96.88%
+  13  Lama_guanicoe             0.00%    passed     98.16%
+  14  Lama_glama                0.00%    passed     98.16%
+  15  Bos_indicus               0.00%    passed     84.33%
+  16  Bos_grunniens             0.00%    passed     79.86%
+  17  Bubalus_bubalis           0.00%    passed     81.53%
+  18  Bison_bison               0.00%    passed     81.53%
+  19  Bison_bonasus             0.00%    passed     85.86%
+  20  Phacochoerus_africanus    0.00%    passed     97.77%
+  21  Hippopotamus_amphibius    0.33%    passed     81.41%
+  22  Delphinapterus_leucas     0.00%    passed     86.88%
+  23  Balaenoptera_musculus     0.00%    passed     92.15%
+  24  Cervus_elaphus            0.00%    passed     94.41%
+  25  Odocoileus_virginianus    0.00%    passed     97.39%
+  26  Giraffa_tippelskirchi     0.00%    passed     98.49%
+  27  Moschus_berezovskii       0.00%    passed     84.27%
+  28  Equus_caballus            0.33%    passed     91.69%
+  29  Ceratotherium_simum       0.33%    passed     88.68%
+  30  Canis_lupus_familiaris    0.00%    passed     94.28%
+  31  Felis_catus               0.00%    passed     76.83%
+  32  Manis_javanica            0.33%    passed     73.54%
+  33  Myotis_myotis             0.00%    passed     81.65%
+****  TOTAL                     0.05%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: Camelus_bactrianus is identical to Camelus_ferus but kept for subsequent analysis
+NOTE: Lama_glama is identical to Lama_guanicoe but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00244498 secs
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -4298.672
+Optimal log-likelihood: -4298.528
+Rate parameters:  A-C: 0.97766  A-G: 7.10409  A-T: 0.61766  C-G: 0.88679  C-T: 6.34026  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.380  G: 0.277  T: 0.163
+Proportion of invariable sites: 0.358
+Gamma shape alpha: 0.388
+Parameters optimization took 1 rounds (0.024 sec)
+Time for fast ML tree search: 0.188 seconds
+
+NOTE: ModelFinder requires 3 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 903 epsilon: 0.100) ...
+Akaike Information Criterion:           HKY+F+I+R2
+Corrected Akaike Information Criterion: HKY+F+I+R2
+Bayesian Information Criterion:         HKY+F+I+R2
+Best-fit model: HKY+F+I+R2 chosen according to BIC
+
+All model information printed to ORAI1.cds.model.gz
+CPU time for ModelFinder: 2.002 seconds (0h:0m:2s)
+Wall-clock time for ModelFinder: 2.116 seconds (0h:0m:2s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -4293.368
+2. Current log-likelihood: -4293.182
+Optimal log-likelihood: -4293.168
+Rate parameters:  A-C: 1.00000  A-G: 7.56873  A-T: 1.00000  C-G: 1.00000  C-T: 7.56873  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.380  G: 0.277  T: 0.163
+Proportion of invariable sites: 0.625
+Site proportion and rates:  (0.296,1.458) (0.079,7.217)
+Parameters optimization took 2 rounds (0.011 sec)
+WARNING: Branch separating outgroup is not found
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00193691 secs using 97.89% CPU
+Computing ML distances took 0.003106 sec (of wall-clock time) 0.002071 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.91278e-05 secs using 99.78% CPU
+Constructing RapidNJ tree: done in 0.000111103 secs using 98.11% CPU
+Computing RapidNJ tree took 0.001270 sec (of wall-clock time) 0.000405 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -4286.907
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.102 second
+Computing log-likelihood of 98 initial trees ... 0.061 seconds
+Current best score: -4286.907
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -4286.245
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -4283.513
+Iteration 10 / LogL: -4283.523 / Time: 0h:0m:2s
+Iteration 20 / LogL: -4286.823 / Time: 0h:0m:2s
+Finish initializing candidate tree set (4)
+Current best tree score: -4283.513 / CPU time: 0.501
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -4283.520 / Time: 0h:0m:2s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -4283.512
+Iteration 40 / LogL: -4283.514 / Time: 0h:0m:3s (0h:0m:1s left)
+Iteration 50 / LogL: -4290.136 / Time: 0h:0m:3s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -4310.612
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 59: -4283.443
+UPDATE BEST LOG-LIKELIHOOD: -4283.443
+Iteration 60 / LogL: -4283.443 / Time: 0h:0m:3s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -4283.442
+Iteration 70 / LogL: -4283.513 / Time: 0h:0m:3s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -4283.442
+Iteration 80 / LogL: -4283.511 / Time: 0h:0m:4s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -4283.442
+UPDATE BEST LOG-LIKELIHOOD: -4283.442
+Iteration 90 / LogL: -4283.510 / Time: 0h:0m:4s (0h:0m:1s left)
+Iteration 100 / LogL: -4286.050 / Time: 0h:0m:4s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -4310.612
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+Iteration 110 / LogL: -4286.044 / Time: 0h:0m:4s (0h:0m:2s left)
+Iteration 120 / LogL: -4283.447 / Time: 0h:0m:4s (0h:0m:1s left)
+Iteration 130 / LogL: -4283.509 / Time: 0h:0m:5s (0h:0m:1s left)
+Iteration 140 / LogL: -4283.609 / Time: 0h:0m:5s (0h:0m:1s left)
+Iteration 150 / LogL: -4291.674 / Time: 0h:0m:5s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -4310.612
+UPDATE BEST LOG-LIKELIHOOD: -4283.442
+Iteration 160 / LogL: -4283.571 / Time: 0h:0m:5s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 160 ITERATIONS / Time: 0h:0m:5s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -4283.442
+Optimal log-likelihood: -4283.437
+Rate parameters:  A-C: 1.00000  A-G: 7.72345  A-T: 1.00000  C-G: 1.00000  C-T: 7.72345  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.380  G: 0.277  T: 0.163
+Proportion of invariable sites: 0.625
+Site proportion and rates:  (0.299,1.454) (0.076,7.441)
+Parameters optimization took 1 rounds (0.007 sec)
+BEST SCORE FOUND : -4283.437
+Creating bootstrap support values...
+Split supports printed to NEXUS file ORAI1.cds.splits.nex
+Total tree length: 1.042
+
+Total number of iterations: 160
+CPU time used for tree search: 3.670 sec (0h:0m:3s)
+Wall-clock time used for tree search: 3.587 sec (0h:0m:3s)
+Total CPU time used: 5.763 sec (0h:0m:5s)
+Total wall-clock time used: 6.054 sec (0h:0m:6s)
+
+Computing bootstrap consensus tree...
+Reading input file ORAI1.cds.splits.nex...
+33 taxa and 288 splits.
+Consensus tree written to ORAI1.cds.contree
+Reading input trees file ORAI1.cds.contree
+Log-likelihood of consensus tree: -4283.513
+
+Analysis results written to: 
+  IQ-TREE report:                ORAI1.cds.iqtree
+  Maximum-likelihood tree:       ORAI1.cds.treefile
+  Likelihood distances:          ORAI1.cds.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          ORAI1.cds.splits.nex
+  Consensus tree:                ORAI1.cds.contree
+  Screen log file:               ORAI1.cds.log
+
+Date and Time: Sat Dec 12 22:24:43 2026

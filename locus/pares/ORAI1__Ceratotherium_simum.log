@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.009*0.18] read 14086 bases in 1 contigs
+[M::mp_idx_build@0.010*0.17] 112 blocks
+[M::mp_idx_build@0.011*0.20] collected syncmers
+[M::mp_idx_build@0.134*0.89] 8835 kmer-block pairs
+[M::mp_idx_print_stat] 8494 distinct k-mers; mean occ of infrequent k-mers: 1.04; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.164*0.86] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ORAI1__Ceratotherium_simum.locus.fna ORAI1__Ceratotherium_simum.q.faa
+[M::main] Real time: 0.180 sec; CPU: 0.147 sec; Peak RSS: 0.066 GB

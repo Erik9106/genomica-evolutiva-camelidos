@@ -1,0 +1,21 @@
+# Copia descomprimida de datos_ncbi/paquete.zip (38 MB): se regenera con
+#   unzip datos_ncbi/paquete.zip -d datos_ncbi
+datos_ncbi/ncbi_dataset/
+
+# Puntos de control binarios de IQ-TREE (se rehacen al relanzar)
+*.ckp.gz
+
+# Temporales de codeml (los resultados estan en salida.txt y rst)
+piloto_seleccion/codeml/**/rub
+piloto_seleccion/codeml/**/lnf
+piloto_seleccion/codeml/**/2NG.*
+piloto_seleccion/codeml/**/rst1
+
+# Temporales de HyPhy y de Python
+*.json.tmp
+*.cache
+__pycache__/
+
+# errors.log que HyPhy deja en la carpeta desde la que se lanza al cortarse un trabajo; los errores de cada gen
+# quedan en piloto_seleccion/relax/<GEN>.relax.log
+/errors.log

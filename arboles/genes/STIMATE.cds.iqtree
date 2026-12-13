@@ -1,0 +1,422 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/STIMATE.codon.filt.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 sequences with 882 nucleotide sites
+Number of constant sites: 648 (= 73.4694% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 648 (= 73.4694% of all sites)
+Number of parsimony informative sites: 144
+Number of distinct site patterns: 197
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+I+R2
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+TPM2u+I+R2        -3717.418    7562.836 - 1.32e-05    7573.020 - 3.41e-05    7868.897 +   0.0827
+TPM2+I+R2         -3717.433    7562.867 -  1.3e-05    7573.050 - 3.36e-05    7868.927 +   0.0815
+TPM2+I+R2         -3717.433    7562.867 -  1.3e-05    7573.050 - 3.36e-05    7868.927 +   0.0815
+TN+F+I+R2         -3707.391    7548.782 -   0.0149    7559.976 -   0.0232    7869.189 +   0.0715
+TIM2+I+R2         -3714.372    7558.744 - 0.000102    7569.259 - 0.000223    7869.587 +   0.0586
+TIM2e+I+R2        -3714.389    7558.778 - 0.000101    7569.293 -  0.00022    7869.620 +   0.0576
+TIM2e+I+R2        -3714.389    7558.778 - 0.000101    7569.293 -  0.00022    7869.620 +   0.0576
+TIM2+F+I+R2       -3704.539    7545.078 +   0.0949    7556.620 +    0.124    7870.267 -   0.0417
+TVM+I+R2          -3711.510    7555.020 - 0.000659    7565.872 -  0.00122    7870.645 -   0.0345
+TVMe+I+R2         -3711.567    7555.135 - 0.000622    7565.986 -  0.00115    7870.760 -   0.0326
+TVMe+I+R2         -3711.567    7555.135 - 0.000622    7565.986 -  0.00115    7870.760 -   0.0326
+GTR+I+R2          -3708.293    7550.586 -  0.00605    7561.780 -   0.0094    7870.993 -    0.029
+SYM+I+R2          -3708.296    7550.593 -  0.00602    7561.787 -  0.00937    7870.999 -   0.0289
+SYM+I+R2          -3708.296    7550.593 -  0.00602    7561.787 -  0.00937    7870.999 -   0.0289
+HKY+F+I+R2        -3712.186    7556.373 - 0.000335    7567.224 - 0.000618    7871.997 -   0.0176
+TIM3+F+I+R2       -3705.605    7547.210 -   0.0327    7558.752 -   0.0427    7872.399 -   0.0144
+TPM2u+R2          -3722.587    7571.175 - 2.04e-07    7581.033 -  6.2e-07    7872.453 -    0.014
+TPM2+R2           -3722.588    7571.175 - 2.04e-07    7581.033 -  6.2e-07    7872.453 -    0.014
+TPM2+R2           -3722.588    7571.175 - 2.04e-07    7581.033 -  6.2e-07    7872.453 -    0.014
+TPM2u+F+I+R2      -3709.296    7552.592 -  0.00222    7563.786 -  0.00345    7872.999 -   0.0106
+TPM3u+I+R2        -3719.659    7567.317 - 1.41e-06    7577.501 - 3.63e-06    7873.377 -  0.00881
+TPM3+I+R2         -3719.672    7567.344 - 1.39e-06    7577.528 - 3.58e-06    7873.404 -  0.00869
+TPM3+I+R2         -3719.672    7567.344 - 1.39e-06    7577.528 - 3.58e-06    7873.404 -  0.00869
+TIM3+I+R2         -3716.491    7562.981 - 1.23e-05    7573.496 - 2.69e-05    7873.824 -  0.00704
+TIM3e+I+R2        -3716.510    7563.021 - 1.21e-05    7573.535 - 2.63e-05    7873.863 -  0.00691
+TIM3e+I+R2        -3716.510    7563.021 - 1.21e-05    7573.535 - 2.63e-05    7873.863 -  0.00691
+HKY+I+R2          -3723.297    7572.595 - 1.01e-07    7582.453 - 3.05e-07    7873.873 -  0.00687
+TIM2e+R2          -3719.933    7567.866 - 1.07e-06    7578.049 - 2.76e-06    7873.926 -  0.00669
+TIM2e+R2          -3719.933    7567.866 - 1.07e-06    7578.049 - 2.76e-06    7873.926 -  0.00669
+TIM2+R2           -3719.933    7567.867 - 1.07e-06    7578.050 - 2.76e-06    7873.927 -  0.00669
+K2P+I+R2          -3723.328    7572.657 - 9.75e-08    7582.515 - 2.96e-07    7873.935 -  0.00666
+K2P+I+R2          -3723.328    7572.657 - 9.75e-08    7582.515 - 2.96e-07    7873.935 -  0.00666
+TVM+R2            -3716.697    7563.394 -    1e-05    7573.908 - 2.19e-05    7874.236 -  0.00573
+TVMe+R2           -3716.698    7563.396 - 9.99e-06    7573.911 - 2.18e-05    7874.239 -  0.00572
+TVMe+R2           -3716.698    7563.396 - 9.99e-06    7573.911 - 2.18e-05    7874.239 -  0.00572
+TN+I+R2           -3720.132    7568.264 - 8.76e-07    7578.448 - 2.26e-06    7874.324 -  0.00548
+TNe+I+R2          -3720.145    7568.289 - 8.65e-07    7578.473 - 2.23e-06    7874.350 -  0.00542
+TNe+I+R2          -3720.145    7568.289 - 8.65e-07    7578.473 - 2.23e-06    7874.350 -  0.00542
+TPM3u+F+I+R2      -3710.152    7554.303 - 0.000942    7565.497 -  0.00147    7874.710 -  0.00452
+TN+F+I+G4         -3713.607    7559.215 - 8.08e-05    7570.066 - 0.000149    7874.839 -  0.00424
+TN+F+R2           -3713.745    7559.489 - 7.05e-05    7570.341 -  0.00013    7875.114 -   0.0037
+GTR+R2            -3713.836    7559.671 - 6.44e-05    7570.523 - 0.000119    7875.296 -  0.00337
+SYM+R2            -3713.843    7559.687 - 6.38e-05    7570.539 - 0.000118    7875.312 -  0.00335
+SYM+R2            -3713.843    7559.687 - 6.38e-05    7570.539 - 0.000118    7875.312 -  0.00335
+HKY+F+R2          -3717.340    7564.681 - 5.26e-06    7575.196 - 1.15e-05    7875.523 -  0.00301
+GTR+F+I+R2        -3700.414    7540.829 +    0.795    7553.085 +    0.727    7875.582 -  0.00292
+TIM+F+I+R2        -3707.217    7550.434 -  0.00652    7561.977 -  0.00852    7875.623 -  0.00286
+TIM2+F+I+G4       -3710.716    7555.432 - 0.000536    7566.626 - 0.000834    7875.839 -  0.00257
+TIM2+I+G4         -3720.894    7569.787 - 4.09e-07    7579.971 - 1.05e-06    7875.848 -  0.00256
+TIM2e+I+G4        -3720.915    7569.830 -    4e-07    7580.014 - 1.03e-06    7875.891 -  0.00251
+TIM2e+I+G4        -3720.915    7569.830 -    4e-07    7580.014 - 1.03e-06    7875.891 -  0.00251
+TIM2+F+R2         -3710.842    7555.683 - 0.000473    7566.877 - 0.000735    7876.090 -  0.00227
+TPM2u+F+R2        -3714.541    7561.082 - 3.18e-05    7571.934 - 5.87e-05    7876.707 -  0.00167
+TPM3+R2           -3724.834    7575.668 - 2.16e-08    7585.527 - 6.56e-08    7876.946 -  0.00148
+TPM3+R2           -3724.834    7575.668 - 2.16e-08    7585.527 - 6.56e-08    7876.946 -  0.00148
+TPM3u+R2          -3724.835    7575.670 - 2.16e-08    7585.528 - 6.55e-08    7876.948 -  0.00148
+GTR+I+G4          -3714.698    7561.397 - 2.72e-05    7572.248 - 5.01e-05    7877.021 -  0.00142
+SYM+I+G4          -3714.716    7561.431 - 2.67e-05    7572.283 - 4.93e-05    7877.056 -   0.0014
+SYM+I+G4          -3714.716    7561.431 - 2.67e-05    7572.283 - 4.93e-05    7877.056 -   0.0014
+HKY+R2            -3728.430    7580.860 - 1.61e-09    7590.399 - 5.74e-09    7877.356 -   0.0012
+K2P+R2            -3728.435    7580.870 -  1.6e-09    7590.408 - 5.71e-09    7877.366 -   0.0012
+K2P+R2            -3728.435    7580.870 -  1.6e-09    7590.408 - 5.71e-09    7877.366 -   0.0012
+TIM3+F+R2         -3711.674    7557.348 - 0.000206    7568.543 -  0.00032    7877.755 - 0.000987
+TIM3+F+I+G4       -3711.746    7557.491 - 0.000191    7568.685 - 0.000298    7877.898 - 0.000918
+TPM2u+I+G4        -3725.315    7576.630 - 1.34e-08    7586.489 - 4.05e-08    7877.909 - 0.000914
+TPM2+I+G4         -3725.328    7576.656 - 1.32e-08    7586.515 -    4e-08    7877.934 - 0.000902
+TPM2+I+G4         -3725.328    7576.656 - 1.32e-08    7586.515 -    4e-08    7877.934 - 0.000902
+TIM3e+R2          -3722.013    7572.027 - 1.34e-07    7582.210 - 3.44e-07    7878.087 - 0.000836
+TIM3e+R2          -3722.013    7572.027 - 1.34e-07    7582.210 - 3.44e-07    7878.087 - 0.000836
+TIM3+R2           -3722.014    7572.028 - 1.33e-07    7582.211 - 3.44e-07    7878.088 - 0.000835
+TVM+F+I+R2        -3705.060    7548.120 -   0.0207    7560.016 -   0.0227    7878.091 - 0.000834
+K3Pu+F+I+R2       -3711.920    7557.840 - 0.000161    7569.035 -  0.00025    7878.247 - 0.000771
+TPM3u+F+R2        -3715.332    7562.665 - 1.44e-05    7573.516 - 2.66e-05    7878.290 - 0.000755
+TN+R2             -3725.721    7577.442 -  8.9e-09    7587.300 -  2.7e-08    7878.720 - 0.000609
+TNe+R2            -3725.722    7577.443 -  8.9e-09    7587.301 -  2.7e-08    7878.721 - 0.000609
+TNe+R2            -3725.722    7577.443 -  8.9e-09    7587.301 -  2.7e-08    7878.721 - 0.000609
+TVM+I+G4          -3719.396    7568.792 - 6.73e-07    7579.307 - 1.47e-06    7879.635 - 0.000385
+TVMe+I+G4         -3719.419    7568.838 - 6.58e-07    7579.352 - 1.44e-06    7879.680 - 0.000377
+TVMe+I+G4         -3719.419    7568.838 - 6.58e-07    7579.352 - 1.44e-06    7879.680 - 0.000377
+TIM3+I+G4         -3722.898    7573.796 - 5.51e-08    7583.980 - 1.42e-07    7879.857 - 0.000345
+TIM3e+I+G4        -3722.922    7573.844 - 5.38e-08    7584.027 - 1.39e-07    7879.904 - 0.000337
+TIM3e+I+G4        -3722.922    7573.844 - 5.38e-08    7584.027 - 1.39e-07    7879.904 - 0.000337
+HKY+F+I+G4        -3719.666    7569.332 - 5.14e-07    7579.847 - 1.12e-06    7880.175 - 0.000294
+K3Pu+I+R2         -3723.233    7574.466 - 3.94e-08    7584.650 - 1.02e-07    7880.527 - 0.000247
+K3P+I+R2          -3723.240    7574.480 - 3.92e-08    7584.664 - 1.01e-07    7880.540 - 0.000245
+K3P+I+R2          -3723.240    7574.480 - 3.92e-08    7584.664 - 1.01e-07    7880.540 - 0.000245
+TN+I+G4           -3726.675    7579.349 - 3.43e-09    7589.207 - 1.04e-08    7880.627 - 0.000235
+TNe+I+G4          -3726.703    7579.406 - 3.34e-09    7589.264 - 1.01e-08    7880.684 - 0.000228
+TNe+I+G4          -3726.703    7579.406 - 3.34e-09    7589.264 - 1.01e-08    7880.684 - 0.000228
+TIM+I+R2          -3720.089    7570.178 - 3.37e-07    7580.693 - 7.35e-07    7881.021 - 0.000193
+TIMe+I+R2         -3720.092    7570.184 - 3.36e-07    7580.699 - 7.33e-07    7881.026 - 0.000192
+TIMe+I+R2         -3720.092    7570.184 - 3.36e-07    7580.699 - 7.33e-07    7881.026 - 0.000192
+GTR+F+R2          -3706.548    7551.096 -  0.00469    7562.992 -  0.00513    7881.067 - 0.000188
+GTR+F+I+G4        -3706.575    7551.149 -  0.00456    7563.046 -  0.00499    7881.121 - 0.000183
+TPM2u+F+I+G4      -3716.826    7565.653 - 3.23e-06    7576.504 - 5.97e-06    7881.278 -  0.00017
+TIM+F+I+G4        -3713.484    7560.969 - 3.36e-05    7572.163 - 5.23e-05    7881.375 - 0.000161
+TIM+F+R2          -3713.593    7561.185 - 3.02e-05    7572.379 -  4.7e-05    7881.592 - 0.000145
+TVM+F+R2          -3710.300    7556.600 - 0.000299    7568.142 - 0.000391    7881.789 - 0.000131
+K3Pu+F+R2         -3717.219    7566.437 - 2.18e-06    7577.289 - 4.03e-06    7882.062 - 0.000115
+TPM3u+I+G4        -3727.636    7581.272 - 1.31e-09    7591.130 - 3.98e-09    7882.550 - 8.97e-05
+TPM3+I+G4         -3727.650    7581.299 - 1.29e-09    7591.158 - 3.93e-09    7882.578 - 8.85e-05
+TPM3+I+G4         -3727.650    7581.299 - 1.29e-09    7591.158 - 3.93e-09    7882.578 - 8.85e-05
+HKY+I+G4          -3731.253    7586.506 - 9.58e-11    7596.045 - 3.41e-10    7883.002 - 7.16e-05
+K2P+I+G4          -3731.268    7586.536 - 9.44e-11    7596.075 - 3.36e-10    7883.032 - 7.05e-05
+K2P+I+G4          -3731.268    7586.536 - 9.44e-11    7596.075 - 3.36e-10    7883.032 - 7.05e-05
+TPM3u+F+I+G4      -3717.711    7567.421 - 1.34e-06    7578.273 - 2.47e-06    7883.046 -    7e-05
+K3P+R2            -3728.385    7582.770 -  6.2e-10    7592.628 - 1.88e-09    7884.048 - 4.24e-05
+K3P+R2            -3728.385    7582.770 -  6.2e-10    7592.628 - 1.88e-09    7884.048 - 4.24e-05
+K3Pu+R2           -3728.385    7582.770 -  6.2e-10    7592.629 - 1.88e-09    7884.048 - 4.24e-05
+TIM+R2            -3725.685    7579.370 -  3.4e-09    7589.554 - 8.76e-09    7885.430 - 2.13e-05
+TIMe+R2           -3725.687    7579.374 - 3.39e-09    7589.557 - 8.74e-09    7885.434 - 2.12e-05
+TIMe+R2           -3725.687    7579.374 - 3.39e-09    7589.557 - 8.74e-09    7885.434 - 2.12e-05
+K3Pu+F+I+G4       -3719.485    7570.969 - 2.27e-07    7581.821 - 4.18e-07    7886.594 - 1.19e-05
+TVM+F+I+G4        -3712.725    7561.449 - 2.65e-05    7572.991 - 3.46e-05    7886.638 - 1.16e-05
+TIM+I+G4          -3726.601    7581.202 - 1.36e-09    7591.386 -  3.5e-09    7887.263 -  8.5e-06
+TIMe+I+G4         -3726.609    7581.218 - 1.35e-09    7591.402 - 3.48e-09    7887.278 - 8.44e-06
+TIMe+I+G4         -3726.609    7581.218 - 1.35e-09    7591.402 - 3.48e-09    7887.278 - 8.44e-06
+K3Pu+I+G4         -3731.223    7588.446 - 3.63e-11    7598.304 -  1.1e-10    7889.724 - 2.48e-06
+K3P+I+G4          -3731.231    7588.462 -  3.6e-11    7598.321 - 1.09e-10    7889.741 - 2.46e-06
+K3P+I+G4          -3731.231    7588.462 -  3.6e-11    7598.321 - 1.09e-10    7889.741 - 2.46e-06
+F81+R2            -3930.543    7983.086 - 7.33e-97    7992.311 - 3.05e-96    8274.800 - 5.98e-90
+JC+R2             -3930.549    7983.099 - 7.29e-97    7992.323 - 3.03e-96    8274.812 - 5.95e-90
+JC+R2             -3930.549    7983.099 - 7.29e-97    7992.323 - 3.03e-96    8274.812 - 5.95e-90
+F81+I+R2          -3927.921    7979.841 - 3.71e-96    7989.380 - 1.32e-95    8276.337 - 2.77e-90
+JC+I+R2           -3927.957    7979.915 - 3.58e-96    7989.453 - 1.27e-95    8276.411 - 2.67e-90
+JC+I+R2           -3927.957    7979.915 - 3.58e-96    7989.453 - 1.27e-95    8276.411 - 2.67e-90
+F81+I+G4          -3934.143    7990.285 -    2e-98    7999.510 - 8.35e-98    8281.999 - 1.64e-91
+JC+I+G4           -3934.251    7990.502 -  1.8e-98    7999.727 - 7.49e-98    8282.216 - 1.47e-91
+JC+I+G4           -3934.251    7990.502 -  1.8e-98    7999.727 - 7.49e-98    8282.216 - 1.47e-91
+JC+R3             -3930.165    7986.330 - 1.45e-97    7996.189 - 4.39e-97    8287.608 -  9.9e-93
+JC+I+R3           -3927.198    7982.396 - 1.04e-96    7992.579 - 2.67e-96    8288.456 - 6.48e-93
+F81+F+R2          -3928.248    7984.496 - 3.62e-97    7994.680 - 9.34e-97    8290.557 - 2.27e-93
+F81+F+I+R2        -3925.780    7981.559 - 1.57e-96    7992.074 - 3.44e-96    8292.402 - 9.01e-94
+F81+F+I+G4        -3931.496    7990.991 - 1.41e-98    8001.175 - 3.63e-98    8297.052 - 8.81e-95
+JC+G4             -3946.169    8012.337 - 3.26e-103    8021.253 - 1.58e-102    8299.269 - 2.91e-95
+JC+I              -3963.664    8047.327 - 8.23e-111    8056.243 -   4e-110    8334.259 - 7.34e-103
+JC                -4179.795    8477.590 - 3.06e-204    8486.203 - 1.73e-203    8759.739 - 2.98e-195
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: TPM2u+F+I+R2
+
+Rate parameter R:
+
+  A-C: 0.5833
+  A-G: 7.1309
+  A-T: 0.5833
+  C-G: 1.0000
+  C-T: 7.1309
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2255
+  pi(C) = 0.2645
+  pi(G) = 0.291
+  pi(T) = 0.219
+
+Rate matrix Q:
+
+  A    -1.086   0.07108    0.9561   0.05885
+  C    0.0606   -0.9141    0.1341    0.7194
+  G    0.7408    0.1219   -0.9636    0.1009
+  T    0.0606    0.8689    0.1341    -1.064
+
+Model of rate heterogeneity: Invar+FreeRate with 2 categories
+Proportion of invariable sites: 0.5757
+Site proportion and rates:  (0.34,1.014) (0.08428,7.774)
+
+ Category  Relative_rate  Proportion
+  0         0              0.5757
+  1         1.014          0.34
+  2         7.774          0.08428
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3700.4993 (s.e. 147.9215)
+Unconstrained log-likelihood (without tree): -2651.8728
+Number of free parameters (#branches + #model parameters): 67
+Akaike information criterion (AIC) score: 7534.9986
+Corrected Akaike information criterion (AICc) score: 7546.1927
+Bayesian information criterion (BIC) score: 7855.4054
+
+Total tree length (sum of branch lengths): 0.7648
+Sum of internal branch lengths: 0.2088 (27.3052% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0011) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------Homo_sapiens
+|
++-----------------------------------------------Mus_musculus
+|
+|                            +**Sus_scrofa
+|           +----------------| (100)
+|           |                +--Phacochoerus_africanus
+|        +--| (65)
+|        |  |              +--Camelus_ferus
+|        |  |           +--| (96)
+|        |  |           |  +**Camelus_bactrianus
+|        |  |        +--| (90)
+|        |  |        |  +--Camelus_dromedarius
+|        |  +--------| (98)
+|        |           |     +**Vicugna_pacos
+|        |           |  +**| (63)
+|        |           |  |  +**Lama_guanicoe
+|        |           +--| (94)
+|        |              +--Vicugna_vicugna
+|     +--| (59)
+|     |  |                            +--Bos_taurus
+|     |  |                         +--| (95)
+|     |  |                         |  |     +**Bos_indicus
+|     |  |                         |  |  +**| (41)
+|     |  |                         |  |  |  +**Bison_bison
+|     |  |                         |  +**| (41)
+|     |  |                         |     +--Bos_grunniens
+|     |  |                      +--| (97)
+|     |  |                      |  +--Bubalus_bubalis
+|     |  |                   +**| (47)
+|     |  |                   |  |      +--Cervus_elaphus
+|     |  |                   |  |  +---| (99)
+|     |  |                   |  |  |   +--Odocoileus_virginianus
+|     |  |                   |  +--| (67)
+|     |  |                   |     +--Moschus_berezovskii
+|     |  |                +--| (68)
+|     |  |                |  |  +**Capra_hircus
+|     |  |                |  +--| (90)
+|     |  |                |     +--Ovis_aries
+|     |  |     +----------| (100)
+|     |  |     |          +-------Giraffa_tippelskirchi
+|     |  +-----| (97)
+|     |        |         +--Tursiops_truncatus
+|     |        |      +--| (96)
+|     |        |      |  +**Delphinapterus_leucas
+|     |        |  +---| (100)
+|     |        |  |   +--Balaenoptera_musculus
+|     |        +--| (83)
+|     |           +------------Hippopotamus_amphibius
+|  +--| (53)
+|  |  +----------------------Myotis_myotis
++--| (61)
+   |     +--------Equus_caballus
+   |  +--| (86)
+   |  |  +----------Ceratotherium_simum
+   +--| (50)
+      |      +----------Canis_lupus_familiaris
+      |  +---| (95)
+      |  |   +---------Felis_catus
+      +--| (35)
+         +------------------------------------------------------Manis_javanica
+
+Tree in newick format:
+
+(Homo_sapiens:0.0304889323,Mus_musculus:0.1192580775,(((((Sus_scrofa:0.0007457181,Phacochoerus_africanus:0.0052039901)100:0.0420211578,(((Camelus_ferus:0.0011481091,Camelus_bactrianus:0.0000010036)96:0.0011891580,Camelus_dromedarius:0.0023001565)90:0.0012438991,((Vicugna_pacos:0.0000010036,Lama_guanicoe:0.0000010036)63:0.0000010036,Vicugna_vicugna:0.0011468968)94:0.0034142817)98:0.0222102871)65:0.0055768716,((((((Bos_taurus:0.0011416428,((Bos_indicus:0.0000010036,Bison_bison:0.0000010036)41:0.0000010036,Bos_grunniens:0.0011416061)41:0.0000010036)95:0.0044852589,Bubalus_bubalis:0.0037133612)97:0.0049703449,((Cervus_elaphus:0.0074522938,Odocoileus_virginianus:0.0083192178)99:0.0115061714,Moschus_berezovskii:0.0061439616)67:0.0020602021)47:0.0000020083,(Capra_hircus:0.0010016801,Ovis_aries:0.0048283201)90:0.0049626869)68:0.0023759727,Giraffa_tippelskirchi:0.0205367941)100:0.0275036167,(((Tursiops_truncatus:0.0011736848,Delphinapterus_leucas:0.0011331967)96:0.0012623394,Balaenoptera_musculus:0.0058173210)100:0.0116811457,Hippopotamus_amphibius:0.0336676250)83:0.0061739216)97:0.0159587807)59:0.0049961978,Myotis_myotis:0.0575029125)53:0.0037304750,((Equus_caballus:0.0242370312,Ceratotherium_simum:0.0282274609)86:0.0095846017,((Canis_lupus_familiaris:0.0279840367,Felis_catus:0.0267080846)95:0.0105569005,Manis_javanica:0.1349693097)35:0.0028284683)50:0.0017813021)61:0.0067635405);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3700.506981
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------Homo_sapiens
+| (61)
++-----------------------------------------------Mus_musculus
+|
+|                            +--Sus_scrofa
+|           +----------------| (100)
+|           |                +--Phacochoerus_africanus
+|        +--| (65)
+|        |  |              +--Camelus_ferus
+|        |  |           +--| (96)
+|        |  |           |  +--Camelus_bactrianus
+|        |  |        +--| (90)
+|        |  |        |  +--Camelus_dromedarius
+|        |  +--------| (98)
+|        |           |        +**Vicugna_pacos
+|        |           |     +--|
+|        |           |     |  +**Lama_glama
+|        |           |  +--| (63)
+|        |           |  |  +--Lama_guanicoe
+|        |           +--| (94)
+|        |              +--Vicugna_vicugna
+|     +--|
+|     |  |                            +--Bos_taurus
+|     |  |                         +--| (95)
+|     |  |                         |  |        +**Bos_indicus
+|     |  |                         |  |     +--|
+|     |  |                         |  |     |  +**Bison_bonasus
+|     |  |                         |  |  +--| (41)
+|     |  |                         |  |  |  +--Bison_bison
+|     |  |                         |  +--| (41)
+|     |  |                         |     +--Bos_grunniens
+|     |  |                      +--| (97)
+|     |  |                      |  +--Bubalus_bubalis
+|     |  |                   +--| (47)
+|     |  |                   |  |      +--Cervus_elaphus
+|     |  |                   |  |  +---| (99)
+|     |  |                   |  |  |   +--Odocoileus_virginianus
+|     |  |                   |  +--| (67)
+|     |  |                   |     +--Moschus_berezovskii
+|     |  |                +--| (68)
+|     |  |                |  |  +--Capra_hircus
+|     |  |                |  +--| (90)
+|     |  |                |     +--Ovis_aries
+|     |  |     +----------| (100)
+|     |  |     |          +-------Giraffa_tippelskirchi
+|     |  +-----| (97)
+|     |        |         +--Tursiops_truncatus
+|     |        |      +--| (96)
+|     |        |      |  +--Delphinapterus_leucas
+|     |        |  +---| (100)
+|     |        |  |   +--Balaenoptera_musculus
+|     |        +--| (83)
+|     |           +------------Hippopotamus_amphibius
+|  +--| (59)
+|  |  +----------------------Myotis_myotis
++--| (53)
+   |     +--------Equus_caballus
+   |  +--| (86)
+   |  |  +----------Ceratotherium_simum
+   +--| (50)
+      |      +----------Canis_lupus_familiaris
+      |  +---| (95)
+      |  |   +---------Felis_catus
+      +--| (35)
+         +------------------------------------------------------Manis_javanica
+
+
+Consensus tree in newick format: 
+
+(Homo_sapiens:0.0304352558,Mus_musculus:0.1191131750,(((((Sus_scrofa:0.0007437358,Phacochoerus_africanus:0.0051984245)100:0.0419649926,(((Camelus_ferus:0.0011467159,Camelus_bactrianus:0.0000021079)96:0.0011875706,Camelus_dromedarius:0.0022974542)90:0.0012489513,(((Vicugna_pacos:0.0000000000,Lama_glama:0.0000000000):0.0000021079,Lama_guanicoe:0.0000021079)63:0.0000021079,Vicugna_vicugna:0.0011455028)94:0.0034052126)98:0.0221699267)65:0.0055834208,((((((Bos_taurus:0.0011396745,(((Bos_indicus:0.0000000000,Bison_bonasus:0.0000000000):0.0000021079,Bison_bison:0.0000021079)41:0.0000021079,Bos_grunniens:0.0011396650)41:0.0000021079)95:0.0044795901,Bubalus_bubalis:0.0037061056)97:0.0049614945,((Cervus_elaphus:0.0074397082,Odocoileus_virginianus:0.0083065907)99:0.0114877568,Moschus_berezovskii:0.0061334983)67:0.0020592135)47:0.0000022442,(Capra_hircus:0.0010002772,Ovis_aries:0.0048204165)90:0.0049533078)68:0.0023775728,Giraffa_tippelskirchi:0.0204995511)100:0.0274568436,(((Tursiops_truncatus:0.0011720325,Delphinapterus_leucas:0.0011317156)96:0.0012596128,Balaenoptera_musculus:0.0058095059)100:0.0116633741,Hippopotamus_amphibius:0.0336145801)83:0.0061749312)97:0.0159379017):0.0049904052,Myotis_myotis:0.0574283149)59:0.0037250761,((Equus_caballus:0.0242138423,Ceratotherium_simum:0.0281998754)86:0.0095799904,((Canis_lupus_familiaris:0.0279662843,Felis_catus:0.0266876566)95:0.0105423618,Manis_javanica:0.1348290347)35:0.0028424691)50:0.0017791085)53:0.0067825968)61;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t STIMATE.cds.treefile -m "TPM2u{0.583302,7.1309}+F{0.225504,0.264485,0.291022,0.218989}+I{0.575684}+R2{0.340037,1.01418,0.0842789,7.77351}" --length 882
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/STIMATE.codon.filt.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/STIMATE.codon.filt.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 12 22:24:48 2026
+Total CPU time used: 4.774271 seconds (0h:0m:4s)
+Total wall-clock time used: 5.14398098 seconds (0h:0m:5s)
+

@@ -1,0 +1,340 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ATP2A2.codon.filt.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 sequences with 2991 nucleotide sites
+Number of constant sites: 2252 (= 75.2925% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 2252 (= 75.2925% of all sites)
+Number of parsimony informative sites: 466
+Number of distinct site patterns: 544
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I+R2
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+TPM3u+I+R2       -12442.677   25021.354 -   0.0185   25024.565 -   0.0218   25429.583 +    0.233
+TPM3+I+R2        -12442.695   25021.390 -   0.0182   25024.601 -   0.0215   25429.618 +    0.229
+TPM3+I+R2        -12442.695   25021.390 -   0.0182   25024.601 -   0.0215   25429.618 +    0.229
+HKY+I+R2         -12448.173   25030.345 - 0.000207   25033.462 - 0.000256   25432.570 +   0.0524
+K2P+I+R2         -12448.205   25030.410 -   0.0002   25033.528 - 0.000247   25432.636 +   0.0507
+K2P+I+R2         -12448.205   25030.410 -   0.0002   25033.528 - 0.000247   25432.636 +   0.0507
+TIM3+I+R2        -12440.554   25019.109 +   0.0569   25022.416 +    0.064   25433.341 -   0.0357
+TIM3e+I+R2       -12440.555   25019.111 +   0.0569   25022.418 +   0.0639   25433.343 -   0.0356
+TIM3e+I+R2       -12440.555   25019.111 +   0.0569   25022.418 +   0.0639   25433.343 -   0.0356
+TN+I+R2          -12445.780   25027.560 - 0.000832   25030.771 - 0.000981   25435.788 -   0.0105
+TNe+I+R2         -12445.804   25027.608 - 0.000812   25030.820 - 0.000958   25435.837 -   0.0102
+TNe+I+R2         -12445.804   25027.608 - 0.000812   25030.820 - 0.000958   25435.837 -   0.0102
+TPM2u+I+R2       -12447.336   25030.671 - 0.000176   25033.883 - 0.000207   25438.900 -  0.00221
+TPM2+I+R2        -12447.339   25030.678 - 0.000175   25033.890 - 0.000206   25438.907 -  0.00221
+TPM2+I+R2        -12447.339   25030.678 - 0.000175   25033.890 - 0.000206   25438.907 -  0.00221
+K3Pu+I+R2        -12447.420   25030.840 - 0.000161   25034.052 -  0.00019   25439.069 -  0.00203
+K3P+I+R2         -12447.422   25030.845 - 0.000161   25034.056 -  0.00019   25439.074 -  0.00203
+K3P+I+R2         -12447.422   25030.845 - 0.000161   25034.056 -  0.00019   25439.074 -  0.00203
+TIM2+I+R2        -12445.049   25028.098 - 0.000636   25031.405 - 0.000715   25442.330 - 0.000398
+TIM2e+I+R2       -12445.052   25028.103 - 0.000634   25031.410 - 0.000713   25442.335 - 0.000397
+TIM2e+I+R2       -12445.052   25028.103 - 0.000634   25031.410 - 0.000713   25442.335 - 0.000397
+TIM+I+R2         -12445.065   25028.130 - 0.000626   25031.437 - 0.000704   25442.362 - 0.000392
+TIMe+I+R2        -12445.066   25028.133 - 0.000625   25031.440 - 0.000703   25442.365 - 0.000391
+TIMe+I+R2        -12445.066   25028.133 - 0.000625   25031.440 - 0.000703   25442.365 - 0.000391
+TVM+I+R2         -12441.495   25022.991 -  0.00817   25026.395 -  0.00875   25443.226 - 0.000254
+TVMe+I+R2        -12441.508   25023.016 -  0.00807   25026.420 -  0.00864   25443.251 - 0.000251
+TVMe+I+R2        -12441.508   25023.016 -  0.00807   25026.420 -  0.00864   25443.251 - 0.000251
+TIM3+F+I+R2      -12435.399   25014.797 +    0.491   25018.400 +    0.477   25447.039 - 3.78e-05
+GTR+I+R2         -12439.473   25020.947 -   0.0227   25024.450 -   0.0232   25447.186 - 3.51e-05
+SYM+I+R2         -12439.474   25020.948 -   0.0227   25024.451 -   0.0231   25447.187 - 3.51e-05
+SYM+I+R2         -12439.474   25020.948 -   0.0227   25024.451 -   0.0231   25447.187 - 3.51e-05
+TPM3u+F+I+R2     -12440.179   25022.358 -   0.0112   25025.860 -   0.0114   25448.596 - 1.74e-05
+TN+F+I+R2        -12443.469   25028.937 - 0.000418   25032.440 - 0.000426   25455.176 - 6.47e-07
+HKY+F+I+R2       -12448.698   25037.397 - 6.08e-06   25040.801 - 6.52e-06   25457.632 - 1.89e-07
+GTR+F+I+R2       -12434.481   25016.963 +    0.166   25020.769 +    0.146   25461.212 - 3.16e-08
+TIM+F+I+R2       -12442.681   25029.362 - 0.000338   25032.965 - 0.000328   25461.604 -  2.6e-08
+TIM2+F+I+R2      -12442.925   25029.850 - 0.000265   25033.453 - 0.000257   25462.093 - 2.04e-08
+TVM+F+I+R2       -12439.180   25024.360 -  0.00412   25028.064 -   0.0038   25462.606 - 1.58e-08
+K3Pu+F+I+R2      -12447.855   25037.710 -  5.2e-06   25041.213 -  5.3e-06   25463.949 - 8.05e-09
+TPM2u+F+I+R2     -12448.025   25038.050 - 4.39e-06   25041.553 - 4.47e-06   25464.289 - 6.79e-09
+F81+I+R2         -13083.585   26299.171 - 6.21e-280   26302.195 - 8.05e-280   26695.393 - 3.17e-276
+JC+I+R2          -13083.614   26299.228 - 6.04e-280   26302.253 - 7.82e-280   26695.450 - 3.08e-276
+JC+I+R2          -13083.614   26299.228 - 6.04e-280   26302.253 - 7.82e-280   26695.450 - 3.08e-276
+JC+I+R3          -13083.328   26302.656 - 1.09e-280   26305.868 - 1.28e-280   26710.885 - 1.37e-279
+JC+I+G4          -13103.366   26336.733 - 4.33e-288   26339.666 - 5.87e-288   26726.951 - 4.45e-283
+F81+F+I+R2       -13091.815   26321.630 - 8.25e-285   26324.937 - 9.27e-285   26735.862 - 5.17e-285
+JC+R2            -13118.737   26367.474 - 9.15e-295   26370.407 - 1.24e-294   26757.693 - 9.39e-290
+JC+R3            -13117.445   26368.890 - 4.51e-295   26372.007 - 5.57e-295   26771.115 - 1.14e-292
+JC+G4            -13145.722   26419.444 - 4.75e-306   26422.288 - 6.73e-306   26803.659 - 9.8e-300
+JC+I             -13176.874   26481.748 - 1.4e-319   26484.592 - 1.99e-319   26865.964 - 2.9e-313
+JC               -13943.690   28013.380 -        0   28016.135 -        0   28391.592 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: TPM3u+F+I+R2
+
+Rate parameter R:
+
+  A-C: 1.6314
+  A-G: 9.7935
+  A-T: 1.0000
+  C-G: 1.6314
+  C-T: 9.7935
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2617
+  pi(C) = 0.2286
+  pi(G) = 0.2548
+  pi(T) = 0.255
+
+Rate matrix Q:
+
+  A    -1.009    0.1204    0.8059   0.08235
+  C    0.1379    -1.079    0.1343    0.8065
+  G    0.8279    0.1204    -1.031   0.08235
+  T   0.08453     0.723   0.08229   -0.8899
+
+Model of rate heterogeneity: Invar+FreeRate with 2 categories
+Proportion of invariable sites: 0.6701
+Site proportion and rates:  (0.2845,1.871) (0.04539,10.3)
+
+ Category  Relative_rate  Proportion
+  0         0              0.6701
+  1         1.871          0.2845
+  2         10.3           0.04539
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12429.2547 (s.e. 282.6828)
+Unconstrained log-likelihood (without tree): -9259.6660
+Number of free parameters (#branches + #model parameters): 71
+Akaike information criterion (AIC) score: 25000.5094
+Corrected Akaike information criterion (AICc) score: 25004.0119
+Bayesian information criterion (BIC) score: 25426.7481
+
+Total tree length (sum of branch lengths): 0.6805
+Sum of internal branch lengths: 0.2207 (32.4319% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---------------------Homo_sapiens
+|
++-----------------------------------------------------------Mus_musculus
+|
+|                       +--Sus_scrofa
+|           +-----------| (100)
+|           |           +--Phacochoerus_africanus
+|        +--| (49)
+|        |  |                                +**Bos_taurus
+|        |  |                             +--| (74)
+|        |  |                             |  |  +**Bos_indicus
+|        |  |                             |  +--| (77)
+|        |  |                             |     +----Bubalus_bubalis
+|        |  |                          +**| (67)
+|        |  |                          |  |  +--Bison_bison
+|        |  |                          |  +--| (94)
+|        |  |                          |     +**Bison_bonasus
+|        |  |                      +---| (100)
+|        |  |                      |   +--Bos_grunniens
+|        |  |                   +--| (72)
+|        |  |                   |  |       +--Capra_hircus
+|        |  |                   |  +-------| (100)
+|        |  |                   |          +--Ovis_aries
+|        |  |                +--| (72)
+|        |  |                |  +----Moschus_berezovskii
+|        |  |             +--| (47)
+|        |  |             |  +----Giraffa_tippelskirchi
+|        |  |   +---------| (100)
+|        |  |   |         |   +---Cervus_elaphus
+|        |  |   |         +---| (100)
+|        |  |   |             +----Odocoileus_virginianus
+|        |  +---| (100)
+|        |      |           +--Tursiops_truncatus
+|        |      |        +--| (100)
+|        |      |        |  +--Delphinapterus_leucas
+|        |      |  +-----| (100)
+|        |      |  |     +--Balaenoptera_musculus
+|        |      +--| (96)
+|        |         +--------Hippopotamus_amphibius
+|    +---| (100)
+|    |   |                          +--Camelus_ferus
+|    |   |                       +--| (99)
+|    |   |                       |  +**Camelus_bactrianus
+|    |   |                    +--| (96)
+|    |   |                    |  +**Camelus_dromedarius
+|    |   +--------------------| (100)
+|    |                        |     +**Vicugna_pacos
+|    |                        |  +--| (48)
+|    |                        |  |  +--Vicugna_vicugna
+|    |                        +--| (93)
+|    |                           |  +**Lama_guanicoe
+|    |                           +**| (92)
+|    |                              +**Lama_glama
++----| (98)
+     |     +-------Equus_caballus
+     |  +--| (99)
+     |  |  +-------Ceratotherium_simum
+     +**| (56)
+        |            +--------------------Canis_lupus_familiaris
+        |     +------| (100)
+        |     |      +---------------Felis_catus
+        |  +--| (94)
+        |  |  +------------------Manis_javanica
+        +--| (99)
+           +-----------------Myotis_myotis
+
+Tree in newick format:
+
+(Homo_sapiens:0.0447783286,Mus_musculus:0.1221107803,((((Sus_scrofa:0.0038690195,Phacochoerus_africanus:0.0013006630)100:0.0244277986,((((((((Bos_taurus:0.0003295044,(Bos_indicus:0.0000020702,Bubalus_bubalis:0.0110577859)77:0.0020649829)74:0.0006876228,(Bison_bison:0.0006756102,Bison_bonasus:0.0000009972)94:0.0003395088)67:0.0002714347,Bos_grunniens:0.0014234159)100:0.0091205090,(Capra_hircus:0.0066997569,Ovis_aries:0.0023441867)100:0.0162958908)72:0.0014618759,Moschus_berezovskii:0.0116685233)72:0.0010562582,Giraffa_tippelskirchi:0.0111558250)47:0.0007262932,(Cervus_elaphus:0.0086376311,Odocoileus_virginianus:0.0114696290)100:0.0087492427)100:0.0207088267,(((Tursiops_truncatus:0.0023731057,Delphinapterus_leucas:0.0007035128)100:0.0048929000,Balaenoptera_musculus:0.0077014287)100:0.0132787941,Hippopotamus_amphibius:0.0193719969)96:0.0033445713)100:0.0085478589)49:0.0021139986,(((Camelus_ferus:0.0006759526,Camelus_bactrianus:0.0003314189)99:0.0010084473,Camelus_dromedarius:0.0000009972)96:0.0058600215,((Vicugna_pacos:0.0000009972,Vicugna_vicugna:0.0006699990)48:0.0003813356,(Lama_guanicoe:0.0000009972,Lama_glama:0.0000009972)92:0.0002889531)93:0.0039460191)100:0.0432137990)100:0.0097127936,((Equus_caballus:0.0178268907,Ceratotherium_simum:0.0174003130)99:0.0053590869,(((Canis_lupus_familiaris:0.0447575256,Felis_catus:0.0328828932)100:0.0143778097,Manis_javanica:0.0393230431)94:0.0031925491,Myotis_myotis:0.0379422466)99:0.0046375158)56:0.0000027523)98:0.0109074353);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12429.395939
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---------------------Homo_sapiens
+| (98)
++-----------------------------------------------------------Mus_musculus
+|
+|                       +--Sus_scrofa
+|           +-----------| (100)
+|           |           +--Phacochoerus_africanus
+|        +--|
+|        |  |                                +--Bos_taurus
+|        |  |                             +--| (74)
+|        |  |                             |  |  +--Bos_indicus
+|        |  |                             |  +--| (77)
+|        |  |                             |     +----Bubalus_bubalis
+|        |  |                          +--| (67)
+|        |  |                          |  |  +--Bison_bison
+|        |  |                          |  +--| (94)
+|        |  |                          |     +--Bison_bonasus
+|        |  |                      +---| (100)
+|        |  |                      |   +--Bos_grunniens
+|        |  |                   +--| (72)
+|        |  |                   |  |       +--Capra_hircus
+|        |  |                   |  +-------| (100)
+|        |  |                   |          +--Ovis_aries
+|        |  |                +--| (72)
+|        |  |                |  +----Moschus_berezovskii
+|        |  |             +--| (47)
+|        |  |             |  +----Giraffa_tippelskirchi
+|        |  |   +---------| (100)
+|        |  |   |         |   +---Cervus_elaphus
+|        |  |   |         +---| (100)
+|        |  |   |             +----Odocoileus_virginianus
+|        |  +---| (100)
+|        |      |           +--Tursiops_truncatus
+|        |      |        +--| (100)
+|        |      |        |  +--Delphinapterus_leucas
+|        |      |  +-----| (100)
+|        |      |  |     +--Balaenoptera_musculus
+|        |      +--| (96)
+|        |         +--------Hippopotamus_amphibius
+|    +---| (49)
+|    |   |                          +--Camelus_ferus
+|    |   |                       +--| (99)
+|    |   |                       |  +--Camelus_bactrianus
+|    |   |                    +--| (96)
+|    |   |                    |  +--Camelus_dromedarius
+|    |   +--------------------| (100)
+|    |                        |     +--Vicugna_pacos
+|    |                        |  +--| (48)
+|    |                        |  |  |  +--Lama_guanicoe
+|    |                        |  |  +--| (92)
+|    |                        |  |     +--Lama_glama
+|    |                        +--| (93)
+|    |                           +--Vicugna_vicugna
++----| (100)
+     |     +-------Equus_caballus
+     |  +--| (99)
+     |  |  +-------Ceratotherium_simum
+     +--| (56)
+        |            +--------------------Canis_lupus_familiaris
+        |     +------| (100)
+        |     |      +---------------Felis_catus
+        |  +--| (94)
+        |  |  +------------------Manis_javanica
+        +--| (99)
+           +-----------------Myotis_myotis
+
+
+Consensus tree in newick format: 
+
+(Homo_sapiens:0.0448067926,Mus_musculus:0.1221151597,((((Sus_scrofa:0.0038685191,Phacochoerus_africanus:0.0012999667)100:0.0244442650,((((((((Bos_taurus:0.0003283729,(Bos_indicus:0.0000023052,Bubalus_bubalis:0.0110559911)77:0.0020645390)74:0.0006875408,(Bison_bison:0.0006754748,Bison_bonasus:0.0000023027)94:0.0003382219)67:0.0002714791,Bos_grunniens:0.0014228695)100:0.0091212975,(Capra_hircus:0.0067004713,Ovis_aries:0.0023431385)100:0.0162938622)72:0.0014623772,Moschus_berezovskii:0.0116658798)72:0.0010645596,Giraffa_tippelskirchi:0.0111573539)47:0.0006083115,(Cervus_elaphus:0.0086341580,Odocoileus_virginianus:0.0114774821)100:0.0088512912)100:0.0207730192,(((Tursiops_truncatus:0.0023734824,Delphinapterus_leucas:0.0007033870)100:0.0048883137,Balaenoptera_musculus:0.0077000553)100:0.0132921231,Hippopotamus_amphibius:0.0193547276)96:0.0033434325)100:0.0085640400):0.0021128338,(((Camelus_ferus:0.0006756570,Camelus_bactrianus:0.0003309902)99:0.0010085262,Camelus_dromedarius:0.0000023052)96:0.0058724074,((Vicugna_pacos:0.0000023027,(Lama_guanicoe:0.0000023027,Lama_glama:0.0000023027)92:0.0006694485)48:0.0003748104,Vicugna_vicugna:0.0002951011)93:0.0039342653)100:0.0432148514)49:0.0097223925,((Equus_caballus:0.0178219597,Ceratotherium_simum:0.0173984049)99:0.0053577837,(((Canis_lupus_familiaris:0.0447233050,Felis_catus:0.0328511618)100:0.0143802496,Manis_javanica:0.0393049707)94:0.0031887749,Myotis_myotis:0.0379363641)99:0.0046356622)56:0.0000021990)100:0.0108888441)98;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t ATP2A2.cds.treefile -m "TPM3u{1.63136,9.79354}+F{0.261704,0.228564,0.254774,0.254957}+I{0.670143}+R2{0.284468,1.87137,0.0453887,10.3033}" --length 2991
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ATP2A2.codon.filt.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ATP2A2.codon.filt.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 12 22:24:43 2026
+Total CPU time used: 6.228973 seconds (0h:0m:6s)
+Total wall-clock time used: 6.690360069 seconds (0h:0m:6s)
+

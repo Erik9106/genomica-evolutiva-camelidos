@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.012*0.43] read 51829 bases in 1 contigs
+[M::mp_idx_build@0.013*0.40] 406 blocks
+[M::mp_idx_build@0.017*0.47] collected syncmers
+[M::mp_idx_build@0.078*0.87] 30299 kmer-block pairs
+[M::mp_idx_print_stat] 28716 distinct k-mers; mean occ of infrequent k-mers: 1.06; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.092*0.83] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans STIMATE__Balaenoptera_musculus.locus.fna STIMATE__Balaenoptera_musculus.q.faa
+[M::main] Real time: 0.110 sec; CPU: 0.085 sec; Peak RSS: 0.067 GB

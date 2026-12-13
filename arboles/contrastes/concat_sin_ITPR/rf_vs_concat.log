@@ -1,0 +1,21 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
+Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -rf /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/arboles/concat/concat.treefile concat_sin_ITPR.treefile --prefix rf_vs_concat -quiet
+Seed:    69359 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 12 22:58:53 2026
+Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading tree(s) file concat_sin_ITPR.treefile ...
+1 tree(s) loaded (0 rooted and 1 unrooted)
+Reading tree(s) file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/arboles/concat/concat.treefile ...
+1 tree(s) loaded (0 rooted and 1 unrooted)
+Computing Robinson-Foulds distances between two sets of trees
+Robinson-Foulds distances printed to rf_vs_concat.rfdist
+Date and Time: Sat Dec 12 22:58:53 2026

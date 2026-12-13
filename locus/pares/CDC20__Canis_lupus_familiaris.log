@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.009*0.76] read 3718 bases in 1 contigs
+[M::mp_idx_build@0.010*0.71] 30 blocks
+[M::mp_idx_build@0.011*0.67] collected syncmers
+[M::mp_idx_build@0.092*0.95] 2762 kmer-block pairs
+[M::mp_idx_print_stat] 2755 distinct k-mers; mean occ of infrequent k-mers: 1.00; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.102*0.92] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans CDC20__Canis_lupus_familiaris.locus.fna CDC20__Canis_lupus_familiaris.q.faa
+[M::main] Real time: 0.117 sec; CPU: 0.100 sec; Peak RSS: 0.065 GB

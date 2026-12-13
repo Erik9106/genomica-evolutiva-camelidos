@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.006*0.36] read 42130 bases in 1 contigs
+[M::mp_idx_build@0.007*0.33] 330 blocks
+[M::mp_idx_build@0.008*0.42] collected syncmers
+[M::mp_idx_build@0.132*0.96] 16573 kmer-block pairs
+[M::mp_idx_print_stat] 16111 distinct k-mers; mean occ of infrequent k-mers: 1.03; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.147*0.92] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans PLCZ1__Hippopotamus_amphibius.locus.fna PLCZ1__Hippopotamus_amphibius.q.faa
+[M::main] Real time: 0.165 sec; CPU: 0.142 sec; Peak RSS: 0.066 GB

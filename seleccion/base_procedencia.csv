@@ -1,0 +1,399 @@
+gen,taxon,aa,procedencia
+ACTL7A,Homo_sapiens,435,OE1 rehacer/final
+ACTL7A,Mus_musculus,440,OE1 rehacer/final
+ACTL7A,Bos_taurus,438,OE1 rehacer/final
+ACTL7A,Capra_hircus,438,OE1 rehacer/final
+ACTL7A,Ovis_aries,438,OE1 rehacer/final
+ACTL7A,Tursiops_truncatus,419,OE1 rehacer/final
+ACTL7A,Camelus_ferus,440,OE1 rehacer/final
+ACTL7A,Camelus_bactrianus,440,OE1 rehacer/final
+ACTL7A,Camelus_dromedarius,440,OE1 rehacer/final
+ACTL7A,Vicugna_pacos,523,OE1 rehacer/final
+ACTL7A,Vicugna_vicugna,522,OE1 rehacer/final
+ACTL7A,Lama_guanicoe,523,OE1 rehacer/final
+ACTL7A,Lama_glama,523,OE1 rehacer/final
+ACTL7A,Sus_scrofa,439,OE1 rehacer/final
+ACTL7A,Bos_indicus,438,ampliacion_bovidos/alineamientos/in
+ACTL7A,Bos_grunniens,438,ampliacion_bovidos/alineamientos/in
+ACTL7A,Bubalus_bubalis,438,ampliacion_bovidos/alineamientos/in
+ACTL7A,Bison_bison,438,ampliacion_bovidos/alineamientos/in
+ACTL7A,Bison_bonasus,438,ampliacion_bovidos/alineamientos/in
+ACTL9,Homo_sapiens,416,OE1 rehacer/final
+ACTL9,Mus_musculus,415,OE1 rehacer/final
+ACTL9,Sus_scrofa,416,OE1 rehacer/final
+ACTL9,Bos_taurus,416,OE1 rehacer/final
+ACTL9,Capra_hircus,416,OE1 rehacer/final
+ACTL9,Ovis_aries,416,OE1 rehacer/final
+ACTL9,Tursiops_truncatus,416,OE1 rehacer/final
+ACTL9,Camelus_ferus,416,OE1 rehacer/final
+ACTL9,Camelus_bactrianus,416,OE1 rehacer/final
+ACTL9,Camelus_dromedarius,416,OE1 rehacer/final
+ACTL9,Vicugna_pacos,452,OE1 rehacer/final
+ACTL9,Vicugna_vicugna,452,OE1 rehacer/final
+ACTL9,Lama_guanicoe,452,OE1 rehacer/final
+ACTL9,Lama_glama,452,OE1 rehacer/final
+ACTL9,Bos_indicus,416,ampliacion_bovidos/alineamientos/in
+ACTL9,Bos_grunniens,416,ampliacion_bovidos/alineamientos/in
+ACTL9,Bubalus_bubalis,416,ampliacion_bovidos/alineamientos/in
+ACTL9,Bison_bison,416,ampliacion_bovidos/alineamientos/in
+ACTL9,Bison_bonasus,416,ampliacion_bovidos/alineamientos/in
+ATP2A2,Homo_sapiens,1042,OE1 rehacer/final
+ATP2A2,Mus_musculus,1044,OE1 rehacer/final
+ATP2A2,Sus_scrofa,1042,OE1 rehacer/final
+ATP2A2,Bos_taurus,1042,OE1 rehacer/final
+ATP2A2,Capra_hircus,1042,OE1 rehacer/final
+ATP2A2,Ovis_aries,1042,OE1 rehacer/final
+ATP2A2,Tursiops_truncatus,1042,OE1 rehacer/final
+ATP2A2,Camelus_ferus,1042,OE1 rehacer/final
+ATP2A2,Camelus_bactrianus,1042,OE1 rehacer/final
+ATP2A2,Camelus_dromedarius,1042,OE1 rehacer/final
+ATP2A2,Vicugna_pacos,1042,OE1 rehacer/final
+ATP2A2,Vicugna_vicugna,1042,OE1 rehacer/final
+ATP2A2,Lama_guanicoe,1042,OE1 rehacer/final
+ATP2A2,Lama_glama,1042,OE1 rehacer/final
+ATP2A2,Bos_indicus,997,ampliacion_bovidos/alineamientos/in
+ATP2A2,Bos_grunniens,1042,ampliacion_bovidos/alineamientos/in
+ATP2A2,Bubalus_bubalis,997,ampliacion_bovidos/alineamientos/in
+ATP2A2,Bison_bison,1042,ampliacion_bovidos/alineamientos/in
+ATP2A2,Bison_bonasus,1042,ampliacion_bovidos/alineamientos/in
+ATP2B1,Homo_sapiens,1220,OE1 rehacer/final
+ATP2B1,Mus_musculus,1220,OE1 rehacer/final
+ATP2B1,Sus_scrofa,1220,OE1 rehacer/final
+ATP2B1,Bos_taurus,1220,correccion_bos_taurus/estado_corregido (4 residuos distintos del OE1)
+ATP2B1,Capra_hircus,1220,OE1 rehacer/final
+ATP2B1,Ovis_aries,1220,OE1 rehacer/final
+ATP2B1,Tursiops_truncatus,1220,OE1 rehacer/final
+ATP2B1,Camelus_ferus,1220,OE1 rehacer/final
+ATP2B1,Camelus_bactrianus,1220,OE1 rehacer/final
+ATP2B1,Camelus_dromedarius,1220,OE1 rehacer/final
+ATP2B1,Vicugna_pacos,1220,OE1 rehacer/final
+ATP2B1,Vicugna_vicugna,1220,OE1 rehacer/final
+ATP2B1,Lama_guanicoe,1220,OE1 rehacer/final
+ATP2B1,Lama_glama,1220,OE1 rehacer/final
+ATP2B1,Bos_indicus,1220,ampliacion_bovidos/alineamientos/in
+ATP2B1,Bos_grunniens,1220,ampliacion_bovidos/alineamientos/in
+ATP2B1,Bubalus_bubalis,1220,ampliacion_bovidos/alineamientos/in
+ATP2B1,Bison_bison,1220,ampliacion_bovidos/alineamientos/in
+ATP2B1,Bison_bonasus,1220,ampliacion_bovidos/alineamientos/in
+CALM1,Homo_sapiens,149,OE1 rehacer/final
+CALM1,Mus_musculus,149,OE1 rehacer/final
+CALM1,Sus_scrofa,149,OE1 rehacer/final
+CALM1,Bos_taurus,149,OE1 rehacer/final
+CALM1,Capra_hircus,149,OE1 rehacer/final
+CALM1,Ovis_aries,149,OE1 rehacer/final
+CALM1,Tursiops_truncatus,149,OE1 rehacer/final
+CALM1,Camelus_ferus,149,OE1 rehacer/final
+CALM1,Camelus_bactrianus,149,OE1 rehacer/final
+CALM1,Camelus_dromedarius,149,OE1 rehacer/final
+CALM1,Vicugna_pacos,149,OE1 rehacer/final
+CALM1,Vicugna_vicugna,149,OE1 rehacer/final
+CALM1,Lama_guanicoe,149,OE1 rehacer/final
+CALM1,Lama_glama,149,OE1 rehacer/final
+CALM1,Bos_indicus,149,ampliacion_bovidos/alineamientos/in
+CALM1,Bos_grunniens,149,ampliacion_bovidos/alineamientos/in
+CALM1,Bubalus_bubalis,149,ampliacion_bovidos/alineamientos/in
+CALM1,Bison_bison,148,ampliacion_bovidos/alineamientos/in
+CALM1,Bison_bonasus,148,ampliacion_bovidos/alineamientos/in
+CAMK2G,Homo_sapiens,518,OE1 rehacer/final
+CAMK2G,Mus_musculus,518,OE1 rehacer/final
+CAMK2G,Sus_scrofa,518,OE1 rehacer/final
+CAMK2G,Bos_taurus,518,OE1 rehacer/final
+CAMK2G,Capra_hircus,518,OE1 rehacer/final
+CAMK2G,Ovis_aries,518,OE1 rehacer/final
+CAMK2G,Tursiops_truncatus,518,OE1 rehacer/final
+CAMK2G,Camelus_ferus,518,OE1 rehacer/final
+CAMK2G,Camelus_bactrianus,518,OE1 rehacer/final
+CAMK2G,Camelus_dromedarius,518,OE1 rehacer/final
+CAMK2G,Vicugna_pacos,518,OE1 rehacer/final
+CAMK2G,Vicugna_vicugna,496,OE1 rehacer/final
+CAMK2G,Lama_guanicoe,518,OE1 rehacer/final
+CAMK2G,Lama_glama,518,OE1 rehacer/final
+CAMK2G,Bos_indicus,518,ampliacion_bovidos/alineamientos/in
+CAMK2G,Bos_grunniens,518,ampliacion_bovidos/alineamientos/in
+CAMK2G,Bubalus_bubalis,518,ampliacion_bovidos/alineamientos/in
+CAMK2G,Bison_bison,518,ampliacion_bovidos/alineamientos/in
+CAMK2G,Bison_bonasus,518,ampliacion_bovidos/alineamientos/in
+CCNB1,Homo_sapiens,433,OE1 rehacer/final
+CCNB1,Mus_musculus,430,OE1 rehacer/final
+CCNB1,Sus_scrofa,435,OE1 rehacer/final
+CCNB1,Bos_taurus,427,OE1 rehacer/final
+CCNB1,Capra_hircus,427,OE1 rehacer/final
+CCNB1,Ovis_aries,427,OE1 rehacer/final
+CCNB1,Tursiops_truncatus,433,OE1 rehacer/final
+CCNB1,Camelus_ferus,439,OE1 rehacer/final
+CCNB1,Camelus_bactrianus,441,OE1 rehacer/final
+CCNB1,Camelus_dromedarius,441,OE1 rehacer/final
+CCNB1,Vicugna_pacos,447,OE1 rehacer/final
+CCNB1,Vicugna_vicugna,447,OE1 rehacer/final
+CCNB1,Lama_guanicoe,441,OE1 rehacer/final
+CCNB1,Lama_glama,441,OE1 rehacer/final
+CCNB1,Bos_indicus,427,ampliacion_bovidos/alineamientos/in
+CCNB1,Bos_grunniens,427,ampliacion_bovidos/alineamientos/in
+CCNB1,Bubalus_bubalis,427,ampliacion_bovidos/alineamientos/in
+CCNB1,Bison_bison,427,ampliacion_bovidos/alineamientos/in
+CCNB1,Bison_bonasus,427,ampliacion_bovidos/alineamientos/in
+CDC20,Homo_sapiens,499,OE1 rehacer/final
+CDC20,Mus_musculus,499,OE1 rehacer/final
+CDC20,Sus_scrofa,499,OE1 rehacer/final
+CDC20,Bos_taurus,499,correccion_bos_taurus/estado_corregido (1 residuos distintos del OE1)
+CDC20,Capra_hircus,499,OE1 rehacer/final
+CDC20,Ovis_aries,499,OE1 rehacer/final
+CDC20,Tursiops_truncatus,499,OE1 rehacer/final
+CDC20,Camelus_ferus,499,OE1 rehacer/final
+CDC20,Camelus_bactrianus,499,OE1 rehacer/final
+CDC20,Camelus_dromedarius,499,OE1 rehacer/final
+CDC20,Vicugna_pacos,499,OE1 rehacer/final
+CDC20,Vicugna_vicugna,499,OE1 rehacer/final
+CDC20,Lama_guanicoe,499,OE1 rehacer/final
+CDC20,Lama_glama,499,OE1 rehacer/final
+CDC20,Bos_indicus,499,ampliacion_bovidos/alineamientos/in
+CDC20,Bos_grunniens,499,ampliacion_bovidos/alineamientos/in
+CDC20,Bubalus_bubalis,499,ampliacion_bovidos/alineamientos/in
+CDC20,Bison_bison,499,ampliacion_bovidos/alineamientos/in
+CDC20,Bison_bonasus,499,ampliacion_bovidos/alineamientos/in
+CDK1,Homo_sapiens,297,OE1 rehacer/final
+CDK1,Mus_musculus,297,OE1 rehacer/final
+CDK1,Sus_scrofa,297,OE1 rehacer/final
+CDK1,Bos_taurus,297,correccion_bos_taurus/estado_corregido (1 residuos distintos del OE1)
+CDK1,Capra_hircus,297,OE1 rehacer/final
+CDK1,Ovis_aries,297,OE1 rehacer/final
+CDK1,Tursiops_truncatus,297,OE1 rehacer/final
+CDK1,Camelus_ferus,297,OE1 rehacer/final
+CDK1,Camelus_bactrianus,297,OE1 rehacer/final
+CDK1,Camelus_dromedarius,297,OE1 rehacer/final
+CDK1,Vicugna_pacos,297,OE1 rehacer/final
+CDK1,Vicugna_vicugna,297,OE1 rehacer/final
+CDK1,Lama_guanicoe,297,OE1 rehacer/final
+CDK1,Lama_glama,297,OE1 rehacer/final
+CDK1,Bos_indicus,297,ampliacion_bovidos/alineamientos/in
+CDK1,Bos_grunniens,297,ampliacion_bovidos/alineamientos/in
+CDK1,Bubalus_bubalis,297,ampliacion_bovidos/alineamientos/in
+CDK1,Bison_bison,297,ampliacion_bovidos/alineamientos/in
+CDK1,Bison_bonasus,297,ampliacion_bovidos/alineamientos/in
+FBXO43,Homo_sapiens,708,OE1 rehacer/final
+FBXO43,Mus_musculus,641,OE1 rehacer/final
+FBXO43,Sus_scrofa,670,OE1 rehacer/final
+FBXO43,Bos_taurus,690,OE1 rehacer/final
+FBXO43,Capra_hircus,880,OE1 rehacer/final
+FBXO43,Ovis_aries,674,OE1 rehacer/final
+FBXO43,Tursiops_truncatus,681,OE1 rehacer/final
+FBXO43,Camelus_ferus,681,OE1 rehacer/final
+FBXO43,Camelus_bactrianus,852,OE1 rehacer/final
+FBXO43,Camelus_dromedarius,673,OE1 rehacer/final
+FBXO43,Vicugna_pacos,675,OE1 rehacer/final
+FBXO43,Vicugna_vicugna,675,OE1 rehacer/final
+FBXO43,Lama_guanicoe,675,OE1 rehacer/final
+FBXO43,Lama_glama,675,OE1 rehacer/final
+FBXO43,Bos_indicus,673,ampliacion_bovidos/alineamientos/in
+FBXO43,Bos_grunniens,673,ampliacion_bovidos/alineamientos/in
+FBXO43,Bubalus_bubalis,673,ampliacion_bovidos/alineamientos/in
+FBXO43,Bison_bison,690,ampliacion_bovidos/alineamientos/in
+FBXO43,Bison_bonasus,690,ampliacion_bovidos/alineamientos/in
+ITPR1,Homo_sapiens,2695,OE1 rehacer/final
+ITPR1,Mus_musculus,2694,OE1 rehacer/final
+ITPR1,Sus_scrofa,2694,OE1 rehacer/final
+ITPR1,Bos_taurus,2709,correccion_bos_taurus/estado_corregido (2 residuos distintos del OE1)
+ITPR1,Capra_hircus,2694,OE1 rehacer/final
+ITPR1,Ovis_aries,2694,OE1 rehacer/final
+ITPR1,Tursiops_truncatus,2808,OE1 rehacer/final
+ITPR1,Camelus_ferus,2694,OE1 rehacer/final
+ITPR1,Camelus_bactrianus,2694,OE1 rehacer/final
+ITPR1,Camelus_dromedarius,2694,OE1 rehacer/final
+ITPR1,Vicugna_pacos,2709,OE1 rehacer/final
+ITPR1,Vicugna_vicugna,2709,OE1 rehacer/final
+ITPR1,Lama_guanicoe,2709,OE1 rehacer/final
+ITPR1,Lama_glama,2709,OE1 rehacer/final
+ITPR1,Bos_indicus,2709,ampliacion_bovidos/alineamientos/in
+ITPR1,Bos_grunniens,2709,ampliacion_bovidos/alineamientos/in
+ITPR1,Bubalus_bubalis,2709,ampliacion_bovidos/alineamientos/in
+ITPR1,Bison_bison,2709,ampliacion_bovidos/alineamientos/in
+ITPR1,Bison_bonasus,2709,ampliacion_bovidos/alineamientos/in
+ITPR2,Homo_sapiens,2701,OE1 rehacer/final
+ITPR2,Mus_musculus,2701,OE1 rehacer/final
+ITPR2,Sus_scrofa,2702,OE1 rehacer/final
+ITPR2,Bos_taurus,2701,correccion_bos_taurus/estado_corregido (7 residuos distintos del OE1)
+ITPR2,Capra_hircus,2701,OE1 rehacer/final
+ITPR2,Ovis_aries,2701,OE1 rehacer/final
+ITPR2,Tursiops_truncatus,2701,OE1 rehacer/final
+ITPR2,Camelus_ferus,2701,OE1 rehacer/final
+ITPR2,Camelus_bactrianus,2701,OE1 rehacer/final
+ITPR2,Camelus_dromedarius,2701,OE1 rehacer/final
+ITPR2,Vicugna_pacos,2701,OE1 rehacer/final
+ITPR2,Vicugna_vicugna,2701,OE1 rehacer/final
+ITPR2,Lama_guanicoe,2701,OE1 rehacer/final
+ITPR2,Lama_glama,2701,OE1 rehacer/final
+ITPR2,Bos_indicus,2701,ampliacion_bovidos/alineamientos/in
+ITPR2,Bos_grunniens,2701,ampliacion_bovidos/alineamientos/in
+ITPR2,Bubalus_bubalis,2701,ampliacion_bovidos/alineamientos/in
+ITPR2,Bison_bison,2701,ampliacion_bovidos/alineamientos/in
+ITPR2,Bison_bonasus,2701,ampliacion_bovidos/alineamientos/in
+ITPR3,Homo_sapiens,2671,OE1 rehacer/final
+ITPR3,Mus_musculus,2670,OE1 rehacer/final
+ITPR3,Sus_scrofa,2671,OE1 rehacer/final
+ITPR3,Bos_taurus,2664,correccion_bos_taurus/estado_corregido (9 residuos distintos del OE1)
+ITPR3,Capra_hircus,2664,OE1 rehacer/final
+ITPR3,Ovis_aries,2664,OE1 rehacer/final
+ITPR3,Tursiops_truncatus,2671,OE1 rehacer/final
+ITPR3,Camelus_ferus,2671,OE1 rehacer/final
+ITPR3,Camelus_bactrianus,2671,OE1 rehacer/final
+ITPR3,Camelus_dromedarius,2671,OE1 rehacer/final
+ITPR3,Vicugna_pacos,2671,OE1 rehacer/final
+ITPR3,Vicugna_vicugna,2671,OE1 rehacer/final
+ITPR3,Lama_guanicoe,2671,OE1 rehacer/final
+ITPR3,Lama_glama,2671,OE1 rehacer/final
+ITPR3,Bos_indicus,2664,ampliacion_bovidos/alineamientos/in
+ITPR3,Bos_grunniens,2664,ampliacion_bovidos/alineamientos/in
+ITPR3,Bubalus_bubalis,2664,ampliacion_bovidos/alineamientos/in
+ITPR3,Bison_bison,2664,ampliacion_bovidos/alineamientos/in
+ITPR3,Bison_bonasus,2664,ampliacion_bovidos/alineamientos/in
+MARCKS,Homo_sapiens,332,OE1 rehacer/final
+MARCKS,Mus_musculus,309,OE1 rehacer/final
+MARCKS,Sus_scrofa,332,OE1 rehacer/final
+MARCKS,Bos_taurus,333,OE1 rehacer/final
+MARCKS,Capra_hircus,333,OE1 rehacer/final
+MARCKS,Ovis_aries,333,OE1 rehacer/final
+MARCKS,Tursiops_truncatus,334,OE1 rehacer/final
+MARCKS,Camelus_ferus,333,OE1 rehacer/final
+MARCKS,Camelus_bactrianus,333,OE1 rehacer/final
+MARCKS,Camelus_dromedarius,334,OE1 rehacer/final
+MARCKS,Vicugna_pacos,333,OE1 rehacer/final
+MARCKS,Vicugna_vicugna,333,OE1 rehacer/final
+MARCKS,Lama_guanicoe,333,OE1 rehacer/final
+MARCKS,Lama_glama,333,OE1 rehacer/final
+MARCKS,Bos_indicus,333,ampliacion_bovidos/alineamientos/in
+MARCKS,Bos_grunniens,333,ampliacion_bovidos/alineamientos/in
+MARCKS,Bubalus_bubalis,333,ampliacion_bovidos/alineamientos/in
+MARCKS,Bison_bison,333,ampliacion_bovidos/alineamientos/in
+MARCKS,Bison_bonasus,333,ampliacion_bovidos/alineamientos/in
+ORAI1,Homo_sapiens,301,OE1 rehacer/final
+ORAI1,Mus_musculus,304,OE1 rehacer/final
+ORAI1,Sus_scrofa,306,OE1 rehacer/final
+ORAI1,Bos_taurus,303,OE1 rehacer/final
+ORAI1,Capra_hircus,306,OE1 rehacer/final
+ORAI1,Ovis_aries,304,OE1 rehacer/final
+ORAI1,Tursiops_truncatus,303,OE1 rehacer/final
+ORAI1,Camelus_ferus,306,OE1 rehacer/final
+ORAI1,Camelus_bactrianus,306,OE1 rehacer/final
+ORAI1,Camelus_dromedarius,306,OE1 rehacer/final
+ORAI1,Vicugna_pacos,306,OE1 rehacer/final
+ORAI1,Vicugna_vicugna,306,OE1 rehacer/final
+ORAI1,Lama_guanicoe,306,OE1 rehacer/final
+ORAI1,Lama_glama,306,OE1 rehacer/final
+ORAI1,Bos_indicus,303,ampliacion_bovidos/alineamientos/in
+ORAI1,Bos_grunniens,303,ampliacion_bovidos/alineamientos/in
+ORAI1,Bubalus_bubalis,301,ampliacion_bovidos/alineamientos/in
+ORAI1,Bison_bison,303,ampliacion_bovidos/alineamientos/in
+ORAI1,Bison_bonasus,303,ampliacion_bovidos/alineamientos/in
+PLCZ1,Homo_sapiens,608,OE1 rehacer/final
+PLCZ1,Mus_musculus,647,OE1 rehacer/final
+PLCZ1,Sus_scrofa,636,OE1 rehacer/final
+PLCZ1,Bos_taurus,634,OE1 rehacer/final
+PLCZ1,Capra_hircus,634,OE1 rehacer/final
+PLCZ1,Ovis_aries,626,OE1 rehacer/final
+PLCZ1,Tursiops_truncatus,636,OE1 rehacer/final
+PLCZ1,Camelus_ferus,647,OE1 rehacer/final
+PLCZ1,Camelus_bactrianus,644,OE1 rehacer/final
+PLCZ1,Camelus_dromedarius,647,OE1 rehacer/final
+PLCZ1,Vicugna_pacos,634,OE1 rehacer/final
+PLCZ1,Vicugna_vicugna,634,OE1 rehacer/final
+PLCZ1,Lama_guanicoe,634,OE1 rehacer/final
+PLCZ1,Lama_glama,634,OE1 rehacer/final
+PLCZ1,Bos_indicus,634,ampliacion_bovidos/alineamientos/in
+PLCZ1,Bos_grunniens,666,ampliacion_bovidos/alineamientos/in
+PLCZ1,Bubalus_bubalis,626,ampliacion_bovidos/alineamientos/in
+PLCZ1,Bison_bison,630,ampliacion_bovidos/alineamientos/in
+PLCZ1,Bison_bonasus,630,ampliacion_bovidos/alineamientos/in
+PLK1,Homo_sapiens,603,OE1 rehacer/final
+PLK1,Mus_musculus,603,OE1 rehacer/final
+PLK1,Sus_scrofa,604,OE1 rehacer/final
+PLK1,Bos_taurus,602,correccion_bos_taurus/estado_corregido (1 residuos distintos del OE1)
+PLK1,Capra_hircus,602,OE1 rehacer/final
+PLK1,Ovis_aries,602,OE1 rehacer/final
+PLK1,Tursiops_truncatus,604,OE1 rehacer/final
+PLK1,Camelus_ferus,604,OE1 rehacer/final
+PLK1,Camelus_bactrianus,604,OE1 rehacer/final
+PLK1,Camelus_dromedarius,604,OE1 rehacer/final
+PLK1,Vicugna_pacos,604,OE1 rehacer/final
+PLK1,Vicugna_vicugna,604,OE1 rehacer/final
+PLK1,Lama_guanicoe,604,OE1 rehacer/final
+PLK1,Lama_glama,604,OE1 rehacer/final
+PLK1,Bos_indicus,602,ampliacion_bovidos/alineamientos/in
+PLK1,Bos_grunniens,602,ampliacion_bovidos/alineamientos/in
+PLK1,Bubalus_bubalis,602,ampliacion_bovidos/alineamientos/in
+PLK1,Bison_bison,602,ampliacion_bovidos/alineamientos/in
+PLK1,Bison_bonasus,602,ampliacion_bovidos/alineamientos/in
+STIM1,Homo_sapiens,685,OE1 rehacer/final
+STIM1,Mus_musculus,685,OE1 rehacer/final
+STIM1,Sus_scrofa,685,OE1 rehacer/final
+STIM1,Bos_taurus,683,OE1 rehacer/final
+STIM1,Capra_hircus,683,OE1 rehacer/final
+STIM1,Ovis_aries,683,OE1 rehacer/final
+STIM1,Tursiops_truncatus,686,OE1 rehacer/final
+STIM1,Camelus_ferus,685,OE1 rehacer/final
+STIM1,Camelus_bactrianus,685,OE1 rehacer/final
+STIM1,Camelus_dromedarius,685,OE1 rehacer/final
+STIM1,Vicugna_pacos,685,OE1 rehacer/final
+STIM1,Vicugna_vicugna,685,OE1 rehacer/final
+STIM1,Lama_guanicoe,685,OE1 rehacer/final
+STIM1,Lama_glama,685,OE1 rehacer/final
+STIM1,Bos_indicus,683,ampliacion_bovidos/alineamientos/in
+STIM1,Bos_grunniens,683,ampliacion_bovidos/alineamientos/in
+STIM1,Bubalus_bubalis,683,ampliacion_bovidos/alineamientos/in
+STIM1,Bison_bison,683,ampliacion_bovidos/alineamientos/in
+STIM1,Bison_bonasus,683,ampliacion_bovidos/alineamientos/in
+STIMATE,Homo_sapiens,294,OE1 rehacer/final
+STIMATE,Mus_musculus,288,OE1 rehacer/final
+STIMATE,Sus_scrofa,294,OE1 rehacer/final
+STIMATE,Bos_taurus,294,correccion_bos_taurus/estado_corregido (1 residuos distintos del OE1)
+STIMATE,Capra_hircus,294,OE1 rehacer/final
+STIMATE,Ovis_aries,294,OE1 rehacer/final
+STIMATE,Tursiops_truncatus,294,OE1 rehacer/final
+STIMATE,Camelus_ferus,294,OE1 rehacer/final
+STIMATE,Camelus_bactrianus,294,OE1 rehacer/final
+STIMATE,Vicugna_pacos,294,OE1 rehacer/final
+STIMATE,Vicugna_vicugna,294,OE1 rehacer/final
+STIMATE,Lama_guanicoe,294,OE1 rehacer/final
+STIMATE,Lama_glama,294,OE1 rehacer/final
+STIMATE,Camelus_dromedarius,294,OE1 rehacer/final
+STIMATE,Bos_indicus,294,ampliacion_bovidos/alineamientos/in
+STIMATE,Bos_grunniens,294,ampliacion_bovidos/alineamientos/in
+STIMATE,Bubalus_bubalis,294,ampliacion_bovidos/alineamientos/in
+STIMATE,Bison_bison,294,ampliacion_bovidos/alineamientos/in
+STIMATE,Bison_bonasus,294,ampliacion_bovidos/alineamientos/in
+WBP2NL,Homo_sapiens,309,OE1 rehacer/final
+WBP2NL,Mus_musculus,359,OE1 rehacer/final
+WBP2NL,Sus_scrofa,354,OE1 rehacer/final
+WBP2NL,Bos_taurus,313,OE1 rehacer/final
+WBP2NL,Capra_hircus,322,OE1 rehacer/final
+WBP2NL,Ovis_aries,342,OE1 rehacer/final
+WBP2NL,Tursiops_truncatus,273,OE1 rehacer/final
+WBP2NL,Camelus_ferus,311,OE1 rehacer/final
+WBP2NL,Camelus_dromedarius,314,OE1 rehacer/final
+WBP2NL,Vicugna_pacos,304,OE1 rehacer/final
+WBP2NL,Vicugna_vicugna,304,OE1 rehacer/final
+WBP2NL,Lama_guanicoe,304,OE1 rehacer/final
+WBP2NL,Lama_glama,304,OE1 rehacer/final
+WBP2NL,Camelus_bactrianus,314,OE1 rehacer/final
+WBP2NL,Bos_indicus,306,ampliacion_bovidos/alineamientos/in
+WBP2NL,Bubalus_bubalis,320,ampliacion_bovidos/alineamientos/in
+WBP2NL,Bison_bison,313,ampliacion_bovidos/alineamientos/in
+WBP2NL,Bison_bonasus,313,ampliacion_bovidos/alineamientos/in
+WEE2,Homo_sapiens,567,OE1 rehacer/final
+WEE2,Mus_musculus,555,OE1 rehacer/final
+WEE2,Sus_scrofa,565,OE1 rehacer/final
+WEE2,Bos_taurus,566,OE1 rehacer/final
+WEE2,Capra_hircus,566,OE1 rehacer/final
+WEE2,Ovis_aries,566,OE1 rehacer/final
+WEE2,Tursiops_truncatus,569,OE1 rehacer/final
+WEE2,Camelus_ferus,564,OE1 rehacer/final
+WEE2,Camelus_bactrianus,564,OE1 rehacer/final
+WEE2,Camelus_dromedarius,564,OE1 rehacer/final
+WEE2,Vicugna_pacos,564,OE1 rehacer/final
+WEE2,Vicugna_vicugna,564,OE1 rehacer/final
+WEE2,Lama_guanicoe,564,OE1 rehacer/final
+WEE2,Lama_glama,564,OE1 rehacer/final
+WEE2,Bos_indicus,566,ampliacion_bovidos/alineamientos/in
+WEE2,Bos_grunniens,566,ampliacion_bovidos/alineamientos/in
+WEE2,Bubalus_bubalis,566,ampliacion_bovidos/alineamientos/in
+WEE2,Bison_bison,566,ampliacion_bovidos/alineamientos/in
+WEE2,Bison_bonasus,566,ampliacion_bovidos/alineamientos/in

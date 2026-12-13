@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.015*0.14] read 12759 bases in 1 contigs
+[M::mp_idx_build@0.016*0.14] 100 blocks
+[M::mp_idx_build@0.017*0.16] collected syncmers
+[M::mp_idx_build@0.126*0.88] 7759 kmer-block pairs
+[M::mp_idx_print_stat] 7529 distinct k-mers; mean occ of infrequent k-mers: 1.03; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.154*0.87] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans PLK1__Delphinapterus_leucas.locus.fna PLK1__Delphinapterus_leucas.q.faa
+[M::main] Real time: 0.177 sec; CPU: 0.145 sec; Peak RSS: 0.065 GB

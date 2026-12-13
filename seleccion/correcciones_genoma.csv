@@ -1,0 +1,21 @@
+gen,taxon,proteina,ensamblaje,accion,cambios (aa-codon-aa; sinN = sinonimo)
+ACTL7A,Sus_scrofa,KAO0126703.1,GCF_054392235.1,genoma (reconstruccion),sin11 sin440
+ACTL9,Ceratotherium_simum,XP_087281418.1,GCF_057802395.1,enmascarar,37 38 39
+ATP2A2,Sus_scrofa,NP_999030.1,GCF_054392235.1,instalar genoma,sin862
+ATP2A2,Equus_caballus,NP_001075234.1,GCF_041296265.1,instalar genoma,sin811
+ATP2A2,Canis_lupus_familiaris,NP_001003214.1,UU_Cfam_GSD_1.0,instalar genoma,sin631
+ATP2A2,Felis_catus,NP_001009216.1,GCF_018350175.1,instalar genoma,sin432 K435E sin436 F437V sin640 sin713 sin746 sin897
+ATP2B1,Sus_scrofa,NP_999517.1,GCF_054392235.1,instalar genoma,D33E V34L sin827
+ATP2B1,Canis_lupus_familiaris,NP_001184013.1,UU_Cfam_GSD_1.0,instalar genoma,sin1051
+CCNB1,Phacochoerus_africanus,XP_047652713.1,GCF_016906955.1,enmascarar,113 114 115
+CDC20,Sus_scrofa,NP_001116566.1,GCF_054392235.1,instalar genoma,sin2 sin166 sin499
+CDC20,Phacochoerus_africanus,XP_047645370.1,GCF_016906955.1,enmascarar,79 80 81
+FBXO43,Felis_catus,XP_044905709.1,GCF_018350175.1,enmascarar,373 374 375
+FBXO43,Manis_javanica,XP_017510751.3,GCF_040802235.1,enmascarar,6 7 8
+ITPR1,Balaenoptera_musculus,XP_036724578.1,GCF_009873245.2,enmascarar,2279 2280 2281
+MARCKS,Canis_lupus_familiaris,XP_038410926.1,UU_Cfam_GSD_1.0,instalar genoma,indel en marco +30 nt @codon222
+ORAI1,Sus_scrofa,NP_001166990.1,GCF_054392235.1,instalar genoma,sin61
+ORAI1,Hippopotamus_amphibius,XP_057599774.1,GCF_030028045.1,enmascarar,16 17 18 40 41 42 90 91 92
+PLCZ1,Sus_scrofa,NP_999515.1,GCF_054392235.1,instalar genoma,Q34R sin60 P81S D137Y N184D L254P sin552
+STIM1,Sus_scrofa,NP_001124446.1,GCF_054392235.1,instalar genoma,sin72 sin81 sin387 P400S sin452 sin662
+WEE2,Sus_scrofa,NP_001090976.2,GCF_054392235.1,instalar genoma,sin118

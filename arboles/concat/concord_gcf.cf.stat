@@ -1,0 +1,48 @@
+# Concordance factor statistics
+# This file can be read in MS Excel or in R with command:
+#   tab=read.table('concord_gcf.cf.stat',header=TRUE)
+# Columns are tab-separated with following meaning:
+#   ID: Branch ID
+#   gCF: Gene concordance factor (=gCF_N/gN %)
+#   gCF_N: Number of trees concordant with the branch
+#   gDF1: Gene discordance factor for NNI-1 branch (=gDF1_N/gN %)
+#   gDF1_N: Number of trees concordant with NNI-1 branch
+#   gDF2: Gene discordance factor for NNI-2 branch (=gDF2_N/gN %)
+#   gDF2_N: Number of trees concordant with NNI-2 branch
+#   gDFP: Gene discordance factor due to polyphyly (=gDFP_N/gN %)
+#   gDFP_N: Number of trees decisive but discordant due to polyphyly
+#   gN: Number of trees decisive for the branch
+#   Label: Existing branch label
+#   Length: Branch length
+# *NOTE*: (gCF+gDF1+gDF2+gDFP) = 100% and (gCF_N+gDF1_N+gDF2_N+gDFP_N) = gN
+ID	gCF	gCF_N	gDF1	gDF1_N	gDF2	gDF2_N	gDFP	gDFP_N	gN	Label	Length
+34	85.71	18	0	0	0	0	14.29	3	21	100	0.0170308
+35	19.05	4	9.52	2	23.81	5	47.62	10	21	76	0.0026032
+36	85.71	18	4.76	1	4.76	1	4.76	1	21	100	0.0123951
+37	66.67	14	4.76	1	14.29	3	14.29	3	21	100	0.00293802
+38	85.71	18	14.29	3	0	0	0	0	21	100	0.00694321
+39	100	21	0	0	0	0	0	0	21	100	0.0355365
+40	57.14	12	9.52	2	23.81	5	9.52	2	21	100	0.00150992
+41	57.14	12	14.29	3	14.29	3	14.29	3	21	100	0.00178912
+42	85.71	18	4.76	1	0	0	9.52	2	21	100	0.0027334
+43	90.48	19	0	0	0	0	9.52	2	21	100	0.00419447
+44	85.71	18	4.76	1	0	0	9.52	2	21	100	0.00458171
+45	76.19	16	9.52	2	9.52	2	4.76	1	21	100	0.00135764
+46	55	11	10	2	15	3	20	4	20	100	0.000483002
+47	75	15	0	0	5	1	20	4	20	100	0.000758247
+48	100	21	0	0	0	0	0	0	21	100	0.00940831
+49	100	21	0	0	0	0	0	0	21	100	0.00842803
+50	71.43	15	9.52	2	14.29	3	4.76	1	21	100	0.0029501
+51	95.24	20	0	0	4.76	1	0	0	21	100	0.0132194
+52	90.48	19	0	0	4.76	1	4.76	1	21	100	0.00549916
+53	100	21	0	0	0	0	0	0	21	100	0.0486612
+54	100	21	0	0	0	0	0	0	21	100	0.0394998
+55	90.48	19	4.76	1	0	0	4.76	1	21	100	0.00390235
+56	71.43	15	14.29	3	9.52	2	4.76	1	21	100	0.000786047
+57	95.24	20	0	0	0	0	4.76	1	21	100	0.00517951
+58	47.62	10	33.33	7	9.52	2	9.52	2	21	99	0.000468157
+59	42.86	9	9.52	2	33.33	7	14.29	3	21	93	0.000299156
+60	19.05	4	9.52	2	9.52	2	61.9	13	21	56	0.00107706
+61	85	17	0	0	0	0	15	3	20	100	0.012299
+62	52.38	11	4.76	1	14.29	3	28.57	6	21	99	0.00324546
+63	90.48	19	0	0	0	0	9.52	2	21	100	0.0167496

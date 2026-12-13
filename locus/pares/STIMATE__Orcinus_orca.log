@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.012*0.20] read 52440 bases in 1 contigs
+[M::mp_idx_build@0.013*0.19] 410 blocks
+[M::mp_idx_build@0.016*0.26] collected syncmers
+[M::mp_idx_build@0.114*0.89] 30269 kmer-block pairs
+[M::mp_idx_print_stat] 29230 distinct k-mers; mean occ of infrequent k-mers: 1.04; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.130*0.86] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans STIMATE__Orcinus_orca.locus.fna STIMATE__Orcinus_orca.q.faa
+[M::main] Real time: 0.146 sec; CPU: 0.120 sec; Peak RSS: 0.067 GB

@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.017*0.13] read 64726 bases in 1 contigs
+[M::mp_idx_build@0.019*0.13] 506 blocks
+[M::mp_idx_build@0.022*0.20] collected syncmers
+[M::mp_idx_build@0.113*0.84] 45788 kmer-block pairs
+[M::mp_idx_print_stat] 42492 distinct k-mers; mean occ of infrequent k-mers: 1.08; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.139*0.80] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ITPR3__Phacochoerus_africanus.locus.fna ITPR3__Phacochoerus_africanus.q.faa
+[M::main] Real time: 0.160 sec; CPU: 0.120 sec; Peak RSS: 0.067 GB

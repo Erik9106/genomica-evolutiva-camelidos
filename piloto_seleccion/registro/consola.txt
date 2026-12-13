@@ -1,0 +1,188 @@
+inicio: 2026-12-12 23:33:44 -05   limite: 2026-12-13 06:33:44 -05  (7 h)
+colas: codeml 14 procesos de 1 hilo; RELAX 2 trabajos de 5 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+cpu: AMD Ryzen 9 9900X 12-Core Processor
+codeml: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/paml-4.10.10-linux-x86_64/bin/codeml (PAML 4.10.10; sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+[codeml] ATP2A2 M0 r0 248 s ok
+[codeml] ATP2B1 M0 r0 318 s ok
+[codeml] ATP2A2 ramas_T1 r0 412 s ok
+[codeml] ATP2B1 ramas_T1 r1 417 s ok
+[codeml] STIM1 M0 r0 160 s ok
+[codeml] ATP2B1 ramas_T1 r0 545 s ok
+[codeml] STIM1 ramas_T1 r1 245 s ok
+[codeml] ATP2A2 ramas_T1 r1 432 s ok
+[codeml] STIM1 ramas_T1 r0 276 s ok
+[codeml] ITPR1 M0 r0 690 s ok
+[codeml] ITPR3 M0 r0 700 s ok
+[codeml] FBXO43 M0 r0 245 s ok
+[codeml] ITPR2 M0 r0 766 s ok
+[codeml] ITPR3 ramas_T1 r1 823 s ok
+[codeml] PLK1 M0 r0 131 s ok
+[codeml] PLCZ1 M0 r0 211 s ok
+[codeml] FBXO43 ramas_T1 r0 386 s ok
+[codeml] ITPR2 ramas_T1 r0 948 s ok
+[codeml] PLCZ1 ramas_T1 r1 276 s ok
+[codeml] PLK1 ramas_T1 r0 259 s ok
+[codeml] PLK1 ramas_T1 r1 236 s ok
+[codeml] FBXO43 ramas_T1 r1 350 s ok
+[codeml] WEE2 M0 r0 190 s ok
+[codeml] PLCZ1 ramas_T1 r0 344 s ok
+[codeml] CAMK2G M0 r0 143 s ok
+[codeml] ITPR3 ramas_T1 r0 1088 s ok
+[codeml] CDC20 M0 r0 133 s ok
+[codeml] CAMK2G ramas_T1 r0 201 s ok
+[codeml] CAMK2G ramas_T1 r1 191 s ok
+[codeml] ITPR1 ramas_T1 r0 1159 s ok
+[codeml] ITPR2 ramas_T1 r1 1170 s ok
+[codeml] ACTL7A M0 r0 164 s ok
+[codeml] WEE2 ramas_T1 r1 295 s ok
+[codeml] CCNB1 M0 r0 108 s ok
+[codeml] ITPR1 ramas_T1 r1 1238 s ok
+[codeml] CDC20 ramas_T1 r1 237 s ok
+[codeml] CDC20 ramas_T1 r0 251 s ok
+[codeml] WEE2 ramas_T1 r0 454 s ok
+[codeml] MARCKS M0 r0 126 s ok
+[codeml] ACTL7A ramas_T1 r1 228 s ok
+[codeml] ACTL7A ramas_T1 r0 273 s ok
+[codeml] ACTL9 M0 r0 165 s ok
+[codeml] MARCKS ramas_T1 r1 141 s ok
+[codeml] MARCKS ramas_T1 r0 154 s ok
+[codeml] ORAI1 M0 r0 104 s ok
+[codeml] ACTL9 ramas_T1 r1 205 s ok
+[codeml] CCNB1 ramas_T1 r1 233 s ok
+[codeml] CCNB1 ramas_T1 r0 277 s ok
+[codeml] STIMATE M0 r0 100 s ok
+[codeml] ORAI1 ramas_T1 r0 174 s ok
+[codeml] CDK1 M0 r0 161 s ok
+[codeml] ACTL9 ramas_T1 r0 287 s ok
+[codeml] CALM1 M0 r0 72 s ok
+[codeml] CDK1 ramas_T1 r1 151 s ok
+[codeml] CDK1 ramas_T1 r0 154 s ok
+[codeml] ORAI1 ramas_T1 r1 216 s ok
+[codeml] WBP2NL M0 r0 138 s ok
+[codeml] STIMATE ramas_T1 r1 149 s ok
+[codeml] WBP2NL ramas_T1 r1 123 s ok
+[codeml] CALM1 ramas_T1 r0 106 s ok
+[codeml] STIMATE ramas_T1 r0 178 s ok
+[codeml] CALM1 ramas_T1 r1 104 s ok
+[codeml] WBP2NL ramas_T1 r0 171 s ok
+[codeml] ATP2B1 CmC r1 1205 s ok
+[codeml] ATP2B1 CmC r0 1407 s ok
+[relax ] CALM1 3355 s ok
+[codeml] ITPR3 M2a_rel r0 2102 s ok
+[codeml] ITPR2 M2a_rel r0 2637 s ok
+[codeml] ATP2B1 M2a_rel r0 1391 s ok
+[codeml] ITPR3 CmC r0 2682 s ok
+[codeml] ATP2B1 M2a_rel r1 1275 s ok
+[codeml] ITPR3 CmC r1 2769 s ok
+[codeml] ITPR1 M2a_rel r1 3018 s ok
+[codeml] ITPR2 M2a_rel r1 3275 s ok
+[codeml] ITPR1 M2a_rel r0 3273 s ok
+[codeml] ATP2A2 CmC r0 1186 s ok
+[codeml] ITPR1 CmC r0 3410 s ok
+[codeml] ITPR3 M2a_rel r1 3429 s ok
+[codeml] STIM1 CmC r0 850 s ok
+[codeml] ITPR1 CmC r1 3599 s ok
+[codeml] STIM1 M2a_rel r0 631 s ok
+[codeml] ATP2A2 M2a_rel r1 964 s ok
+[codeml] ATP2A2 CmC r1 1243 s ok
+[codeml] ITPR2 CmC r1 3917 s ok
+[codeml] ATP2A2 M2a_rel r0 1300 s ok
+[codeml] ITPR2 CmC r0 4040 s ok
+[codeml] STIM1 CmC r1 1213 s ok
+[codeml] STIM1 M2a_rel r1 789 s ok
+[relax ] WBP2NL 5617 s ok
+[codeml] FBXO43 M2a_rel r0 784 s ok
+[codeml] FBXO43 M2a_rel r1 732 s ok
+[codeml] PLCZ1 M2a_rel r1 570 s ok
+[codeml] FBXO43 CmC r0 983 s ok
+[codeml] PLCZ1 M2a_rel r0 636 s ok
+[codeml] FBXO43 CmC r1 995 s ok
+[codeml] PLCZ1 CmC r1 940 s ok
+[codeml] PLK1 CmC r0 730 s ok
+[codeml] WEE2 CmC r0 659 s ok
+[codeml] PLK1 CmC r1 785 s ok
+[codeml] PLCZ1 CmC r0 1114 s ok
+[codeml] PLK1 M2a_rel r1 693 s ok
+[codeml] PLK1 M2a_rel r0 812 s ok
+[codeml] WEE2 M2a_rel r0 598 s ok
+[codeml] WEE2 M2a_rel r1 622 s ok
+[codeml] WEE2 CmC r1 843 s ok
+[codeml] CAMK2G M2a_rel r1 615 s ok
+[codeml] CAMK2G CmC r1 742 s ok
+[codeml] CAMK2G M2a_rel r0 769 s ok
+[codeml] CDC20 CmC r0 622 s ok
+[codeml] CAMK2G CmC r0 938 s ok
+[codeml] ACTL7A CmC r1 565 s ok
+[codeml] CDC20 M2a_rel r0 582 s ok
+[codeml] ACTL7A CmC r0 615 s ok
+[codeml] CDC20 M2a_rel r1 640 s ok
+[codeml] CDC20 CmC r1 737 s ok
+[codeml] ACTL7A M2a_rel r0 579 s ok
+[codeml] CCNB1 CmC r0 535 s ok
+[codeml] ACTL7A M2a_rel r1 592 s ok
+[codeml] CCNB1 M2a_rel r0 510 s ok
+[codeml] CCNB1 CmC r1 613 s ok
+[codeml] CCNB1 M2a_rel r1 542 s ok
+[codeml] ACTL9 M2a_rel r0 451 s ok
+[codeml] ACTL9 CmC r0 648 s ok
+[codeml] ACTL9 CmC r1 562 s ok
+[codeml] MARCKS M2a_rel r1 418 s ok
+[codeml] ORAI1 M2a_rel r0 403 s ok
+[codeml] ACTL9 M2a_rel r1 572 s ok
+[codeml] MARCKS CmC r0 614 s ok
+[codeml] ORAI1 CmC r1 557 s ok
+[codeml] MARCKS M2a_rel r0 616 s ok
+[codeml] ORAI1 CmC r0 672 s ok
+[codeml] ORAI1 M2a_rel r1 636 s ok
+[codeml] STIMATE M2a_rel r0 325 s ok
+[codeml] STIMATE CmC r0 514 s ok
+[codeml] CDK1 CmC r1 698 s ok
+[codeml] STIMATE M2a_rel r1 441 s ok
+[codeml] WBP2NL M2a_rel r0 357 s ok
+[codeml] CDK1 M2a_rel r0 669 s ok
+[codeml] STIMATE CmC r1 567 s ok
+[codeml] WBP2NL CmC r0 476 s ok
+[codeml] CALM1 CmC r1 281 s ok
+[codeml] WBP2NL CmC r1 474 s ok
+[codeml] MARCKS CmC r1 1085 s ok
+[codeml] CALM1 CmC r0 363 s ok
+[codeml] WBP2NL M2a_rel r1 444 s ok
+[codeml] CALM1 M2a_rel r0 295 s ok
+[codeml] CALM1 M2a_rel r1 309 s ok
+[codeml] STIM1 ramas_T4 r0 302 s ok
+[codeml] PLK1 ramas_T4 r0 267 s ok
+[codeml] CDK1 CmC r0 1204 s ok
+[codeml] ATP2B1 ramas_T4 r0 411 s ok
+[codeml] CDK1 M2a_rel r1 1010 s ok
+[codeml] CAMK2G ramas_T4 r0 204 s ok
+[codeml] PLCZ1 ramas_T4 r0 357 s ok
+[codeml] WEE2 ramas_T4 r0 375 s ok
+[relax ] STIMATE 4939 s ok
+[codeml] ATP2A2 ramas_T4 r0 484 s ok
+[codeml] CDC20 ramas_T4 r0 283 s ok
+[codeml] FBXO43 ramas_T4 r0 497 s ok
+[codeml] CDK1 ramas_T4 r0 156 s ok
+[codeml] ORAI1 ramas_T4 r0 182 s ok
+[codeml] CALM1 ramas_T4 r0 97 s ok
+[codeml] MARCKS ramas_T4 r0 214 s ok
+[codeml] CCNB1 ramas_T4 r0 230 s ok
+[codeml] STIMATE ramas_T4 r0 205 s ok
+[codeml] ACTL7A ramas_T4 r0 276 s ok
+[codeml] ACTL9 ramas_T4 r0 270 s ok
+[codeml] WBP2NL ramas_T4 r0 158 s ok
+[relax ] CDK1 2905 s ok
+[relax ] MARCKS 1 s fallo_rc1
+[codeml] ITPR2 ramas_T4 r0 1075 s ok
+[codeml] ITPR3 ramas_T4 r0 1077 s ok
+[codeml] ITPR1 ramas_T4 r0 1366 s ok
+[relax ] ACTL9 4211 s ok
+[relax ] ORAI1 5716 s ok
+[relax ] CCNB1 3636 s ok
+[relax ] ACTL7A 4172 s ok
+[relax ] CDC20 4658 s ok
+[relax ] CAMK2G 4793 s ok
+[relax ] PLK1 2225 s cortado_por_tiempo
+[relax ] WEE2 4172 s cortado_por_tiempo
+fin: 2026-12-13 06:33:44 -05 (420 min)

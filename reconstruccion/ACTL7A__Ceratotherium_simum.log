@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.004*0.52] read 150001 bases in 1 contigs
+[M::mp_idx_build@0.005*0.48] 1172 blocks
+[M::mp_idx_build@0.007*0.88] collected syncmers
+[M::mp_idx_build@0.051*0.98] 68272 kmer-block pairs
+[M::mp_idx_print_stat] 61780 distinct k-mers; mean occ of infrequent k-mers: 1.11; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.063*0.92] mapped 6 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 4 -N 5 --gff --trans ACTL7A__Ceratotherium_simum.region.fna ACTL7A__Ceratotherium_simum.q.faa
+[M::main] Real time: 0.071 sec; CPU: 0.062 sec; Peak RSS: 0.068 GB

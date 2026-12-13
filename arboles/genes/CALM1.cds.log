@@ -1,0 +1,190 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
+Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CALM1.codon.filt.fasta -m MFP -B 1000 -o Homo_sapiens,Mus_musculus -T 1 --seed 12345 --prefix CALM1.cds -quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 12 22:24:36 2026
+Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CALM1.codon.filt.fasta ... Fasta format detected
+Reading fasta file: done in 0.00517392 secs
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00123715 secs
+Alignment has 33 sequences with 447 columns, 102 distinct patterns
+80 parsimony-informative, 22 singleton sites, 345 constant sites
+                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.21593e-05 secs
+   1  Homo_sapiens              0.00%    passed     43.67%
+   2  Mus_musculus              0.00%    passed     96.78%
+   3  Sus_scrofa                0.00%    passed     95.88%
+   4  Bos_taurus                0.00%    passed      6.53%
+   5  Capra_hircus              0.00%    passed     30.76%
+   6  Ovis_aries                0.00%    passed     50.57%
+   7  Tursiops_truncatus        0.00%    passed     83.56%
+   8  Camelus_ferus             0.00%    passed     69.82%
+   9  Camelus_bactrianus        0.00%    passed     69.82%
+  10  Camelus_dromedarius       0.00%    passed     69.82%
+  11  Vicugna_pacos             0.00%    passed     69.82%
+  12  Vicugna_vicugna           0.00%    passed     69.82%
+  13  Lama_guanicoe             0.00%    passed     69.82%
+  14  Lama_glama                0.00%    passed     69.82%
+  15  Bos_indicus               0.00%    failed      4.08%
+  16  Bos_grunniens             0.00%    passed     52.57%
+  17  Bubalus_bubalis           0.00%    passed     68.23%
+  18  Bison_bison               0.67%    passed     62.76%
+  19  Bison_bonasus             0.67%    passed     56.20%
+  20  Phacochoerus_africanus    0.00%    passed     97.00%
+  21  Hippopotamus_amphibius    0.00%    passed     96.40%
+  22  Delphinapterus_leucas     0.00%    passed     98.61%
+  23  Balaenoptera_musculus     0.00%    passed     73.67%
+  24  Cervus_elaphus            0.00%    passed     62.81%
+  25  Odocoileus_virginianus    0.00%    passed     37.71%
+  26  Giraffa_tippelskirchi     0.00%    passed     95.42%
+  27  Moschus_berezovskii       0.00%    passed     51.86%
+  28  Equus_caballus            0.00%    passed     89.45%
+  29  Ceratotherium_simum       0.00%    passed     72.75%
+  30  Canis_lupus_familiaris    0.00%    passed     89.07%
+  31  Felis_catus               0.00%    passed     94.75%
+  32  Manis_javanica            0.00%    passed     44.76%
+  33  Myotis_myotis             0.00%    passed     73.14%
+****  TOTAL                     0.04%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: Camelus_bactrianus is identical to Camelus_ferus but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00102019 secs
+Identifying sites to remove: done in 9.48906e-05 secs
+NOTE: 5 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: Camelus_dromedarius (identical to Camelus_ferus) is ignored but added at the end
+NOTE: Vicugna_pacos (identical to Camelus_ferus) is ignored but added at the end
+NOTE: Vicugna_vicugna (identical to Camelus_ferus) is ignored but added at the end
+NOTE: Lama_guanicoe (identical to Camelus_ferus) is ignored but added at the end
+NOTE: Lama_glama (identical to Camelus_ferus) is ignored but added at the end
+Alignment was printed to CALM1.cds.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to CALM1.cds.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -1794.464
+Optimal log-likelihood: -1794.396
+Rate parameters:  A-C: 1.17614  A-G: 7.50380  A-T: 0.00010  C-G: 0.87284  C-T: 21.13628  G-T: 1.00000
+Warning! Some parameters hit the boundaries
+Base frequencies:  A: 0.342  C: 0.193  G: 0.267  T: 0.198
+Proportion of invariable sites: 0.378
+Gamma shape alpha: 0.273
+Parameters optimization took 1 rounds (0.020 sec)
+Time for fast ML tree search: 0.066 seconds
+
+NOTE: ModelFinder requires 1 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 447 epsilon: 0.100) ...
+Akaike Information Criterion:           GTR+F+I+G4
+Corrected Akaike Information Criterion: GTR+F+I+G4
+Bayesian Information Criterion:         TIM+F+G4
+Best-fit model: TIM+F+G4 chosen according to BIC
+
+All model information printed to CALM1.cds.model.gz
+CPU time for ModelFinder: 1.068 seconds (0h:0m:1s)
+Wall-clock time for ModelFinder: 1.208 seconds (0h:0m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -1800.451
+2. Current log-likelihood: -1799.382
+Optimal log-likelihood: -1799.365
+Rate parameters:  A-C: 1.00000  A-G: 6.39625  A-T: 0.20676  C-G: 0.20676  C-T: 17.41177  G-T: 1.00000
+Base frequencies:  A: 0.342  C: 0.193  G: 0.267  T: 0.198
+Gamma shape alpha: 0.125
+Parameters optimization took 2 rounds (0.007 sec)
+WARNING: Branch separating outgroup is not found
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00356603 secs using 56.39% CPU
+Computing ML distances took 0.004680 sec (of wall-clock time) 0.002189 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.07832e-05 secs using 96.49% CPU
+Constructing RapidNJ tree: done in 9.41753e-05 secs using 93.44% CPU
+Computing RapidNJ tree took 0.001251 sec (of wall-clock time) 0.000397 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -1808.459
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.057 second
+Computing log-likelihood of 98 initial trees ... 0.039 seconds
+Current best score: -1791.425
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -1789.766
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -1789.635
+Iteration 10 / LogL: -1789.783 / Time: 0h:0m:1s
+Iteration 20 / LogL: -1792.003 / Time: 0h:0m:1s
+Finish initializing candidate tree set (16)
+Current best tree score: -1789.635 / CPU time: 0.370
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -1790.021 / Time: 0h:0m:1s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -1789.635
+Iteration 40 / LogL: -1789.636 / Time: 0h:0m:1s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -1789.635
+Iteration 50 / LogL: -1789.635 / Time: 0h:0m:2s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -1810.376
+Iteration 60 / LogL: -1789.837 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 70 / LogL: -1793.558 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 80 / LogL: -1789.635 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 90 / LogL: -1793.529 / Time: 0h:0m:2s (0h:0m:0s left)
+Iteration 100 / LogL: -1789.636 / Time: 0h:0m:3s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -1811.867
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.991
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:0m:3s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -1789.635
+Optimal log-likelihood: -1789.628
+Rate parameters:  A-C: 1.00000  A-G: 5.88072  A-T: 0.16158  C-G: 0.16158  C-T: 17.93759  G-T: 1.00000
+Base frequencies:  A: 0.342  C: 0.193  G: 0.267  T: 0.198
+Gamma shape alpha: 0.136
+Parameters optimization took 1 rounds (0.004 sec)
+BEST SCORE FOUND : -1789.628
+Creating bootstrap support values...
+Split supports printed to NEXUS file CALM1.cds.splits.nex
+Total tree length: 0.713
+
+Total number of iterations: 103
+CPU time used for tree search: 1.987 sec (0h:0m:1s)
+Wall-clock time used for tree search: 1.890 sec (0h:0m:1s)
+Total CPU time used: 3.132 sec (0h:0m:3s)
+Total wall-clock time used: 3.428 sec (0h:0m:3s)
+
+Computing bootstrap consensus tree...
+Reading input file CALM1.cds.splits.nex...
+28 taxa and 303 splits.
+Consensus tree written to CALM1.cds.contree
+Reading input trees file CALM1.cds.contree
+Log-likelihood of consensus tree: -1789.630
+
+Analysis results written to: 
+  IQ-TREE report:                CALM1.cds.iqtree
+  Maximum-likelihood tree:       CALM1.cds.treefile
+  Likelihood distances:          CALM1.cds.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          CALM1.cds.splits.nex
+  Consensus tree:                CALM1.cds.contree
+  Screen log file:               CALM1.cds.log
+
+Date and Time: Sat Dec 12 22:24:40 2026

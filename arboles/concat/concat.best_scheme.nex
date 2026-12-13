@@ -1,0 +1,46 @@
+#nexus
+begin sets;
+  charset ACTL7A.codon.filt.fasta = parts/ACTL7A.codon.filt.fasta: ;
+  charset ACTL9.codon.filt.fasta = parts/ACTL9.codon.filt.fasta: ;
+  charset ATP2A2.codon.filt.fasta = parts/ATP2A2.codon.filt.fasta: ;
+  charset ATP2B1.codon.filt.fasta = parts/ATP2B1.codon.filt.fasta: ;
+  charset CALM1.codon.filt.fasta = parts/CALM1.codon.filt.fasta: ;
+  charset CAMK2G.codon.filt.fasta = parts/CAMK2G.codon.filt.fasta: ;
+  charset CCNB1.codon.filt.fasta = parts/CCNB1.codon.filt.fasta: ;
+  charset CDC20.codon.filt.fasta = parts/CDC20.codon.filt.fasta: ;
+  charset CDK1.codon.filt.fasta = parts/CDK1.codon.filt.fasta: ;
+  charset FBXO43.codon.filt.fasta = parts/FBXO43.codon.filt.fasta: ;
+  charset ITPR1.codon.filt.fasta = parts/ITPR1.codon.filt.fasta: ;
+  charset ITPR2.codon.filt.fasta = parts/ITPR2.codon.filt.fasta: ;
+  charset ITPR3.codon.filt.fasta = parts/ITPR3.codon.filt.fasta: ;
+  charset MARCKS.codon.filt.fasta = parts/MARCKS.codon.filt.fasta: ;
+  charset ORAI1.codon.filt.fasta = parts/ORAI1.codon.filt.fasta: ;
+  charset PLCZ1.codon.filt.fasta = parts/PLCZ1.codon.filt.fasta: ;
+  charset PLK1.codon.filt.fasta = parts/PLK1.codon.filt.fasta: ;
+  charset STIM1.codon.filt.fasta = parts/STIM1.codon.filt.fasta: ;
+  charset STIMATE.codon.filt.fasta = parts/STIMATE.codon.filt.fasta: ;
+  charset WBP2NL.codon.filt.fasta = parts/WBP2NL.codon.filt.fasta: ;
+  charset WEE2.codon.filt.fasta = parts/WEE2.codon.filt.fasta: ;
+  charpartition mymodels =
+    K3Pu+F+I+R2: ACTL7A.codon.filt.fasta,
+    HKY+F+I+R2: ACTL9.codon.filt.fasta,
+    TPM3u+I+R2: ATP2A2.codon.filt.fasta,
+    GTR+F+I+R2: ATP2B1.codon.filt.fasta,
+    TIM3+F+I+G4: CALM1.codon.filt.fasta,
+    TN+F+I+R2: CAMK2G.codon.filt.fasta,
+    HKY+G4: CCNB1.codon.filt.fasta,
+    TN+F+G4: CDC20.codon.filt.fasta,
+    HKY+G4: CDK1.codon.filt.fasta,
+    TPM3u+F+G4: FBXO43.codon.filt.fasta,
+    GTR+F+R3: ITPR1.codon.filt.fasta,
+    GTR+F+I+R3: ITPR2.codon.filt.fasta,
+    GTR+F+I+R3: ITPR3.codon.filt.fasta,
+    TIM2+F+G4: MARCKS.codon.filt.fasta,
+    HKY+F+I+R2: ORAI1.codon.filt.fasta,
+    TPM3u+F+G4: PLCZ1.codon.filt.fasta,
+    TN+F+R3: PLK1.codon.filt.fasta,
+    TN+F+I+R2: STIM1.codon.filt.fasta,
+    TPM2u+I+R2: STIMATE.codon.filt.fasta,
+    K3P+G4: WBP2NL.codon.filt.fasta,
+    TIM+F+G4: WEE2.codon.filt.fasta;
+end;

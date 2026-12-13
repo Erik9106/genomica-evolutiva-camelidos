@@ -1,0 +1,6 @@
+arbol,RF_vs_concat,biparticiones_ausentes_respecto_al_concat
+concat,0,
+concat_sin_ITPR,4,Perissodactyla+Ferae; Cetartiodactyla+Myotis
+ASTRAL_A_ml,2,Cetartiodactyla+Myotis
+ASTRAL_B_colaps10,2,Cetartiodactyla+Myotis
+wASTRAL_C,2,Cetartiodactyla+Myotis

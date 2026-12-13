@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.005*0.62] read 13066 bases in 1 contigs
+[M::mp_idx_build@0.005*0.56] 104 blocks
+[M::mp_idx_build@0.006*0.54] collected syncmers
+[M::mp_idx_build@0.094*0.96] 8096 kmer-block pairs
+[M::mp_idx_print_stat] 7771 distinct k-mers; mean occ of infrequent k-mers: 1.04; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.105*0.92] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans PLK1__Phacochoerus_africanus.locus.fna PLK1__Phacochoerus_africanus.q.faa
+[M::main] Real time: 0.121 sec; CPU: 0.103 sec; Peak RSS: 0.065 GB

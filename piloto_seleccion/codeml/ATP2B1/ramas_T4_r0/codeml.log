@@ -1,0 +1,22 @@
+CODONML in paml version 4.10.10, 27 Jan 2026
+
+
+     4224 bytes for distance
+   711504 bytes for conP
+        0 bytes for fhK
+  5000000 bytes for space
+
+3 branch types are in tree. Stop if wrong.
+Tree is 
+(Homo_sapiens, Mus_musculus, (Myotis_myotis, (((((((((((Bos_taurus, Bos_indicus), (Bos_grunniens, (Bison_bison, Bison_bonasus))), Bubalus_bubalis), (Capra_hircus, Ovis_aries)) #2, Moschus_berezovskii), (Cervus_elaphus, Odocoileus_virginianus)), Giraffa_tippelskirchi), (((Tursiops_truncatus, Delphinapterus_leucas), Balaenoptera_musculus), Hippopotamus_amphibius)), (Sus_scrofa, Phacochoerus_africanus)), (((Camelus_ferus, Camelus_bactrianus), Camelus_dromedarius), ((Vicugna_pacos, (Lama_guanicoe, Lama_glama)), Vicugna_vicugna)) #1), ((Equus_caballus, Ceratotherium_simum), ((Canis_lupus_familiaris, Felis_catus), Manis_javanica)))));
+
+TREE #  1
+(1, 2, (33, (((((((((((4, 15), (16, (18, 19))), 17), (5, 6)), 27), (24, 25)), 26), (((7, 22), 23), 21)), (3, 20)), (((8, 9), 10), ((11, (13, 14)), 12))), ((28, 29), ((30, 31), 32)))));   MP score: 1538
+ 11028312 bytes for conP, adjusted
+
+ntime & nrate & np:    63     4    67
+Out..
+lnL  = -12505.894171
+14148 lfun, 42444 eigenQcodon, 891324 P(t)
+
+Time used:  6:51

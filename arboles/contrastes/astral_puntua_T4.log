@@ -1,0 +1,14 @@
+Accurate Species TRee ALgorithm IV (ASTRAL-IV)
+*** NOW with integrated CASTLES-2 ***
+Version: v1.25.4.8
+#Genetrees: 21
+#Species: 33
+#Rounds: 1
+#Samples: 0
+#Threads: 1
+Warning: Polytomy detected! Resolving arbitrarily!
+(((((((((((((((Bison_bison,Bison_bonasus),Bos_grunniens),(Bos_taurus,Bos_indicus)),Bubalus_bubalis),(Capra_hircus,Ovis_aries)),Moschus_berezovskii),(Cervus_elaphus,Odocoileus_virginianus)),Giraffa_tippelskirchi),(((Tursiops_truncatus,Delphinapterus_leucas),Balaenoptera_musculus),Hippopotamus_amphibius)),(Sus_scrofa,Phacochoerus_africanus)),((((Lama_guanicoe,Lama_glama),Vicugna_pacos),Vicugna_vicugna),((Camelus_ferus,Camelus_bactrianus),Camelus_dromedarius))),(((Canis_lupus_familiaris,Felis_catus),Manis_javanica),(Equus_caballus,Ceratotherium_simum))),Myotis_myotis),Mus_musculus),Homo_sapiens);
+Initial score: 801250
+Initial tree: (((((((((((((((Bison_bison,Bison_bonasus),Bos_grunniens),(Bos_taurus,Bos_indicus)),Bubalus_bubalis),(Capra_hircus,Ovis_aries)),Moschus_berezovskii),(Cervus_elaphus,Odocoileus_virginianus)),Giraffa_tippelskirchi),(((Tursiops_truncatus,Delphinapterus_leucas),Balaenoptera_musculus),Hippopotamus_amphibius)),(Sus_scrofa,Phacochoerus_africanus)),((((Lama_guanicoe,Lama_glama),Vicugna_pacos),Vicugna_vicugna),((Camelus_ferus,Camelus_bactrianus),Camelus_dromedarius))),(((Canis_lupus_familiaris,Felis_catus),Manis_javanica),(Equus_caballus,Ceratotherium_simum))),Myotis_myotis),Mus_musculus),Homo_sapiens);
+Final Tree: (((((((((((((((Bison_bison,Bison_bonasus),Bos_grunniens),(Bos_taurus,Bos_indicus)),Bubalus_bubalis),(Capra_hircus,Ovis_aries)),Moschus_berezovskii),(Cervus_elaphus,Odocoileus_virginianus)),Giraffa_tippelskirchi),(((Tursiops_truncatus,Delphinapterus_leucas),Balaenoptera_musculus),Hippopotamus_amphibius)),(Sus_scrofa,Phacochoerus_africanus)),((((Lama_guanicoe,Lama_glama),Vicugna_pacos),Vicugna_vicugna),((Camelus_ferus,Camelus_bactrianus),Camelus_dromedarius))),(((Canis_lupus_familiaris,Felis_catus),Manis_javanica),(Equus_caballus,Ceratotherium_simum))),Myotis_myotis),Mus_musculus),Homo_sapiens);
+Score: 801250

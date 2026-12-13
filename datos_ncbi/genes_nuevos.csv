@@ -1,0 +1,334 @@
+gene,especie,taxname,gene_id,simbolo,ensamblaje,anotacion,secuencia,cromosoma,ensamblaje_verificado,descripcion
+ACTL7A,Balaenoptera musculus,Balaenoptera musculus,118897367,ACTL7A,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045790.1,6,True,actin like 7A
+ACTL7A,Canis lupus familiaris,Canis lupus familiaris,474795,ACTL7A,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049232.1,11,True,actin like 7A
+ACTL7A,Cervus elaphus,Cervus elaphus,122672983,ACTL7A,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057830.1,16,True,actin like 7A
+ACTL7A,Delphinapterus leucas,Delphinapterus leucas,111176928,ACTL7A,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143134.1,6,True,actin like 7A
+ACTL7A,Equus caballus,Equus caballus,100059317,ACTL7A,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091708.1,25,True,actin like 7A
+ACTL7A,Felis catus,Felis catus,101087109,ACTL7A,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058380.1,D4,True,actin like 7A
+ACTL7A,Giraffa tippelskirchi,Giraffa tippelskirchi,145520180,ACTL7A,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137275.1,1,True,actin like 7A
+ACTL7A,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130846458,ACTL7A,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080187.1,2,True,actin like 7A
+ACTL7A,Manis javanica,Manis javanica,108394163,ACTL7A,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133157.1,2,True,actin like 7A
+ACTL7A,Moschus berezovskii,Moschus berezovskii,129557027,ACTL7A,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142466.1,7,True,actin like 7A
+ACTL7A,Myotis myotis,Myotis myotis,118667211,ACTL7A,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416316.1,Unplaced Scaffold,True,actin like 7A
+ACTL7A,Odocoileus virginianus,Odocoileus virginianus,110136604,ACTL7A,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069704.1,31,True,actin like 7A
+ACTL7A,Orcinus orca,Orcinus orca,101277434,ACTL7A,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064564.1,6,True,actin like 7A
+ACTL7A,Phacochoerus africanus,Phacochoerus africanus,125121334,ACTL7A,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062545.1,2,True,actin like 7A
+ACTL9,Balaenoptera musculus,Balaenoptera musculus,118893541,ACTL9,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045787.1,3,True,actin like 9
+ACTL9,Canis lupus familiaris,Canis lupus familiaris,485013,ACTL9,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049241.1,20,True,actin like 9
+ACTL9,Ceratotherium simum,Ceratotherium simum simum,147912185,ACTL9,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141938.1,39,True,actin like 9
+ACTL9,Cervus elaphus,Cervus elaphus,122699107,ACTL9,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057823.1,9,True,actin like 9
+ACTL9,Delphinapterus leucas,Delphinapterus leucas,111166113,ACTL9,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NW_028322234.1,Unplaced Scaffold,True,actin like 9
+ACTL9,Equus caballus,Equus caballus,100064595,LOC100064595,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091690.1,7,True,actin-like protein 9
+ACTL9,Felis catus,Felis catus,101089585,ACTL9,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058369.1,A2,True,actin like 9
+ACTL9,Giraffa tippelskirchi,Giraffa tippelskirchi,145509854,ACTL9,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137280.1,6,True,actin like 9
+ACTL9,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130837400,ACTL9,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080200.1,15,True,actin like 9
+ACTL9,Manis javanica,Manis javanica,108401786,ACTL9,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133168.1,13,True,actin like 9
+ACTL9,Moschus berezovskii,Moschus berezovskii,129558022,ACTL9,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142467.1,8,True,actin like 9
+ACTL9,Myotis myotis,Myotis myotis,118657959,ACTL9,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416368.1,Unplaced Scaffold,True,actin like 9
+ACTL9,Odocoileus virginianus,Odocoileus virginianus,110140286,ACTL9,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069676.1,3,True,actin like 9
+ACTL9,Orcinus orca,Orcinus orca,101272119,ACTL9,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064561.1,3,True,actin like 9
+ACTL9,Phacochoerus africanus,Phacochoerus africanus,125125759,ACTL9,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062547.1,4,True,actin like 9
+ACTL9,Sus scrofa,Sus scrofa,100736573,ACTL9,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139384.1,2,True,actin like 9
+ATP2A2,Balaenoptera musculus,Balaenoptera musculus,118906808,ATP2A2,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045798.1,14,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Canis lupus familiaris,Canis lupus familiaris,403878,ATP2A2,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049247.1,26,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Ceratotherium simum,Ceratotherium simum simum,101401145,ATP2A2,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141934.1,35,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Cervus elaphus,Cervus elaphus,122693911,ATP2A2,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057819.1,5,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Delphinapterus leucas,Delphinapterus leucas,111186914,ATP2A2,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143142.1,14,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Equus caballus,Equus caballus,791242,ATP2A2,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091691.1,8,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Felis catus,Felis catus,493691,ATP2A2,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058379.1,D3,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Giraffa tippelskirchi,Giraffa tippelskirchi,145525917,ATP2A2,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137285.1,11,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130858261,ATP2A2,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080193.1,8,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Manis javanica,Manis javanica,108400537,ATP2A2,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133170.1,15,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Moschus berezovskii,Moschus berezovskii,129542629,ATP2A2,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142478.1,19,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Myotis myotis,Myotis myotis,118678179,ATP2A2,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416325.1,Unplaced Scaffold,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Odocoileus virginianus,Odocoileus virginianus,110130497,ATP2A2,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069685.1,12,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Orcinus orca,Orcinus orca,101283250,ATP2A2,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064573.1,15,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Phacochoerus africanus,Phacochoerus africanus,125116491,ATP2A2,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062558.1,15,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2A2,Sus scrofa,Sus scrofa,396875,ATP2A2,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139396.1,14,True,ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2
+ATP2B1,Balaenoptera musculus,Balaenoptera musculus,118901613,ATP2B1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045794.1,10,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Canis lupus familiaris,Canis lupus familiaris,403480,ATP2B1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049236.1,15,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Ceratotherium simum,Ceratotherium simum simum,101403866,ATP2B1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141924.1,25,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Cervus elaphus,Cervus elaphus,122680062,ATP2B1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057817.1,3,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Delphinapterus leucas,Delphinapterus leucas,111163607,ATP2B1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143139.1,11,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Equus caballus,Equus caballus,100051636,ATP2B1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091711.1,28,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Felis catus,Felis catus,101098392,ATP2B1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058374.1,B4,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Giraffa tippelskirchi,Giraffa tippelskirchi,145546652,ATP2B1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137278.1,4,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130857273,ATP2B1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080192.1,7,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Manis javanica,Manis javanica,108398426,ATP2B1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133165.1,10,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Moschus berezovskii,Moschus berezovskii,129536950,ATP2B1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142465.1,6,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Myotis myotis,Myotis myotis,118650773,ATP2B1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416335.1,Unplaced Scaffold,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Odocoileus virginianus,Odocoileus virginianus,110130445,ATP2B1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069697.1,24,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Orcinus orca,Orcinus orca,101279530,ATP2B1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064569.1,11,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Phacochoerus africanus,Phacochoerus africanus,125131556,ATP2B1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062550.1,7,True,ATPase plasma membrane Ca2+ transporting 1
+ATP2B1,Sus scrofa,Sus scrofa,397636,ATP2B1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139387.1,5,True,ATPase plasma membrane Ca2+ transporting 1
+CALM1,Balaenoptera musculus,Balaenoptera musculus,118889669,CALM1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045786.1,2,True,calmodulin 1
+CALM1,Canis lupus familiaris,Canis lupus familiaris,480416,CALM1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049229.1,8,True,calmodulin 1
+CALM1,Ceratotherium simum,Ceratotherium simum simum,101397085,CALM1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141923.1,24,True,calmodulin 1
+CALM1,Cervus elaphus,Cervus elaphus,122704376,CALM1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057826.1,12,True,calmodulin 1
+CALM1,Delphinapterus leucas,Delphinapterus leucas,111176162,CALM1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143130.1,2,True,calmodulin 1
+CALM1,Equus caballus,Equus caballus,100062752,CALM1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091707.1,24,True,calmodulin 1
+CALM1,Felis catus,Felis catus,101094679,CALM1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058373.1,B3,True,calmodulin 1
+CALM1,Giraffa tippelskirchi,Giraffa tippelskirchi,145513890,CALM1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137281.1,7,True,calmodulin 1
+CALM1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130851308,CALM1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080189.1,4,True,calmodulin 1
+CALM1,Manis javanica,Manis javanica,108389026,CALM1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133163.1,8,True,calmodulin 1
+CALM1,Moschus berezovskii,Moschus berezovskii,129562550,CALM1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142468.1,9,True,calmodulin 1
+CALM1,Myotis myotis,Myotis myotis,118659208,CALM1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416313.1,Unplaced Scaffold,True,calmodulin 1
+CALM1,Odocoileus virginianus,Odocoileus virginianus,110141780,CALM1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069679.1,6,True,calmodulin 1
+CALM1,Orcinus orca,Orcinus orca,101285814,CALM1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064560.1,2,True,calmodulin 1
+CALM1,Phacochoerus africanus,Phacochoerus africanus,125135133,CALM1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062552.1,9,True,calmodulin 1
+CALM1,Sus scrofa,Sus scrofa,100154056,CALM1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139389.1,7,True,calmodulin 1
+CAMK2G,Balaenoptera musculus,Balaenoptera musculus,118882319,CAMK2G,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045800.1,16,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Canis lupus familiaris,Canis lupus familiaris,489050,CAMK2G,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049225.1,4,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Ceratotherium simum,Ceratotherium simum simum,101409148,CAMK2G,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141905.1,6,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Cervus elaphus,Cervus elaphus,122709280,CAMK2G,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057829.1,15,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Delphinapterus leucas,Delphinapterus leucas,111183530,CAMK2G,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143144.1,16,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Equus caballus,Equus caballus,100064138,CAMK2G,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091684.1,1,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Felis catus,Felis catus,101098090,CAMK2G,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058378.1,D2,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Giraffa tippelskirchi,Giraffa tippelskirchi,145535539,CAMK2G,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137276.1,2,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130854463,CAMK2G,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080190.1,5,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Manis javanica,Manis javanica,108398760,CAMK2G,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133162.1,7,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Moschus berezovskii,Moschus berezovskii,129555700,CAMK2G,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142471.1,12,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Myotis myotis,Myotis myotis,118670159,CAMK2G,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416319.1,Unplaced Scaffold,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Odocoileus virginianus,Odocoileus virginianus,110151175,CAMK2G,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069680.1,7,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Orcinus orca,Orcinus orca,101281498,CAMK2G,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064572.1,14,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Phacochoerus africanus,Phacochoerus africanus,125117081,CAMK2G,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062558.1,15,True,calcium/calmodulin dependent protein kinase II gamma
+CAMK2G,Sus scrofa,Sus scrofa,397394,CAMK2G,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139396.1,14,True,calcium/calmodulin dependent protein kinase II gamma
+CCNB1,Balaenoptera musculus,Balaenoptera musculus,118891743,CCNB1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045787.1,3,True,cyclin B1
+CCNB1,Canis lupus familiaris,Canis lupus familiaris,608420,CCNB1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049223.1,2,True,cyclin B1
+CCNB1,Ceratotherium simum,Ceratotherium simum simum,101396959,CCNB1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141917.1,18,True,cyclin B1
+CCNB1,Cervus elaphus,Cervus elaphus,122683737,CCNB1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057839.1,25,True,cyclin B1
+CCNB1,Delphinapterus leucas,Delphinapterus leucas,111163020,CCNB1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143131.1,3,True,cyclin B1
+CCNB1,Equus caballus,Equus caballus,100050093,CCNB1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091704.1,21,True,cyclin B1
+CCNB1,Felis catus,Felis catus,101086284,CCNB1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058368.1,A1,True,cyclin B1
+CCNB1,Giraffa tippelskirchi,Giraffa tippelskirchi,145516786,CCNB1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137282.1,8,True,cyclin B1
+CCNB1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130856900,CCNB1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080186.1,1,True,cyclin B1
+CCNB1,Manis javanica,Manis javanica,108406891,CCNB1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133156.1,1,True,cyclin B1
+CCNB1,Moschus berezovskii,Moschus berezovskii,129553034,CCNB1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142477.1,18,True,cyclin B1
+CCNB1,Myotis myotis,Myotis myotis,118656280,CCNB1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416357.1,Unplaced Scaffold,True,cyclin B1
+CCNB1,Odocoileus virginianus,Odocoileus virginianus,110135130,CCNB1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069687.1,14,True,cyclin B1
+CCNB1,Orcinus orca,Orcinus orca,101286536,CCNB1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064561.1,3,True,cyclin B1
+CCNB1,Phacochoerus africanus,Phacochoerus africanus,125136086,CCNB1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062544.1,1,True,cyclin B1
+CCNB1,Sus scrofa,Sus scrofa,397662,CCNB1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139398.1,16,True,cyclin B1
+CDC20,Balaenoptera musculus,Balaenoptera musculus,118891736,CDC20,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045785.1,1,True,cell division cycle 20
+CDC20,Canis lupus familiaris,Canis lupus familiaris,100855774,CDC20,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049236.1,15,True,cell division cycle 20
+CDC20,Ceratotherium simum,Ceratotherium simum simum,101405467,CDC20,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141921.1,22,True,cell division cycle 20
+CDC20,Cervus elaphus,Cervus elaphus,122678132,CDC20,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057834.1,20,True,cell division cycle 20
+CDC20,Delphinapterus leucas,Delphinapterus leucas,111175700,CDC20,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143129.1,1,True,cell division cycle 20
+CDC20,Equus caballus,Equus caballus,100053348,CDC20,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091685.1,2,True,cell division cycle 20
+CDC20,Felis catus,Felis catus,101097259,CDC20,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058375.1,C1,True,cell division cycle 20
+CDC20,Giraffa tippelskirchi,Giraffa tippelskirchi,145506957,CDC20,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137279.1,5,True,cell division cycle 20
+CDC20,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130835928,CDC20,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080186.1,1,True,cell division cycle 20
+CDC20,Manis javanica,Manis javanica,108407024,CDC20,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133159.1,4,True,cell division cycle 20
+CDC20,Moschus berezovskii,Moschus berezovskii,129540636,CDC20,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142463.1,4,True,cell division cycle 20
+CDC20,Myotis myotis,Myotis myotis,118676449,CDC20,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416324.1,Unplaced Scaffold,True,cell division cycle 20
+CDC20,Odocoileus virginianus,Odocoileus virginianus,110151417,CDC20,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069678.1,5,True,cell division cycle 20
+CDC20,Orcinus orca,Orcinus orca,101269772,CDC20,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064559.1,1,True,cell division cycle 20
+CDC20,Phacochoerus africanus,Phacochoerus africanus,125132317,CDC20,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062551.1,8,True,cell division cycle 20
+CDC20,Sus scrofa,Sus scrofa,397379,CDC20,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139388.1,6,True,cell division cycle 20
+CDK1,Balaenoptera musculus,Balaenoptera musculus,118883049,CDK1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045800.1,16,True,cyclin dependent kinase 1
+CDK1,Canis lupus familiaris,Canis lupus familiaris,100856079,CDK1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049225.1,4,True,cyclin dependent kinase 1
+CDK1,Ceratotherium simum,Ceratotherium simum simum,101398942,CDK1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141905.1,6,True,cyclin dependent kinase 1
+CDK1,Cervus elaphus,Cervus elaphus,122709273,CDK1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057829.1,15,True,cyclin dependent kinase 1
+CDK1,Delphinapterus leucas,Delphinapterus leucas,111167618,CDK1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143144.1,16,True,cyclin dependent kinase 1
+CDK1,Equus caballus,Equus caballus,100072299,CDK1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091684.1,1,True,cyclin dependent kinase 1
+CDK1,Felis catus,Felis catus,101101592,CDK1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058378.1,D2,True,cyclin dependent kinase 1
+CDK1,Giraffa tippelskirchi,Giraffa tippelskirchi,145537971,CDK1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137276.1,2,True,cyclin dependent kinase 1
+CDK1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130853932,CDK1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080190.1,5,True,cyclin dependent kinase 1
+CDK1,Manis javanica,Manis javanica,108387122,CDK1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133162.1,7,True,cyclin dependent kinase 1
+CDK1,Moschus berezovskii,Moschus berezovskii,129555810,CDK1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142471.1,12,True,cyclin dependent kinase 1
+CDK1,Myotis myotis,Myotis myotis,118670038,CDK1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416319.1,Unplaced Scaffold,True,cyclin dependent kinase 1
+CDK1,Odocoileus virginianus,Odocoileus virginianus,110143044,CDK1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069680.1,7,True,cyclin dependent kinase 1
+CDK1,Orcinus orca,Orcinus orca,101271295,CDK1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064572.1,14,True,cyclin dependent kinase 1
+CDK1,Phacochoerus africanus,Phacochoerus africanus,125116649,CDK1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062558.1,15,True,cyclin dependent kinase 1
+CDK1,Sus scrofa,Sus scrofa,100155762,CDK1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139396.1,14,True,cyclin dependent kinase 1
+FBXO43,Balaenoptera musculus,Balaenoptera musculus,118883334,FBXO43,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045801.1,17,True,F-box protein 43
+FBXO43,Canis lupus familiaris,Canis lupus familiaris,481982,FBXO43,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049234.1,13,True,F-box protein 43
+FBXO43,Ceratotherium simum,Ceratotherium simum simum,101407873,FBXO43,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141922.1,23,True,F-box protein 43
+FBXO43,Cervus elaphus,Cervus elaphus,122679117,FBXO43,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057835.1,21,True,F-box protein 43
+FBXO43,Delphinapterus leucas,Delphinapterus leucas,111180315,FBXO43,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143145.1,17,True,F-box protein 43
+FBXO43,Felis catus,Felis catus,101082209,FBXO43,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058385.1,F2,True,F-box protein 43
+FBXO43,Giraffa tippelskirchi,Giraffa tippelskirchi,145511020,FBXO43,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137280.1,6,True,F-box protein 43
+FBXO43,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130853060,FBXO43,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080190.1,5,True,F-box protein 43
+FBXO43,Manis javanica,Manis javanica,108394019,FBXO43,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133157.1,2,True,F-box protein 43
+FBXO43,Moschus berezovskii,Moschus berezovskii,129559985,FBXO43,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142475.1,16,True,F-box protein 43
+FBXO43,Myotis myotis,Myotis myotis,118670971,FBXO43,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416320.1,Unplaced Scaffold,True,F-box protein 43
+FBXO43,Odocoileus virginianus,Odocoileus virginianus,110151298,FBXO43,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069688.1,15,True,F-box protein 43
+FBXO43,Orcinus orca,Orcinus orca,101271440,FBXO43,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064575.1,17,True,F-box protein 43
+FBXO43,Phacochoerus africanus,Phacochoerus africanus,125128651,FBXO43,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062549.1,6,True,F-box protein 43
+FBXO43,Sus scrofa,Sus scrofa,100153144,FBXO43,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139386.1,4,True,F-box protein 43
+ITPR1,Balaenoptera musculus,Balaenoptera musculus,118903530,ITPR1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045795.1,11,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Canis lupus familiaris,Canis lupus familiaris,476548,ITPR1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049241.1,20,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Ceratotherium simum,Ceratotherium simum simum,101391893,ITPR1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141904.1,5,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Cervus elaphus,Cervus elaphus,122682596,ITPR1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057838.1,24,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Delphinapterus leucas,Delphinapterus leucas,111174169,ITPR1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143138.1,10,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Equus caballus,Equus caballus,100052808,ITPR1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091699.1,16,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Felis catus,Felis catus,101100546,ITPR1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058369.1,A2,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Giraffa tippelskirchi,Giraffa tippelskirchi,145520775,ITPR1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137283.1,9,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130835130,ITPR1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080198.1,13,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Manis javanica,Manis javanica,108395952,ITPR1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133158.1,3,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Moschus berezovskii,Moschus berezovskii,129548039,ITPR1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142483.1,24,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Myotis myotis,Myotis myotis,118668410,ITPR1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416317.1,Unplaced Scaffold,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Odocoileus virginianus,Odocoileus virginianus,110151444,ITPR1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069699.1,26,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Orcinus orca,Orcinus orca,101282737,ITPR1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064568.1,10,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Phacochoerus africanus,Phacochoerus africanus,125127030,ITPR1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062544.1,1,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR1,Sus scrofa,Sus scrofa,397454,ITPR1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139395.1,13,True,"inositol 1,4,5-trisphosphate receptor type 1"
+ITPR2,Balaenoptera musculus,Balaenoptera musculus,118901583,ITPR2,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045794.1,10,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Canis lupus familiaris,Canis lupus familiaris,486628,ITPR2,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049248.1,27,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Ceratotherium simum,Ceratotherium simum simum,101391855,ITPR2,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141916.1,17,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Cervus elaphus,Cervus elaphus,122680442,ITPR2,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057836.1,22,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Delphinapterus leucas,Delphinapterus leucas,111176861,ITPR2,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143139.1,11,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Equus caballus,Equus caballus,100064557,ITPR2,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091689.1,6,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Felis catus,Felis catus,101101230,ITPR2,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058374.1,B4,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Giraffa tippelskirchi,Giraffa tippelskirchi,145503668,ITPR2,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137278.1,4,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130833680,ITPR2,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080197.1,12,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Manis javanica,Manis javanica,108403293,ITPR2,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133170.1,15,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Moschus berezovskii,Moschus berezovskii,129536224,ITPR2,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142465.1,6,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Myotis myotis,Myotis myotis,118652119,ITPR2,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416335.1,Unplaced Scaffold,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Odocoileus virginianus,Odocoileus virginianus,110138844,ITPR2,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069696.1,23,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Orcinus orca,Orcinus orca,101281155,ITPR2,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064569.1,11,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Phacochoerus africanus,Phacochoerus africanus,125131139,ITPR2,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062550.1,7,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR2,Sus scrofa,Sus scrofa,100517279,ITPR2,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139387.1,5,True,"inositol 1,4,5-trisphosphate receptor type 2"
+ITPR3,Balaenoptera musculus,Balaenoptera musculus,118903133,ITPR3,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045795.1,11,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Canis lupus familiaris,Canis lupus familiaris,481746,ITPR3,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049233.1,12,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Ceratotherium simum,Ceratotherium simum simum,101394456,ITPR3,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141912.1,13,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Cervus elaphus,Cervus elaphus,122696948,ITPR3,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057821.1,7,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Delphinapterus leucas,Delphinapterus leucas,111178692,ITPR3,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143138.1,10,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Equus caballus,Equus caballus,100053019,ITPR3,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091703.1,20,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Felis catus,Felis catus,101087993,ITPR3,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058372.1,B2,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Giraffa tippelskirchi,Giraffa tippelskirchi,145517457,ITPR3,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137282.1,8,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130831627,ITPR3,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080196.1,11,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Manis javanica,Manis javanica,108402938,ITPR3,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133171.1,16,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Moschus berezovskii,Moschus berezovskii,129543844,ITPR3,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142482.1,23,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Myotis myotis,Myotis myotis,118679657,ITPR3,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416331.1,Unplaced Scaffold,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Odocoileus virginianus,Odocoileus virginianus,110130147,ITPR3,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069700.1,27,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Orcinus orca,Orcinus orca,101280894,ITPR3,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064568.1,10,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Phacochoerus africanus,Phacochoerus africanus,125135072,ITPR3,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062552.1,9,True,"inositol 1,4,5-trisphosphate receptor type 3"
+ITPR3,Sus scrofa,Sus scrofa,100155015,ITPR3,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139389.1,7,True,"inositol 1,4,5-trisphosphate receptor type 3"
+MARCKS,Balaenoptera musculus,Balaenoptera musculus,118905269,MARCKS,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045796.1,12,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Canis lupus familiaris,Canis lupus familiaris,612436,MARCKS,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049233.1,12,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Ceratotherium simum,Ceratotherium simum simum,101399708,MARCKS,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141918.1,19,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Cervus elaphus,Cervus elaphus,122685282,MARCKS,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057842.1,28,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Delphinapterus leucas,Delphinapterus leucas,111164814,MARCKS,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143140.1,12,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Equus caballus,Equus caballus,111775348,MARCKS,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091693.1,10,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Felis catus,Felis catus,111560514,MARCKS,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058372.1,B2,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Giraffa tippelskirchi,Giraffa tippelskirchi,145521251,MARCKS,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137283.1,9,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130855607,MARCKS,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080191.1,6,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Manis javanica,Manis javanica,108384411,MARCKS,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133168.1,13,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Moschus berezovskii,Moschus berezovskii,129561041,MARCKS,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142469.1,10,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Myotis myotis,Myotis myotis,118660182,MARCKS,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416379.1,Unplaced Scaffold,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Odocoileus virginianus,Odocoileus virginianus,110137763,MARCKS,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069692.1,19,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Orcinus orca,Orcinus orca,101277884,MARCKS,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064570.1,12,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Phacochoerus africanus,Phacochoerus africanus,125117244,MARCKS,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062545.1,2,True,myristoylated alanine rich protein kinase C substrate
+MARCKS,Sus scrofa,Sus scrofa,100517207,MARCKS,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139383.1,1,True,myristoylated alanine rich protein kinase C substrate
+ORAI1,Balaenoptera musculus,Balaenoptera musculus,118880243,ORAI1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045798.1,14,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Canis lupus familiaris,Canis lupus familiaris,486261,ORAI1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049247.1,26,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Ceratotherium simum,Ceratotherium simum simum,101404971,LOC101404971,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141934.1,35,True,calcium release-activated calcium channel protein 1
+ORAI1,Cervus elaphus,Cervus elaphus,122693925,ORAI1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057819.1,5,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Delphinapterus leucas,Delphinapterus leucas,111186877,LOC111186877,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143142.1,14,True,calcium release-activated calcium channel protein 1
+ORAI1,Equus caballus,Equus caballus,100059726,ORAI1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091691.1,8,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Felis catus,Felis catus,101096922,ORAI1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058379.1,D3,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Giraffa tippelskirchi,Giraffa tippelskirchi,145525929,LOC145525929,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137285.1,11,True,calcium release-activated calcium channel protein 1
+ORAI1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130858046,ORAI1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080193.1,8,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Manis javanica,Manis javanica,108390400,LOC108390400,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133170.1,15,True,calcium release-activated calcium channel protein 1
+ORAI1,Moschus berezovskii,Moschus berezovskii,129542715,LOC129542715,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142478.1,19,True,calcium release-activated calcium channel protein 1
+ORAI1,Myotis myotis,Myotis myotis,118678320,ORAI1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416325.1,Unplaced Scaffold,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Odocoileus virginianus,Odocoileus virginianus,110130503,LOC110130503,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069685.1,12,True,calcium release-activated calcium channel protein 1
+ORAI1,Orcinus orca,Orcinus orca,101279655,ORAI1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064573.1,15,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Phacochoerus africanus,Phacochoerus africanus,125116447,ORAI1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062558.1,15,True,ORAI calcium release-activated calcium modulator 1
+ORAI1,Sus scrofa,Sus scrofa,100154923,ORAI1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139396.1,14,True,ORAI calcium release-activated calcium modulator 1
+PLCZ1,Balaenoptera musculus,Balaenoptera musculus,118902037,PLCZ1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045794.1,10,True,phospholipase C zeta 1
+PLCZ1,Canis lupus familiaris,Canis lupus familiaris,486657,PLCZ1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049248.1,27,True,phospholipase C zeta 1
+PLCZ1,Ceratotherium simum,Ceratotherium simum simum,101405092,PLCZ1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141916.1,17,True,phospholipase C zeta 1
+PLCZ1,Cervus elaphus,Cervus elaphus,122680472,PLCZ1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057836.1,22,True,phospholipase C zeta 1
+PLCZ1,Delphinapterus leucas,Delphinapterus leucas,111176817,PLCZ1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143139.1,11,True,phospholipase C zeta 1
+PLCZ1,Equus caballus,Equus caballus,100067798,PLCZ1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091689.1,6,True,phospholipase C zeta 1
+PLCZ1,Felis catus,Felis catus,101085554,PLCZ1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058374.1,B4,True,phospholipase C zeta 1
+PLCZ1,Giraffa tippelskirchi,Giraffa tippelskirchi,145546192,PLCZ1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137278.1,4,True,phospholipase C zeta 1
+PLCZ1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130832805,PLCZ1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080197.1,12,True,phospholipase C zeta 1
+PLCZ1,Manis javanica,Manis javanica,108384333,PLCZ1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133170.1,15,True,phospholipase C zeta 1
+PLCZ1,Moschus berezovskii,Moschus berezovskii,129536847,PLCZ1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142465.1,6,True,phospholipase C zeta 1
+PLCZ1,Myotis myotis,Myotis myotis,118649586,PLCZ1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416335.1,Unplaced Scaffold,True,phospholipase C zeta 1
+PLCZ1,Odocoileus virginianus,Odocoileus virginianus,110140736,PLCZ1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069696.1,23,True,phospholipase C zeta 1
+PLCZ1,Orcinus orca,Orcinus orca,101270450,PLCZ1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064569.1,11,True,phospholipase C zeta 1
+PLCZ1,Phacochoerus africanus,Phacochoerus africanus,125131783,PLCZ1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062550.1,7,True,phospholipase C zeta 1
+PLCZ1,Sus scrofa,Sus scrofa,397632,PLCZ1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139387.1,5,True,phospholipase C zeta 1
+PLK1,Balaenoptera musculus,Balaenoptera musculus,118881896,PLK1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045799.1,15,True,polo like kinase 1
+PLK1,Canis lupus familiaris,Canis lupus familiaris,489971,PLK1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049227.1,6,True,polo like kinase 1
+PLK1,Ceratotherium simum,Ceratotherium simum simum,101408267,PLK1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141925.1,26,True,polo like kinase 1
+PLK1,Cervus elaphus,Cervus elaphus,122701520,PLK1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057824.1,10,True,polo like kinase 1
+PLK1,Delphinapterus leucas,Delphinapterus leucas,111182235,PLK1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143143.1,15,True,polo like kinase 1
+PLK1,Equus caballus,Equus caballus,100068388,PLK1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091696.1,13,True,polo like kinase 1
+PLK1,Felis catus,Felis catus,101098508,PLK1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058383.1,E3,True,polo like kinase 1
+PLK1,Giraffa tippelskirchi,Giraffa tippelskirchi,145531612,PLK1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137287.1,13,True,polo like kinase 1
+PLK1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130828983,PLK1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080194.1,9,True,polo like kinase 1
+PLK1,Manis javanica,Manis javanica,108383431,PLK1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133165.1,10,True,polo like kinase 1
+PLK1,Moschus berezovskii,Moschus berezovskii,129555071,PLK1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142486.1,27,True,polo like kinase 1
+PLK1,Myotis myotis,Myotis myotis,118656343,PLK1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416357.1,Unplaced Scaffold,True,polo like kinase 1
+PLK1,Odocoileus virginianus,Odocoileus virginianus,110125197,PLK1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069706.1,33,True,polo like kinase 1
+PLK1,Orcinus orca,Orcinus orca,101276504,PLK1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064574.1,16,True,polo like kinase 1
+PLK1,Phacochoerus africanus,Phacochoerus africanus,125127373,PLK1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062548.1,5,True,polo like kinase 1
+PLK1,Sus scrofa,Sus scrofa,396953,PLK1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139385.1,3,True,polo like kinase 1
+STIM1,Balaenoptera musculus,Balaenoptera musculus,118898904,STIM1,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045792.1,8,True,stromal interaction molecule 1
+STIM1,Canis lupus familiaris,Canis lupus familiaris,608643,STIM1,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049242.1,21,True,stromal interaction molecule 1
+STIM1,Ceratotherium simum,Ceratotherium simum simum,101407528,STIM1,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141906.1,7,True,stromal interaction molecule 1
+STIM1,Cervus elaphus,Cervus elaphus,122695992,STIM1,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057815.1,1,True,stromal interaction molecule 1
+STIM1,Delphinapterus leucas,Delphinapterus leucas,111170546,STIM1,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143135.1,7,True,stromal interaction molecule 1
+STIM1,Equus caballus,Equus caballus,100053079,STIM1,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091690.1,7,True,stromal interaction molecule 1
+STIM1,Felis catus,Felis catus,101087780,STIM1,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058377.1,D1,True,stromal interaction molecule 1
+STIM1,Giraffa tippelskirchi,Giraffa tippelskirchi,145525739,STIM1,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137285.1,11,True,stromal interaction molecule 1
+STIM1,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130859911,STIM1,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080194.1,9,True,stromal interaction molecule 1
+STIM1,Manis javanica,Manis javanica,108384363,STIM1,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133166.1,11,True,stromal interaction molecule 1
+STIM1,Moschus berezovskii,Moschus berezovskii,129554607,STIM1,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142473.1,14,True,stromal interaction molecule 1
+STIM1,Myotis myotis,Myotis myotis,118664720,STIM1,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416314.1,Unplaced Scaffold,True,stromal interaction molecule 1
+STIM1,Odocoileus virginianus,Odocoileus virginianus,110135806,STIM1,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069683.1,10,True,stromal interaction molecule 1
+STIM1,Orcinus orca,Orcinus orca,101285975,STIM1,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064566.1,8,True,stromal interaction molecule 1
+STIM1,Phacochoerus africanus,Phacochoerus africanus,125111854,STIM1,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062554.1,11,True,stromal interaction molecule 1
+STIM1,Sus scrofa,Sus scrofa,100171399,STIM1,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139391.1,9,True,stromal interaction molecule 1
+STIMATE,Balaenoptera musculus,Balaenoptera musculus,118903240,STIMATE,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045795.1,11,True,STIM activating enhancer
+STIMATE,Canis lupus familiaris,Canis lupus familiaris,608110,LOC608110,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049241.1,20,True,store-operated calcium entry regulator STIMATE
+STIMATE,Ceratotherium simum,Ceratotherium simum simum,101407014,STIMATE,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141904.1,5,True,STIM activating enhancer
+STIMATE,Cervus elaphus,Cervus elaphus,122682863,LOC122682863,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057838.1,24,True,store-operated calcium entry regulator STIMATE
+STIMATE,Delphinapterus leucas,Delphinapterus leucas,111174297,STIMATE,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143138.1,10,True,STIM activating enhancer
+STIMATE,Equus caballus,Equus caballus,100059872,STIMATE,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091699.1,16,True,STIM activating enhancer
+STIMATE,Felis catus,Felis catus,101087459,STIMATE,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058369.1,A2,True,STIM activating enhancer
+STIMATE,Giraffa tippelskirchi,Giraffa tippelskirchi,145519927,STIMATE,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137283.1,9,True,STIM activating enhancer
+STIMATE,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130834696,STIMATE,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080198.1,13,True,STIM activating enhancer
+STIMATE,Manis javanica,Manis javanica,108408135,STIMATE,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133158.1,3,True,STIM activating enhancer
+STIMATE,Moschus berezovskii,Moschus berezovskii,129547924,STIMATE,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142483.1,24,True,STIM activating enhancer
+STIMATE,Myotis myotis,Myotis myotis,118667986,STIMATE,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416317.1,Unplaced Scaffold,True,STIM activating enhancer
+STIMATE,Odocoileus virginianus,Odocoileus virginianus,110125312,STIMATE,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069699.1,26,True,STIM activating enhancer
+STIMATE,Orcinus orca,Orcinus orca,101274743,STIMATE,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064568.1,10,True,STIM activating enhancer
+STIMATE,Phacochoerus africanus,Phacochoerus africanus,125125535,STIMATE,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062544.1,1,True,STIM activating enhancer
+STIMATE,Sus scrofa,Sus scrofa,100153598,STIMATE,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139395.1,13,True,STIM activating enhancer
+WBP2NL,Balaenoptera musculus,Balaenoptera musculus,118902428,WBP2NL,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045794.1,10,True,WBP2 N-terminal like
+WBP2NL,Canis lupus familiaris,Canis lupus familiaris,100685691,WBP2NL,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049231.1,10,True,WBP2 N-terminal like
+WBP2NL,Ceratotherium simum,Ceratotherium simum simum,101392303,WBP2NL,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141924.1,25,True,WBP2 N-terminal like
+WBP2NL,Cervus elaphus,Cervus elaphus,122680615,WBP2NL,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057836.1,22,True,WBP2 N-terminal like
+WBP2NL,Delphinapterus leucas,Delphinapterus leucas,111186420,WBP2NL,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143139.1,11,True,WBP2 N-terminal like
+WBP2NL,Equus caballus,Equus caballus,100070785,WBP2NL,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091711.1,28,True,WBP2 N-terminal like
+WBP2NL,Felis catus,Felis catus,101090629,WBP2NL,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058374.1,B4,True,WBP2 N-terminal like
+WBP2NL,Giraffa tippelskirchi,Giraffa tippelskirchi,145544707,WBP2NL,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137278.1,4,True,WBP2 N-terminal like
+WBP2NL,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130857709,WBP2NL,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080192.1,7,True,WBP2 N-terminal like
+WBP2NL,Manis javanica,Manis javanica,108387108,WBP2NL,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133165.1,10,True,WBP2 N-terminal like
+WBP2NL,Moschus berezovskii,Moschus berezovskii,129536154,WBP2NL,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142465.1,6,True,WBP2 N-terminal like
+WBP2NL,Myotis myotis,Myotis myotis,118649970,WBP2NL,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416335.1,Unplaced Scaffold,True,WBP2 N-terminal like
+WBP2NL,Odocoileus virginianus,Odocoileus virginianus,110127012,WBP2NL,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069696.1,23,True,WBP2 N-terminal like
+WBP2NL,Orcinus orca,Orcinus orca,101276462,WBP2NL,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064569.1,11,True,WBP2 N-terminal like
+WBP2NL,Phacochoerus africanus,Phacochoerus africanus,125130591,WBP2NL,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062550.1,7,True,WBP2 N-terminal like
+WBP2NL,Sus scrofa,Sus scrofa,100738033,WBP2NL,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139387.1,5,True,WBP2 N-terminal like
+WEE2,Balaenoptera musculus,Balaenoptera musculus,118900876,WEE2,GCF_009873245.2,NCBI Balaenoptera musculus Annotation Release 100,NC_045793.1,9,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Canis lupus familiaris,Canis lupus familiaris,475525,WEE2,GCF_011100685.1,NCBI Canis lupus familiaris Annotation Release 106,NC_049237.1,16,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Ceratotherium simum,Ceratotherium simum simum,101406900,WEE2,GCF_057802395.1,GCF_057802395.1-RS_2026_08,NC_141900.1,1,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Cervus elaphus,Cervus elaphus,122673883,WEE2,GCF_910594005.1,NCBI Cervus elaphus Annotation Release 100,NC_057832.1,18,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Delphinapterus leucas,Delphinapterus leucas,111177584,WEE2,GCF_059928025.1,GCF_059928025.1-RS_2026_10,NC_143137.1,9,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Equus caballus,Equus caballus,100065530,WEE2,GCF_041296265.1,GCF_041296265.1-RS_2024_12,NC_091687.1,4,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Felis catus,Felis catus,101093092,WEE2,GCF_018350175.1,NCBI Felis catus Annotation Release 105,NC_058369.1,A2,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Giraffa tippelskirchi,Giraffa tippelskirchi,145523661,WEE2,GCF_054371585.1,GCF_054371585.1-RS_2026_02,NC_137284.1,10,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Hippopotamus amphibius,Hippopotamus amphibius kiboko,130850979,WEE2,GCF_030028045.1,GCF_030028045.1-RS_2023_06,NC_080189.1,4,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Manis javanica,Manis javanica,108388312,WEE2,GCF_040802235.1,GCF_040802235.1-RS_2025_04,NC_133161.1,6,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Moschus berezovskii,Moschus berezovskii,129552122,WEE2,GCF_049115385.1,GCF_049115385.1-RS_2026_09,NC_142462.1,3,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Myotis myotis,Myotis myotis,118665733,WEE2,GCF_014108235.1,NCBI Myotis myotis Annotation Release 100,NW_023416315.1,Unplaced Scaffold,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Odocoileus virginianus,Odocoileus virginianus,110138095,WEE2,GCF_023699985.2,GCF_023699985.2-RS_2024_12,NC_069674.1,1,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Orcinus orca,Orcinus orca,101275684,WEE2,GCF_937001465.1,GCF_937001465.1-RS_2023_02,NC_064567.1,9,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Phacochoerus africanus,Phacochoerus africanus,125117259,WEE2,GCF_016906955.1,GCF_016906955.1-RS_2023_03,NC_062559.1,16,True,WEE2 oocyte meiosis inhibiting kinase
+WEE2,Sus scrofa,Sus scrofa,100048934,WEE2,GCF_054392235.1,GCF_054392235.1-RS_2026_06,NC_139400.1,18,True,WEE2 oocyte meiosis inhibiting kinase

@@ -1,0 +1,128 @@
+# Señales evolutivas del linaje camélido en 21 genes codificantes: matriz de 33 taxones
+
+Proyecto del curso de genómica evolutiva (diciembre de 2026).
+
+**Pregunta.** ¿Qué cambios en 21 genes de la señalización de calcio y del ciclo celular del ovocito y el
+espermatozoide son propios del linaje camélido? Para atribuir un cambio a la rama troncal de Camelidae (unos
+60 Ma, sin otra familia viva de Tylopoda) hay que polarizarla con grupos externos cercanos. Por eso la matriz
+reúne 25 cetartiodáctilos, 6 laurasiaterios externos y 2 euarcontoglires.
+
+El cuaderno de laboratorio completo, con cada decisión y cada número, está en **[`LEEME.md`](LEEME.md)**.
+El registro del piloto de selección está en
+**[`piloto_seleccion/resultados/RESUMEN.md`](piloto_seleccion/resultados/RESUMEN.md)**.
+
+## Qué hay en el repositorio
+
+| Carpeta | Contenido |
+|---|---|
+| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a18`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
+| `datos_ncbi/` | Descarga de NCBI Datasets (API REST v2): ortólogos, tabla de genes y paquete con proteína, CDS y locus |
+| `base/` | Los 19 taxones de partida (14 del proyecto previo, con *Bos taurus* corregida contra su genoma, y 5 bóvidos) |
+| `seleccion/` | Elección de isoforma, procedencia de cada secuencia y correcciones hechas desde el genoma |
+| `locus/` | Contraste de cada secuencia con el locus de su propio genoma (miniprot y encadenado exacto del CDS) |
+| `reconstruccion/` | Genes reconstruidos desde el genoma cuando la anotación no los tenía o estaban mal |
+| `final/` | Matriz final: proteína y CDS de 21 genes × 33 taxones |
+| `alineamientos/` | MAFFT L-INS-i, hilado de codones, filtro de ocupación y control de tramos aberrantes y de marco |
+| `arboles/` | 21 árboles por gen, concatenado por particiones, gCF/sCF y contrastes (ASTRAL, prueba AU) |
+| `piloto_seleccion/` | Piloto de codeml y RELAX: entradas con sha256, archivos de control, salidas, registro de tiempos y resumen |
+
+## Flujo de trabajo
+
+1. **Datos** (`a01`-`a03`). Descarga de ortólogos RefSeq de NCBI y emparejamiento de proteína y CDS por traducción
+   exacta.
+2. **Isoforma** (`a04`). Se elige por coste de huecos frente a la matriz fija.
+3. **Contraste con el genoma** (`a05`-`a08`). Cada secuencia se contrasta con su genoma: se enmascaran los indels
+   añadidos por RefSeq, se instalan las bases del genoma en los `NP_` de cDNA antiguos y se reconstruye lo que
+   falta.
+4. **Alineamiento** (`a09`, `a10`). Quedan 17 380 codones tras el filtro.
+5. **Árboles** (`a11`-`a13`). IQ-TREE 3.1.4 con ModelFinder, 1000 UFBoot y un hilo por árbol; concatenado con
+   particiones (`-p`); factores de concordancia gCF y sCF (`--scfl`).
+6. **Contrastes del árbol de especies** (`a14`-`a16`). ASTRAL-IV, wASTRAL, concatenado sin ITPR y prueba AU de
+   cuatro topologías.
+7. **Selección: piloto de 7 h** (`a17`, `a18`).
+   - codeml: M0, modelo de rama con las troncales de Camelidae y Bovidae, modelo C de clados frente a M2a_rel, y
+     sensibilidad a la topología.
+   - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
+
+## Resultados principales hasta ahora
+
+- **El contraste con el genoma importa.** 7 de 12 secuencias `NP_` de *Sus scrofa* llevan bases que no están en
+  su ensamblaje nuevo (GCF_054392235.1), y 7 de los 8 residuos afectados no los tiene ningún otro taxón. Es el
+  mismo patrón de error de cDNA antiguo que se encontró en *Bos taurus*.
+- **El árbol de especies dentro de Cetartiodactyla es idéntico** con los cinco métodos: concatenado, concatenado
+  sin ITPR y las tres variantes de ASTRAL. Solo cambia la posición de *Myotis*, que está en la zona anómala de
+  Laurasiatheria y no afecta a las ramas que se prueban.
+- **Alpaca + *Lama*** probablemente refleja la introgresión de llama en la alpaca, no la historia de las especies.
+  Las sustituciones dentro de Lamini deben leerse con cautela.
+- **Selección (piloto de 7 h, resultados preliminares).**
+  - codeml terminó los 168 análisis; RELAX, 10 de 21 genes.
+  - Modelo de rama: ningún gen pasa q < 0.05.
+  - Modelo C de clados frente a M2a_rel: 4 genes con q = 0.016. Solo el de *STIM1* es estable entre réplicas
+    (clase divergente de Camelidae con ω ≈ 1).
+  - RELAX: ningún gen con q < 0.3 por ahora.
+  - Dos réplicas no bastan: en 22 pares la verosimilitud difiere. La corrida completa necesita al menos 5.
+  - Con 33 taxones cada análisis tarda 12 a 15 veces más que con 14. Lo pendiente se estima en 12-16 h.
+  - Detalle en `LEEME.md` (sección 6) y en `piloto_seleccion/resultados/RESUMEN.md`.
+
+## Cómo comprobarlo
+
+- **Entradas del piloto.** `piloto_seleccion/entradas/sha256.txt` tiene la huella de cada alineamiento y árbol
+  usado:
+  ```bash
+  cd piloto_seleccion && sha256sum -c entradas/sha256.txt
+  ```
+- **Registro de ejecución.**
+  - `piloto_seleccion/registro/codeml.tsv` y `relax.tsv`: inicio, fin, segundos y estado de cada análisis.
+  - `registro/entorno.txt`: máquina, versiones y huella del binario de codeml.
+  - `registro/consola.txt`: salida de consola.
+- **Recalcular las pruebas** desde las salidas sin volver a correr nada:
+  ```bash
+  python scripts/a18_resumir_piloto.py
+  ```
+- **Rehacer un análisis**: cada carpeta `piloto_seleccion/codeml/<GEN>/<modelo>_r<k>/` contiene el `codeml.ctl`
+  exacto; se corre con `codeml codeml.ctl` desde esa carpeta.
+- **Rehacer los pasos 1 a 6**: ejecutar los guiones en orden.
+  - Antes, descomprimir `unzip datos_ncbi/paquete.zip -d datos_ncbi`.
+  - `a01` y `a03` leen secuencias del proyecto previo, que no forma parte de este repositorio. Sus productos ya
+    están en `datos_ncbi/` y `base/`, con la procedencia en `seleccion/base_procedencia.csv`.
+  - Los genomas completos (11 GB) no se incluyen: el contraste usa los loci de `locus/pares/`.
+- **Notas sobre los registros.**
+  - Los archivos `.log` de IQ-TREE y el `entorno.txt` muestran las rutas absolutas de la máquina donde se
+    corrieron.
+  - Los guiones `*_wsl.sh` resuelven sus rutas a partir de su propia ubicación. Esperan los programas en
+    `../../herramientas/` (la carpeta del proyecto que contiene este repositorio) o en las variables `CODEML`,
+    `HYPHY` y `BASE`.
+
+## Programas
+
+| Programa | Versión | Uso |
+|---|---|---|
+| NCBI Datasets REST API | v2 | descarga |
+| miniprot | 0.18-r281 | alineamiento proteína-genoma |
+| MAFFT | 7.526 | L-INS-i |
+| IQ-TREE | 3.1.4 | árboles, concordancia y prueba AU |
+| ASTER (astral4, wastral) | 1.25 | árbol de especies por cuartetos |
+| PAML (codeml) | 4.10.10 | modelos de codones |
+| HyPhy | 2.5.103 | RELAX |
+| Python | 3.14 (Windows) | guiones, solo biblioteca estándar |
+
+Máquina: AMD Ryzen 9 9900X (24 hilos), WSL2 con 15 GB de RAM.
+
+## Referencias de los métodos
+
+- Minh et al. 2020, factores de concordancia: doi:10.1093/molbev/msaa106. Mo et al. 2023, `--scfl`:
+  doi:10.1093/bioinformatics/btac741.
+- Kainer y Lanfear 2015, particiones: doi:10.1093/molbev/msv026. Duchêne et al. 2020, longitudes proporcionales
+  entre particiones: doi:10.1093/molbev/msz291.
+- Zhang et al. 2018, ASTRAL-III: doi:10.1186/s12859-018-2129-y. Shen et al. 2017, nodos que dependen de pocos
+  genes: doi:10.1038/s41559-017-0126.
+- Mendes y Hahn 2016, discordancia y tasas aparentes (SPILS): doi:10.1093/sysbio/syw018. Hahn y Nakhleh 2016,
+  hemiplasia: doi:10.1111/evo.12832. Hibbins et al. 2020: doi:10.7554/eLife.63753.
+- Wertheim et al. 2015, RELAX: doi:10.1093/molbev/msu400. Lucaci et al. 2021, sustituciones múltiples:
+  doi:10.1371/journal.pone.0248337. Venkat et al. 2018: doi:10.1038/s41559-018-0584-5.
+- Bielawski y Yang 2004, modelo C de clados: doi:10.1007/s00239-004-2597-8. Weadick y Chang 2012, M2a_rel:
+  doi:10.1093/molbev/msr311.
+- Foley et al. 2023, filogenia de mamíferos placentarios: doi:10.1126/science.abl8189. Doronina et al. 2017,
+  doi:10.1101/gr.210948.116; 2022, doi:10.3390/genes13050766.
+- Kadwell et al. 2001, origen de la alpaca: doi:10.1098/rspb.2001.1774. Pallotti et al. 2023, introgresión en
+  camélidos sudamericanos: doi:10.1186/s12864-023-09547-3.

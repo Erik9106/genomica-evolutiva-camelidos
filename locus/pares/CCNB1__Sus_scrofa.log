@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.007*0.37] read 10146 bases in 1 contigs
+[M::mp_idx_build@0.008*0.34] 80 blocks
+[M::mp_idx_build@0.009*0.33] collected syncmers
+[M::mp_idx_build@0.093*0.93] 5235 kmer-block pairs
+[M::mp_idx_print_stat] 4750 distinct k-mers; mean occ of infrequent k-mers: 1.10; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.111*0.85] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans CCNB1__Sus_scrofa.locus.fna CCNB1__Sus_scrofa.q.faa
+[M::main] Real time: 0.130 sec; CPU: 0.104 sec; Peak RSS: 0.065 GB

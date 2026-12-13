@@ -1,0 +1,40 @@
+#nexus
+begin sets;
+  charset ACTL7A.codon.filt.fasta = parts/ACTL7A.codon.filt.fasta: ;
+  charset ACTL9.codon.filt.fasta = parts/ACTL9.codon.filt.fasta: DNA;
+  charset ATP2A2.codon.filt.fasta = parts/ATP2A2.codon.filt.fasta: DNA;
+  charset ATP2B1.codon.filt.fasta = parts/ATP2B1.codon.filt.fasta: DNA;
+  charset CALM1.codon.filt.fasta = parts/CALM1.codon.filt.fasta: DNA;
+  charset CAMK2G.codon.filt.fasta = parts/CAMK2G.codon.filt.fasta: DNA;
+  charset CCNB1.codon.filt.fasta = parts/CCNB1.codon.filt.fasta: DNA;
+  charset CDC20.codon.filt.fasta = parts/CDC20.codon.filt.fasta: DNA;
+  charset CDK1.codon.filt.fasta = parts/CDK1.codon.filt.fasta: DNA;
+  charset FBXO43.codon.filt.fasta = parts/FBXO43.codon.filt.fasta: DNA;
+  charset MARCKS.codon.filt.fasta = parts/MARCKS.codon.filt.fasta: DNA;
+  charset ORAI1.codon.filt.fasta = parts/ORAI1.codon.filt.fasta: DNA;
+  charset PLCZ1.codon.filt.fasta = parts/PLCZ1.codon.filt.fasta: DNA;
+  charset PLK1.codon.filt.fasta = parts/PLK1.codon.filt.fasta: DNA;
+  charset STIM1.codon.filt.fasta = parts/STIM1.codon.filt.fasta: DNA;
+  charset STIMATE.codon.filt.fasta = parts/STIMATE.codon.filt.fasta: DNA;
+  charset WBP2NL.codon.filt.fasta = parts/WBP2NL.codon.filt.fasta: ;
+  charset WEE2.codon.filt.fasta = parts/WEE2.codon.filt.fasta: DNA;
+  charpartition mymodels =
+    K3Pu{4.45945,0.615359}+FU{0.237933,0.287679,0.274549,0.199838}+I{0.468693}+R2{0.3993,0.982874,0.132007,4.60233}: ACTL7A.codon.filt.fasta{1.22212},
+    HKY{3.64211}+FU{0.17633,0.350341,0.311966,0.161363}+I{0.363396}+R2{0.500738,0.95362,0.135866,3.8456}: ACTL9.codon.filt.fasta{1.58722},
+    TPM3u{1.6958,10.2085}+FU{0.261704,0.228564,0.254774,0.254957}+I{0.669215}+R2{0.282761,1.78563,0.0480237,10.3093}: ATP2A2.codon.filt.fasta{0.70592},
+    GTR{2.47176,7.25891,0.618023,0.873971,11.0656}+FU{0.315764,0.1795,0.233582,0.271154}+I{0.680201}+R2{0.27633,2.05229,0.0434687,9.95868}: ATP2B1.codon.filt.fasta{0.539253},
+    TIM3{4.53717,27.6205,100}+FU{0.343913,0.190573,0.265242,0.200271}+I{0.381487}+G4{0.24425}: CALM1.codon.filt.fasta{0.818999},
+    HKY{12.3226}+FU{0.26141,0.280828,0.256879,0.200883}+I{0.705778}+R2{0.273489,2.24926,0.0207328,18.5625}: CAMK2G.codon.filt.fasta{0.438437},
+    HKY{4.24179}+FU{0.295459,0.224283,0.235534,0.244724}+G4{0.358855}: CCNB1.codon.filt.fasta{0.761683},
+    TN{4.4014,7.62161}+FU{0.2237,0.296586,0.288589,0.191124}+G4{0.238366}: CDC20.codon.filt.fasta{0.709199},
+    HKY{8.18353}+FU{0.32126,0.183417,0.210387,0.284937}+G4{0.235393}: CDK1.codon.filt.fasta{0.495148},
+    TPM3u{1.5976,6.58292}+FU{0.330138,0.191135,0.217018,0.261709}+G4{0.99976}: FBXO43.codon.filt.fasta{1.13684},
+    TIM2{0.60876,1.28688,3.59046}+FU{0.179452,0.3456,0.404583,0.0703649}+G4{0.495398}: MARCKS.codon.filt.fasta{1.11248},
+    HKY{7.93468}+FU{0.179224,0.380137,0.277431,0.163208}+I{0.623331}+R2{0.294734,1.37807,0.0819348,7.24766}: ORAI1.codon.filt.fasta{1.07048},
+    TPM3u{1.8799,6.02995}+FU{0.338468,0.173163,0.198133,0.290235}+G4{0.474333}: PLCZ1.codon.filt.fasta{1.31639},
+    TN{5.75839,10.771}+FU{0.22112,0.309505,0.279299,0.190076}+R3{0.761298,0.122889,0.212707,2.70485,0.0259944,12.7375}: PLK1.codon.filt.fasta{0.924243},
+    TN{5.21083,10.6582}+FU{0.245992,0.273119,0.294921,0.185969}+I{0.573342}+R2{0.36656,1.42114,0.0600978,7.97144}: STIM1.codon.filt.fasta{0.618498},
+    TPM2u{0.588383,7.08432}+FU{0.225718,0.264466,0.290837,0.218979}+I{0.574165}+R2{0.338318,1.00924,0.0875166,7.52491}: STIMATE.codon.filt.fasta{0.757767},
+    K3Pu{4.99186,1.58601}+FU{0.240048,0.275002,0.249571,0.23538}+G4{1.04719}: WBP2NL.codon.filt.fasta{1.81613},
+    TIM{3.47903,0.668884,4.33579}+FU{0.288982,0.253898,0.252922,0.204199}+G4{0.677459}: WEE2.codon.filt.fasta{1.4107};
+end;

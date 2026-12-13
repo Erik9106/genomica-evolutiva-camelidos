@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.011*0.24] read 10686 bases in 1 contigs
+[M::mp_idx_build@0.012*0.23] 84 blocks
+[M::mp_idx_build@0.013*0.24] collected syncmers
+[M::mp_idx_build@0.107*0.90] 5726 kmer-block pairs
+[M::mp_idx_print_stat] 5689 distinct k-mers; mean occ of infrequent k-mers: 1.01; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.125*0.88] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans CALM1__Felis_catus.locus.fna CALM1__Felis_catus.q.faa
+[M::main] Real time: 0.148 sec; CPU: 0.117 sec; Peak RSS: 0.065 GB

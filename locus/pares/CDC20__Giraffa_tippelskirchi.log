@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.012*0.20] read 4184 bases in 1 contigs
+[M::mp_idx_build@0.013*0.19] 34 blocks
+[M::mp_idx_build@0.014*0.20] collected syncmers
+[M::mp_idx_build@0.075*0.83] 2719 kmer-block pairs
+[M::mp_idx_print_stat] 2708 distinct k-mers; mean occ of infrequent k-mers: 1.00; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.084*0.81] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans CDC20__Giraffa_tippelskirchi.locus.fna CDC20__Giraffa_tippelskirchi.q.faa
+[M::main] Real time: 0.098 sec; CPU: 0.075 sec; Peak RSS: 0.065 GB

@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.014*0.16] read 61045 bases in 1 contigs
+[M::mp_idx_build@0.015*0.16] 478 blocks
+[M::mp_idx_build@0.016*0.21] collected syncmers
+[M::mp_idx_build@0.086*0.85] 26200 kmer-block pairs
+[M::mp_idx_print_stat] 24360 distinct k-mers; mean occ of infrequent k-mers: 1.08; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.129*0.78] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ATP2A2__Orcinus_orca.locus.fna ATP2A2__Orcinus_orca.q.faa
+[M::main] Real time: 0.157 sec; CPU: 0.113 sec; Peak RSS: 0.065 GB

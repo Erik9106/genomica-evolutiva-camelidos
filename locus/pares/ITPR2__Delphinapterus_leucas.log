@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.019*0.22] read 562910 bases in 1 contigs
+[M::mp_idx_build@0.021*0.21] 4398 blocks
+[M::mp_idx_build@0.033*0.47] collected syncmers
+[M::mp_idx_build@0.090*0.79] 246559 kmer-block pairs
+[M::mp_idx_print_stat] 180824 distinct k-mers; mean occ of infrequent k-mers: 1.36; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.175*0.84] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 1 -N 3 --gff --trans ITPR2__Delphinapterus_leucas.locus.fna ITPR2__Delphinapterus_leucas.q.faa
+[M::main] Real time: 0.193 sec; CPU: 0.153 sec; Peak RSS: 0.071 GB

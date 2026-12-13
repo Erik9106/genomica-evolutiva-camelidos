@@ -1,0 +1,233 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: concat.best_model.nex
+User tree file name: concat.treefile
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 21 partitions and 52140 total sites (0.122572% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	33	1314	457	334	781	781	ACTL7A.codon.filt.fasta
+   2	DNA	32	1245	522	398	598	598	ACTL9.codon.filt.fasta
+   3	DNA	33	2991	544	466	2252	2252	ATP2A2.codon.filt.fasta
+   4	DNA	33	3660	534	471	2841	2841	ATP2B1.codon.filt.fasta
+   5	DNA	33	447	102	80	345	345	CALM1.codon.filt.fasta
+   6	DNA	33	1554	240	163	1261	1261	CAMK2G.codon.filt.fasta
+   7	DNA	33	1281	348	241	837	837	CCNB1.codon.filt.fasta
+   8	DNA	33	1497	338	273	1051	1051	CDC20.codon.filt.fasta
+   9	DNA	33	891	160	120	660	660	CDK1.codon.filt.fasta
+  10	DNA	33	2019	824	576	943	943	FBXO43.codon.filt.fasta
+  11	DNA	33	8082	1519	1630	5771	5771	ITPR1.codon.filt.fasta
+  12	DNA	33	8103	1388	1479	5708	5708	ITPR2.codon.filt.fasta
+  13	DNA	33	7992	1286	1242	5861	5861	ITPR3.codon.filt.fasta
+  14	DNA	33	999	358	250	552	552	MARCKS.codon.filt.fasta
+  15	DNA	33	903	227	171	629	629	ORAI1.codon.filt.fasta
+  16	DNA	33	1869	696	536	994	994	PLCZ1.codon.filt.fasta
+  17	DNA	33	1806	404	334	1270	1270	PLK1.codon.filt.fasta
+  18	DNA	33	2049	401	342	1504	1504	STIM1.codon.filt.fasta
+  19	DNA	33	882	197	144	648	648	STIMATE.codon.filt.fasta
+  20	DNA	32	864	535	346	301	301	WBP2NL.codon.filt.fasta
+  21	DNA	33	1692	760	598	783	783	WEE2.codon.filt.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+FU+I+R2   1.3250  K3Pu+FU{0.237933,0.287679,0.274549,0.199838}+I{0.471391}+R2{0.400675,1.00204,0.127934,4.67825}
+   2  HKY+FU+I+R2    1.7872  HKY+FU{0.17633,0.350341,0.311966,0.161363}+I{0.363632}+R2{0.499739,0.946522,0.136629,3.85706}
+   3  TPM3u+FU+I+R2  0.7759  TPM3u+FU{0.261704,0.228564,0.254774,0.254957}+I{0.668133}+R2{0.283805,1.74805,0.048062,10.4843}
+   4  GTR+FU+I+R2    0.5858  GTR+FU{0.315764,0.1795,0.233582,0.271154}+I{0.679248}+R2{0.276615,2.02928,0.044137,9.93885}
+   5  TIM3+FU+I+G4   0.8898  TIM3+FU{0.343913,0.190573,0.265242,0.200271}+I{0.381894}+G4{0.243335}
+   6  TN+FU+I+R2     0.4654  TN+FU{0.26141,0.280828,0.256879,0.200883}+I{0.677344}+R2{0.296205,1.92924,0.0264507,16.2017}
+   7  HKY+FU+G4      0.8308  HKY+FU{0.295459,0.224283,0.235534,0.244724}+G4{0.357429}
+   8  TN+FU+G4       0.7674  TN+FU{0.2237,0.296586,0.288589,0.191124}+G4{0.239198}
+   9  HKY+FU+G4      0.5369  HKY+FU{0.32126,0.183417,0.210387,0.284937}+G4{0.234997}
+  10  TPM3u+FU+G4    1.2342  TPM3u+FU{0.330138,0.191135,0.217018,0.261709}+G4{0.998454}
+  11  GTR+FU+R3      1.1117  GTR+FU{0.265814,0.254573,0.268274,0.21134}+R3{0.75169,0.0753756,0.214747,2.81288,0.0335637,10.1086}
+  12  GTR+FU+I+R3    0.9002  GTR+FU{0.300712,0.208991,0.239077,0.25122}+I{0.518769}+R3{0.329851,0.772187,0.134442,3.91966,0.0169382,12.8896}
+  13  GTR+FU+I+R3    0.9990  GTR+FU{0.223168,0.303151,0.292477,0.181204}+I{0.590236}+R3{0.30687,0.912865,0.0793298,5.09487,0.0235644,13.3971}
+  14  TIM2+FU+G4     1.2115  TIM2+FU{0.179452,0.3456,0.404583,0.0703649}+G4{0.492734}
+  15  HKY+FU+I+R2    1.1685  HKY+FU{0.179224,0.380137,0.277431,0.163208}+I{0.623639}+R2{0.294072,1.37185,0.082289,7.24978}
+  16  TPM3u+FU+G4    1.4371  TPM3u+FU{0.338468,0.173163,0.198133,0.290235}+G4{0.471184}
+  17  TN+FU+R3       1.0009  TN+FU{0.22112,0.309505,0.279299,0.190076}+R3{0.759242,0.120819,0.215505,2.70013,0.0252534,12.9241}
+  18  TN+FU+I+R2     0.6716  TN+FU{0.245992,0.273119,0.294921,0.185969}+I{0.571411}+R2{0.368378,1.40703,0.060211,7.9999}
+  19  TPM2u+FU+I+R2  0.8233  TPM2u+FU{0.225718,0.264466,0.290837,0.218979}+I{0.56729}+R2{0.344256,0.974018,0.0884536,7.51454}
+  20  K3P+G4         1.9581  K3P+FQ+G4{1.06276}
+  21  TIM+FU+G4      1.5302  TIM+FU{0.288982,0.253898,0.252922,0.204199}+G4{0.678049}
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -249299.4752 (s.e. 1235.2728)
+Unconstrained log-likelihood (without tree): -187086.8412
+Number of free parameters (#branches + #model parameters): 83
+Akaike information criterion (AIC) score: 498764.9504
+Corrected Akaike information criterion (AICc) score: 498765.2182
+Bayesian information criterion (BIC) score: 499500.4704
+
+Marginal log-likelihood of the tree: -252678.3335
+Marginal Akaike information criterion (mAIC) score: 505522.6670
+
+Total tree length (sum of branch lengths): 0.9228
+Sum of internal branch lengths: 0.2665 (28.8841% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
+
++--------------Homo_sapiens
+|
++-----------------------------------------------------------Mus_musculus
+|
+|                                             +--Bos_taurus
+|                                          +--| (100)
+|                                          |  +--Bos_indicus
+|                                       +--| (100)
+|                                       |  |  +--Bos_grunniens
+|                                       |  +--| (100)
+|                                       |     |  +--Bison_bison
+|                                       |     +--| (100)
+|                                       |        +--Bison_bonasus
+|                                    +--| (100)
+|                                    |  +--Bubalus_bubalis
+|                                 +--| (100)
+|                                 |  |  +--Capra_hircus
+|                                 |  +--| (100)
+|                                 |     +--Ovis_aries
+|                              +--| (100)
+|                              |  +---Moschus_berezovskii
+|                           +--| (100)
+|                           |  |  +--Cervus_elaphus
+|                           |  +--| (100)
+|                           |     +--Odocoileus_virginianus
+|                +----------| (100)
+|                |          +---Giraffa_tippelskirchi
+|             +--| (100)
+|             |  |         +--Tursiops_truncatus
+|             |  |      +--| (100)
+|             |  |      |  +--Delphinapterus_leucas
+|             |  |  +---| (100)
+|             |  |  |   +--Balaenoptera_musculus
+|             |  +--| (100)
+|             |     +--------Hippopotamus_amphibius
+|          +--| (100)
+|          |  |              +--Sus_scrofa
+|          |  +--------------| (100)
+|          |                 +--Phacochoerus_africanus
+|       +--| (100)
+|       |  |                 +--Camelus_ferus
+|       |  |              +--| (100)
+|       |  |              |  +--Camelus_bactrianus
+|       |  |           +--| (100)
+|       |  |           |  +--Camelus_dromedarius
+|       |  +-----------| (100)
+|       |              |     +--Vicugna_pacos
+|       |              |  +--| (99)
+|       |              |  |  |  +--Lama_guanicoe
+|       |              |  |  +--| (93)
+|       |              |  |     +--Lama_glama
+|       |              +--| (100)
+|       |                 +--Vicugna_vicugna
+|    +--| (76)
+|    |  +-----------------------------Myotis_myotis
++----| (100)
+     |     +-------Equus_caballus
+     |  +--| (100)
+     |  |  +-----Ceratotherium_simum
+     +--| (56)
+        |       +-------------Canis_lupus_familiaris
+        |  +----| (100)
+        |  |    +----------Felis_catus
+        +--| (99)
+           +-------------------Manis_javanica
+
+Tree in newick format:
+
+(Homo_sapiens:0.0490388704,Mus_musculus:0.1897424702,((((((((((((Bos_taurus:0.0007360898,Bos_indicus:0.0011587113)100:0.0013575063,(Bos_grunniens:0.0018277982,(Bison_bison:0.0008727500,Bison_bonasus:0.0004719285)100:0.0007581716)100:0.0004829546)100:0.0045812583,Bubalus_bubalis:0.0070890064)100:0.0041940541,(Capra_hircus:0.0041390396,Ovis_aries:0.0044903420)100:0.0094084057)100:0.0027331258,Moschus_berezovskii:0.0156498068)100:0.0017889441,(Cervus_elaphus:0.0065891434,Odocoileus_virginianus:0.0090375872)100:0.0084286445)100:0.0015097700,Giraffa_tippelskirchi:0.0135161550)100:0.0355381437,(((Tursiops_truncatus:0.0046042313,Delphinapterus_leucas:0.0037116465)100:0.0054986182,Balaenoptera_musculus:0.0086513691)100:0.0132192704,Hippopotamus_amphibius:0.0288299482)100:0.0029509672)100:0.0069435576,(Sus_scrofa:0.0039939153,Phacochoerus_africanus:0.0043251503)100:0.0486631600)100:0.0029377293,(((Camelus_ferus:0.0003146312,Camelus_bactrianus:0.0004559505)100:0.0007859693,Camelus_dromedarius:0.0008931426)100:0.0039019681,((Vicugna_pacos:0.0006372683,(Lama_guanicoe:0.0006181849,Lama_glama:0.0004623136)93:0.0002991262)99:0.0004681101,Vicugna_vicugna:0.0008841241)100:0.0051803051)100:0.0395018063)100:0.0123954572,Myotis_myotis:0.0974104641)76:0.0026029452,((Equus_caballus:0.0277011427,Ceratotherium_simum:0.0212826310)100:0.0122989214,((Canis_lupus_familiaris:0.0453596358,Felis_catus:0.0361377377)100:0.0167507035,Manis_javanica:0.0656059440)99:0.0032451372)56:0.0010769547)100:0.0170328889);
+
+
+USER TREES
+----------
+
+See /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/arboles/contrastes/au_21genes.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -249299.4751       0   0.698 +   0.74 +      1 +   0.74 +  0.886 +     0.696 +        1 + 
+  2 -249309.9146  10.439  0.0498 +  0.163 +  0.298 +  0.163 +  0.401 +    0.0528 +    0.236 + 
+  3 -249308.6581  9.1829   0.224 +   0.26 +  0.352 +   0.26 +  0.419 +     0.222 +    0.317 + 
+  4 -249313.3471  13.872  0.0283 - 0.0639 +  0.192 + 0.0639 +  0.153 +    0.0302 -   0.0748 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/arboles/contrastes/au_21genes.treefile -p /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/arboles/contrastes/au_21genes.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 12 23:03:01 2026
+Total CPU time used: 1.69 seconds (0h:0m:1s)
+Total wall-clock time used: 3.74 seconds (0h:0m:3s)
+

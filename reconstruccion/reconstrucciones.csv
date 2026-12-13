@@ -1,0 +1,4 @@
+caso,region,hebra,exones_en_region,n_exones,consulta,identidad_miniprot,cobertura,cambios_marco,paradas_internas,aa,identidad_con_Bos_mismo_gen,identidad_con_paralogo,estado,nota
+FBXO43__Equus_caballus,NC_091692.1:60960000-61265000,-,192508-192756;192863-193066;197122-197224;199990-201452,4,FBXO43|Ceratotherium_simum,0.9003,1.0000,0,0,672,0.839,nan,OK,
+ACTL7A__Ceratotherium_simum,NC_141928.1:26300000-26450000,-,82784-84130,1,ACTL7A|Equus_caballus,0.9397,1.0000,0,0,448,0.918,0.602,OK,
+ACTL7A__Sus_scrofa,NC_139383.1:260700000-260900000,+,39247-40566,1,ACTL7A|Sus_scrofa,1.0000,1.0000,0,0,439,0.934,0.600,OK,CDS del OE1 (KAO0126703.1) frente al ensamblaje nuevo: 1 diferencias; proteina identica: True
