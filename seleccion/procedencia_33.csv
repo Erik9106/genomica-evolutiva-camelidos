@@ -64,7 +64,7 @@ ACTL9,Canis_lupus_familiaris,416,RefSeq XP_038284772.1 (GCF_011100685.1); coinci
 ACTL9,Felis_catus,416,RefSeq XP_023100183.2 (GCF_018350175.1)
 ACTL9,Manis_javanica,411,RefSeq XP_017523428.1 (GCF_040802235.1)
 ACTL9,Myotis_myotis,378,RefSeq XP_036168622.1 (GCF_014108235.1)
-ACTL9,Equus_caballus,0,AUSENTE
+ACTL9,Equus_caballus,0,"AUSENTE: pseudogen en Equus (LOC100064595: 2 paradas y 5 cambios de marco compartidos con E. przewalskii y E. asinus; a25)"
 ATP2A2,Homo_sapiens,1042,base (OE1 / ampliacion de bovidos)
 ATP2A2,Mus_musculus,1044,base (OE1 / ampliacion de bovidos)
 ATP2A2,Sus_scrofa,1042,OE1 con las bases de GCF_054392235.1
@@ -641,6 +641,7 @@ WBP2NL,Lama_guanicoe,304,base (OE1 / ampliacion de bovidos)
 WBP2NL,Lama_glama,304,base (OE1 / ampliacion de bovidos)
 WBP2NL,Camelus_bactrianus,314,base (OE1 / ampliacion de bovidos)
 WBP2NL,Bos_indicus,306,base (OE1 / ampliacion de bovidos)
+WBP2NL,Bos_grunniens,313,"XP_086260487.1 hasta su parada propia (TAG, codon 314; RefSeq lee a traves de ella); CDS encadenado sin diferencias sobre GCF_055505025.1 (a25)"
 WBP2NL,Bubalus_bubalis,320,base (OE1 / ampliacion de bovidos)
 WBP2NL,Bison_bison,313,base (OE1 / ampliacion de bovidos)
 WBP2NL,Bison_bonasus,313,base (OE1 / ampliacion de bovidos)

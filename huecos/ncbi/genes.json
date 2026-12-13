@@ -1,0 +1,29 @@
+{
+ "102279880": {
+  "taxon": "Bos mutus",
+  "simbolo": "WBP2NL",
+  "ensamblaje": "GCF_027580195.1",
+  "secuencia": "NC_091621.1",
+  "ini": 107172401,
+  "fin": 107191505,
+  "hebra": "minus"
+ },
+ "147373175": {
+  "taxon": "Bos grunniens",
+  "simbolo": "WBP2NL",
+  "ensamblaje": "GCF_055505025.1",
+  "secuencia": "NC_141169.1",
+  "ini": 114305419,
+  "fin": 114324639,
+  "hebra": "plus"
+ },
+ "100064595": {
+  "taxon": "Equus caballus",
+  "simbolo": "LOC100064595",
+  "ensamblaje": "GCF_041296265.1",
+  "secuencia": "NC_091690.1",
+  "ini": 55190637,
+  "fin": 55192064,
+  "hebra": "plus"
+ }
+}

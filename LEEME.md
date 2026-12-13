@@ -22,6 +22,10 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
   la rama de Odontoceti fuera de la familia de *Tursiops* (Delphinidae). La orca se descargó y contrastó igualmente.
 - **Huecos de la matriz**: *ACTL9* de *Equus* (único modelo, LOC100064595, con paradas en los codones 33 y 73) y
   *WBP2NL* de *Bos grunniens* (heredado). El resto está completo: 21 genes × 33, menos esos dos.
+  - Revisados después contra el genoma (sección 8). *WBP2NL* del yak entra con 313 aa: el modelo leía a través de su
+    parada propia.
+  - *ACTL9* es un pseudogén en *Equus*, con lesiones compartidas por el caballo, el caballo de Przewalski y el burro.
+    Es el único hueco que queda, y es una pérdida real.
 - Procedencia de cada secuencia: `seleccion/procedencia_33.csv`.
 
 ## 2. Pasos y guiones (`scripts/`, rutas resueltas en `comun.py`)
@@ -51,6 +55,8 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
 | `a23_preparar_ramasitio.py` + `a23_ramasitio_wsl.sh` | modelo A de rama-sitio de codeml en la troncal de Bovidae de *WEE2* (comprobación de aBSREL) | `piloto_seleccion/sensibilidad/codeml/WEE2_ramasitio/` |
 | `a24_camelidos_genoma.py` + `a24_camelidos_wsl.sh` | contraste de las 147 secuencias de camélidos con su genoma: locus RefSeq (miniprot y encadenado) para las 83 XP_, blastn y encadenado sobre el ensamblaje para las 64 reconstrucciones; corrección de la matriz del curso | `locus_camelidos/`, `seleccion/correcciones_camelidos.csv` |
+| `a25_huecos_genoma.py` | los dos huecos frente al genoma: *ACTL9* de caballo (pseudogén, lesiones compartidas por los équidos) y *WBP2NL* del yak (instalado hasta su parada propia); realineado de *WBP2NL* y enmascarado de marco del gato | `huecos/` |
+| `a26_sustituciones_linaje.py` + `a26_asr_wsl.sh` | paso 6: sustituciones de linaje con 33 taxones, con el criterio estricto del 09 y con reconstrucción ancestral de IQ-TREE sobre T1; seguimiento de las 75 + 13 del 09; dominios de UniProt | `sustituciones/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -526,6 +532,113 @@ sección 3. Guiones `a24_camelidos_genoma.py` (pasos `descargar`, `preparar`, `r
 - **OE1 (no se toca; queda para que el usuario decida).** El OE1 tiene los mismos defectos: la Val360 ausente en
   *PLCZ1* de *C. ferus* y *C. dromedarius*, la base saltada en *WBP2NL* de *C. ferus* y los tres modelos compensados de
   *C. ferus* (el A31 de *CCNB1* es un residuo falso).
+
+## 8. Los dos huecos de la matriz, buscados en el genoma (13 de diciembre de 2026)
+
+Guion `a25_huecos_genoma.py` (pasos `equidos`, `analizar`, `instalar` y `marco_gato`); salidas en `huecos/`
+(`huecos.csv`, `actl9_lesiones_equidos.csv`, `ncbi/`, `miniprot/`).
+
+**1. *WBP2NL* del yak: se incorpora.**
+- El único modelo, `XP_086260487.1` (322 aa, Bosgru_T2T1.0), lleva una X en el residuo 314.
+- Su CDS se encadena sin ninguna diferencia sobre el locus, y el codón 314 es un TAG del genoma. RefSeq lee a través
+  de una parada real.
+- Los 313 residuos anteriores terminan en «…QQETSLPTTSSS», como *Bos*, *Bison* y *Bubalus*. *B. mutus*
+  (`XP_005907247.2`, otro ensamblaje, sin X) acaba en el mismo punto.
+- Se instalan los codones 1-313. *WBP2NL* pasa a 33 taxones; las columnas filtradas siguen siendo 288 y el total,
+  17 380 codones.
+- Se realineó *WBP2NL* con la receta de a09 (MAFFT L-INS-i) y se repitieron el hilado, el filtro y a10.
+  - Los otros 20 genes se regeneran idénticos.
+  - MAFFT recoloca al gato y al facóquero dentro de la repetición C-terminal, y el barrido deja de marcar las
+    ventanas 170-191 del gato, que quedan justo por debajo del umbral de 0.80.
+  - La prueba de marco sobre 170-202 sigue dando otro marco (marco leído 0.25, marco +1 0.47 frente a *Homo*), así
+    que se restituye el enmascarado anterior (170-236) con el paso `marco_gato`. **Si se repite a10, hay que repetir
+    `marco_gato`.**
+
+**2. *ACTL9* de caballo: pseudogén en *Equus*; el hueco se mantiene.**
+- El único modelo, `XP_005614791.2` (LOC100064595, gen sin intrones, ensamblaje TB-T2T), tiene paradas en los codones
+  33 y 73. Además, RefSeq insertó 7 N en 5 sitios del CDS para compensar cambios de marco.
+- miniprot de *ACTL9* de rinoceronte, perro, gato, *Bos* y humano sobre el locus da 5-7 cambios de marco, paradas e
+  identidad de 0.67-0.71. Para comparar, los pares funcionales de la matriz están entre 0.81 y 0.88: el rinoceronte
+  frente al perro, un par mucho más lejano, da 0.81.
+- **Las lesiones son compartidas por los équidos.** En la región sinténica junto a *ADAMTS10* de *E. przewalskii*
+  (GCF_037783145.1) y *E. asinus* (GCF_041296235.1):
+  - miniprot da el mismo cuadro (6-11 cambios de marco, identidad de ~0.70);
+  - el contexto de 13 nt de cada lesión del caballo está en el burro (9 de 9) y en Przewalski (8 de 9; el noveno
+    difiere por una base vecina).
+  - *ACTL9* se perdió antes de que *Equus* se diversificara. El rinoceronte, el otro perisodáctilo, lo tiene intacto.
+- El BLAST remoto contra `refseq_genomes` no salió de la cola de NCBI en 20 min; se usó la sintenia.
+- **No se incorpora**: es un pseudogén, y en los modelos de selección añadiría una rama sin restricción. Que no esté
+  es en sí un dato: una pérdida génica en *Equus* (`seleccion/procedencia_33.csv`).
+
+**Efecto en lo ya corrido.** Los árboles y la selección de *WBP2NL* se hicieron sin el yak y con el alineamiento
+anterior, y no se repiten: *WBP2NL* no tenía ninguna señal.
+
+## 9. Paso 6: sustituciones de linaje con los grupos externos (13 de diciembre de 2026)
+
+Guiones `a26_sustituciones_linaje.py` (pasos `preparar`, `uniprot` y `leer`) y `a26_asr_wsl.sh`. Salidas en
+`sustituciones/`:
+- `sustituciones_33.csv`: todos los cambios de linaje, con los dos criterios, sus probabilidades, la homoplasia y los
+  dominios;
+- `seguimiento_23_a_33.csv`: las sustituciones del 09;
+- `asr/`: IQ-TREE;
+- `uniprot/`.
+Se adaptó `../scripts/09_sustituciones_linaje.py`, que no se modificó. Unos 2 min de máquina.
+
+**Criterios.**
+1. **Estricto (el del 09)**: todo el linaje comparte X y todos los demás taxones comparten Y ≠ X; una columna con un
+   hueco o una X en cualquier taxón no cuenta.
+2. **Reconstrucción ancestral (ASR)**: reconstrucción marginal de proteína con IQ-TREE 3.1.4 sobre T1 podado por gen
+   (ModelFinder con LG, WAG y JTT; un hilo).
+   - Hay cambio en la troncal si el estado más probable del nodo del linaje difiere del de su nodo padre. Es «firme» si
+     ambos tienen PP ≥ 0.90.
+   - Se anota si el estado derivado está fijado en el linaje y qué taxones de fuera lo comparten (homoplasia).
+   - Este criterio no pierde un cambio porque un grupo externo tenga otro residuo, ni porque un taxón tenga un hueco.
+
+**Resultado** (columnas filtradas: 17 380 por linaje):
+
+| Linaje | Estricto | ASR firme | Firme, fijado y exclusivo (ningún otro taxón tiene el residuo) | De ellos, radicales (BLOSUM62 < 0) |
+|---|---|---|---|---|
+| Camelidae | 32 | 239 | **112** | 43 |
+| Lamini | 4 | 49 | **21** | 7 |
+| Bovidae | 3 | 27 | 11 | |
+| Bovini | 4 | 32 | 17 | |
+
+**Seguimiento de las sustituciones del 09 (23 taxones).**
+
+| Linaje del 09 | Siguen estrictas | Solo ASR, exclusivas | Solo ASR, con homoplasia | Ya no son de linaje |
+|---|---|---|---|---|
+| Camelidae (75) | 32 | 17 | 25 | 1 (*PLCZ1* 367 K>R: R en 4 grupos externos) |
+| Lamini (13) | 4 | 5 (1 con PP < 0.9) | 4 | 0 |
+| Bovidae (88) | 3 | 1 | 2 | **82** |
+| Bovini (14) | 4 | 3 | 4 | 3 |
+
+- **Las 75 de Camelidae resisten la polarización.** 74 siguen siendo cambios en la troncal de los camélidos con
+  PP ≥ 0.9. De ellas, 49 tienen un estado derivado que ningún otro de los 33 taxones tiene. En las 25 restantes, el
+  residuo derivado aparece en 1-4 grupos externos, sobre todo *Myotis*, *Manis*, *Felis* y *Ceratotherium*: son
+  convergencias, no cambios exclusivos del linaje.
+- **El criterio estricto pierde muchos cambios reales.** Con 33 taxones solo quedan 32, porque basta un grupo externo
+  con otro residuo o un hueco. La reconstrucción ancestral da 112 cambios fijados y exclusivos en la troncal de
+  Camelidae. Por genes: *FBXO43* 26, *PLCZ1* 12, *WBP2NL* 11, *ITPR2* 10, *ACTL7A*, *MARCKS* y *WEE2* 7 cada uno,
+  *ACTL9* 6.
+- **Bovidae: con 23 taxones eran sobre todo cambios de Pecora.** De las 88, 82 dejan de ser de Bovidae. En 52, el
+  residuo «derivado» lo tienen también los cuatro pécoros no bóvidos (*Cervus*, *Odocoileus*, *Giraffa* y *Moschus*),
+  que la matriz de 23 no tenía. Es el efecto de muestrear los grupos externos cercanos.
+- **Lamini**: 13 de 13 siguen siendo cambios en su troncal. Hay que leerlos con cautela por la introgresión de la llama
+  en la alpaca (sección 5b).
+- **Dominios** (UniProt humano; columna `dominios_uniprot`). Sobre los cambios fijados y firmes en la troncal de
+  Camelidae de los genes con señal de selección:
+  - *STIM1*: 8 cambios. Cuatro en el dominio luminal (A45E, P54L, V103A en la EF-mano 2, L23F) y cuatro en el
+    C-terminal citoplásmico desordenado (M527T, Q531L, I560M, H610T). Concuerda con la relajación moderada de 6d.
+  - *WEE2*: 19 cambios, la mayoría en el N-terminal desordenado; 3 en el dominio quinasa (N332S, K389T, V451M).
+  - *CDC20*: 2, en las repeticiones WD 2 y 6.
+  - *ATP2A2*: 5, todos en dominios citoplásmicos o luminales; ninguno en un segmento transmembrana ni en un sitio de
+    unión anotado.
+  Las posiciones son las del residuo humano de la columna, que la tabla da junto al residuo de UniProt.
+- **Límites.**
+  - La ASR es de proteína, sobre un árbol fijo (T1) y con un solo modelo por gen.
+  - En la troncal de Camelidae, la PP alta se apoya en grupos externos lejanos, porque Tylopoda no tiene otra familia
+    viva.
+  - Los modelos estructurales (5.2.5 de la tesis) no existen; los dominios salen de UniProt.
 
 ## Entornos
 

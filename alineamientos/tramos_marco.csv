@@ -8,9 +8,10 @@ ORAI1,Mus_musculus,201,237,Homo_sapiens,0.69,0.20,0.14,"mismo marco: divergencia
 PLCZ1,Canis_lupus_familiaris,334,369,Felis_catus,0.69,0.14,0.17,"mismo marco: divergencia, se conserva"
 PLCZ1,Mus_musculus,297,371,Homo_sapiens,0.42,0.20,0.17,"mismo marco: divergencia, se conserva"
 WBP2NL,Canis_lupus_familiaris,227,266,Homo_sapiens,0.41,0.10,0.10,"mismo marco: divergencia, se conserva"
-WBP2NL,Felis_catus,160,246,Homo_sapiens,0.33,0.51,0.15,otro marco: enmascarar
-WBP2NL,Mus_musculus,127,166,Homo_sapiens,0.59,0.11,0.16,"mismo marco: divergencia, se conserva"
-WBP2NL,Phacochoerus_africanus,155,288,Sus_scrofa,0.22,0.20,0.56,otro marco: enmascarar
+WBP2NL,Felis_catus,192,246,Homo_sapiens,0.24,0.56,0.17,otro marco: enmascarar
+WBP2NL,Mus_musculus,127,167,Homo_sapiens,0.60,0.15,0.15,"mismo marco: divergencia, se conserva"
+WBP2NL,Phacochoerus_africanus,155,288,Sus_scrofa,0.21,0.20,0.52,otro marco: enmascarar
 WEE2,Manis_javanica,74,110,Felis_catus,0.64,0.17,0.25,"mismo marco: divergencia, se conserva"
 WEE2,Mus_musculus,36,555,Homo_sapiens,0.69,0.18,0.19,"mismo marco: divergencia, se conserva"
 WEE2,Myotis_myotis,68,103,Equus_caballus,0.60,0.17,0.20,"mismo marco: divergencia, se conserva"
+WBP2NL,Felis_catus,170,202,Homo_sapiens,0.25,0.47,0.12,"a25: otro marco, enmascarar (tramo que el barrido dejo de marcar al anadir el yak)"

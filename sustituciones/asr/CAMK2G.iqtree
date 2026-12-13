@@ -1,0 +1,204 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Input file name: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CAMK2G.prot.filt.fasta
+User tree file name: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CAMK2G.T1.nwk
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 33 sequences with 518 amino-acid sites
+Number of constant sites: 505 (= 97.4903% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 505 (= 97.4903% of all sites)
+Number of parsimony informative sites: 2
+Number of distinct site patterns: 64
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JTT+I
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+JTT+I             -1639.272    3406.544 +    0.582    3424.910 +    0.599    3678.542 +    0.557
+JTT               -1643.856    3413.712 -   0.0161    3431.474 -   0.0225    3681.460 +    0.129
+JTT+G4            -1641.199    3410.397 +   0.0847    3428.764 +   0.0872    3682.396 +    0.081
+LG+I              -1641.338    3410.676 +   0.0737    3429.043 +   0.0759    3682.675 +   0.0705
+WAG+I             -1641.351    3410.702 +   0.0727    3429.068 +   0.0749    3682.700 +   0.0696
+WAG               -1645.306    3416.612 -  0.00379    3434.374 -  0.00527    3684.361 -   0.0303
+LG                -1645.775    3417.549 -  0.00237    3435.312 -   0.0033    3685.298 -    0.019
+WAG+G4            -1642.769    3413.538 -   0.0176    3431.905 -   0.0181    3685.537 -   0.0169
+LG+G4             -1643.145    3414.291 -   0.0121    3432.657 -   0.0124    3686.289 -   0.0116
+JTT+I+G4          -1640.029    3410.059 +      0.1    3429.041 +   0.0759    3686.307 -   0.0115
+WAG+I+G4          -1641.772    3413.544 -   0.0176    3432.526 -   0.0133    3689.792 -  0.00201
+LG+I+G4           -1642.028    3414.057 -   0.0136    3433.039 -   0.0103    3690.305 -  0.00155
+LG+R2             -1644.418    3418.835 -  0.00125    3437.818 - 0.000943    3695.084 - 0.000142
+LG+I+R2           -1643.152    3418.305 -  0.00162    3437.914 - 0.000898    3698.803 - 2.22e-05
+LG+R3             -1643.754    3421.508 - 0.000328    3441.757 - 0.000132    3706.256 - 5.34e-07
+LG+I+R3           -1642.166    3420.333 - 0.000589    3441.232 - 0.000171    3709.331 - 1.15e-07
+JTT+F+I           -1630.559    3427.117 - 1.98e-05    3459.246 -  2.1e-08    3779.865 - 5.54e-23
+WAG+F+I           -1630.675    3427.350 - 1.76e-05    3459.479 - 1.87e-08    3780.098 - 4.93e-23
+WAG+F             -1634.616    3433.232 - 9.32e-07    3464.524 -  1.5e-09    3781.730 - 2.18e-23
+JTT+F             -1635.046    3434.092 - 6.06e-07    3465.384 - 9.74e-10    3782.590 - 1.42e-23
+WAG+F+G4          -1632.082    3430.163 - 4.32e-06    3462.292 - 4.57e-09    3782.911 - 1.21e-23
+LG+F+I            -1632.395    3430.790 - 3.16e-06    3462.919 - 3.34e-09    3783.538 - 8.83e-24
+JTT+F+G4          -1632.407    3430.815 - 3.12e-06    3462.944 -  3.3e-09    3783.563 - 8.72e-24
+LG+F              -1636.736    3437.472 - 1.12e-07    3468.764 -  1.8e-10    3785.970 - 2.62e-24
+LG+F+G4           -1634.124    3434.248 - 5.61e-07    3466.377 - 5.93e-10    3786.996 - 1.57e-24
+WAG+F+I+G4        -1631.086    3430.171 - 4.31e-06    3463.150 - 2.98e-09    3787.169 - 1.44e-24
+JTT+F+I+G4        -1631.258    3430.517 - 3.62e-06    3463.496 -  2.5e-09    3787.515 - 1.21e-24
+LG+F+I+G4         -1633.026    3434.052 - 6.18e-07    3467.031 - 4.27e-10    3791.050 - 2.06e-25
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+I
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar
+Proportion of invariable sites: 0.9431
+
+ Category  Relative_rate  Proportion
+  0         0              0.9431
+  1         17.5794        0.0569
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -1639.2715 (s.e. 33.0521)
+Unconstrained log-likelihood (without tree): -1807.9660
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 3406.5430
+Corrected Akaike information criterion (AICc) score: 3424.9095
+Bayesian information criterion (BIC) score: 3678.5414
+
+Total tree length (sum of branch lengths): 0.0388
+Sum of internal branch lengths: 0.0020 (5.0939% of tree length)
+
+WARNING: 29 near-zero internal branches (<0.0019) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
+
++**Homo_sapiens
+| (Node1)
++**Mus_musculus
+|
+|              +**Sus_scrofa
+|           +**| (Node6)
+|           |  +**Phacochoerus_africanus
+|        +**| (Node5)
+|        |  |                       +**Bos_taurus
+|        |  |                    +**| (Node14)
+|        |  |                    |  +---------Bos_indicus
+|        |  |                 +**| (Node13)
+|        |  |                 |  |  +**Bos_grunniens
+|        |  |                 |  +**| (Node15)
+|        |  |                 |     |  +**Bison_bison
+|        |  |                 |     +**| (Node16)
+|        |  |                 |        +**Bison_bonasus
+|        |  |              +**| (Node12)
+|        |  |              |  +**Bubalus_bubalis
+|        |  |           +**| (Node11)
+|        |  |           |  |  +**Capra_hircus
+|        |  |           |  +**| (Node17)
+|        |  |           |     +**Ovis_aries
+|        |  |        +**| (Node10)
+|        |  |        |  +**Moschus_berezovskii
+|        |  |     +**| (Node9)
+|        |  |     |  |  +**Cervus_elaphus
+|        |  |     |  +**| (Node18)
+|        |  |     |     +**Odocoileus_virginianus
+|        |  |  +**| (Node8)
+|        |  |  |  +**Giraffa_tippelskirchi
+|        |  +**| (Node7)
+|        |     |        +**Tursiops_truncatus
+|        |     |     +**| (Node21)
+|        |     |     |  +**Delphinapterus_leucas
+|        |     |  +**| (Node20)
+|        |     |  |  +----------------------------------------------------------Balaenoptera_musculus
+|        |     +**| (Node19)
+|        |        +**Hippopotamus_amphibius
+|     +**| (Node4)
+|     |  |          +**Camelus_ferus
+|     |  |       +**| (Node24)
+|     |  |       |  +**Camelus_bactrianus
+|     |  |    +**| (Node23)
+|     |  |    |  +**Camelus_dromedarius
+|     |  +----| (Node22)
+|     |       |     +----Vicugna_pacos
+|     |       |  +**| (Node26)
+|     |       |  |  |  +**Lama_guanicoe
+|     |       |  |  +**| (Node27)
+|     |       |  |     +**Lama_glama
+|     |       +**| (Node25)
+|     |          +-----Vicugna_vicugna
+|  +**| (Node3)
+|  |  +**Myotis_myotis
++**| (Node2)
+   |     +**Equus_caballus
+   |  +**| (Node29)
+   |  |  +----Ceratotherium_simum
+   +**| (Node28)
+      |     +**Canis_lupus_familiaris
+      |  +**| (Node31)
+      |  |  +**Felis_catus
+      +**| (Node30)
+         +---------Manis_javanica
+
+Tree in newick format:
+
+(Homo_sapiens:0.0000022431,Mus_musculus:0.0000021991,(((((Sus_scrofa:0.0000026505,Phacochoerus_africanus:0.0000018473)Node6:0.0000022328,((((((((Bos_taurus:0.0000021886,Bos_indicus:0.0039711535)Node14:0.0000020889,(Bos_grunniens:0.0000025016,(Bison_bison:0.0000024284,Bison_bonasus:0.0000025516)Node16:0.0000022274)Node15:0.0000025903)Node13:0.0000019034,Bubalus_bubalis:0.0000024534)Node12:0.0000018184,(Capra_hircus:0.0000018064,Ovis_aries:0.0000018834)Node17:0.0000019303)Node11:0.0000020973,Moschus_berezovskii:0.0000026149)Node10:0.0000024675,(Cervus_elaphus:0.0000023436,Odocoileus_virginianus:0.0000018896)Node18:0.0000018228)Node9:0.0000022226,Giraffa_tippelskirchi:0.0000023810)Node8:0.0000018729,(((Tursiops_truncatus:0.0000019082,Delphinapterus_leucas:0.0000025267)Node21:0.0000021046,Balaenoptera_musculus:0.0225418604)Node20:0.0000023484,Hippopotamus_amphibius:0.0000024796)Node19:0.0000021924)Node7:0.0000024214)Node5:0.0000021871,(((Camelus_ferus:0.0000019994,Camelus_bactrianus:0.0000024955)Node24:0.0000022762,Camelus_dromedarius:0.0000024643)Node23:0.0000026102,((Vicugna_pacos:0.0019856591,(Lama_guanicoe:0.0000019818,Lama_glama:0.0000025179)Node27:0.0000019450)Node26:0.0000025382,Vicugna_vicugna:0.0023431787)Node25:0.0000025622)Node22:0.0019376750)Node4:0.0000022580,Myotis_myotis:0.0000022340)Node3:0.0000020402,((Equus_caballus:0.0000024176,Ceratotherium_simum:0.0019317193)Node29:0.0000022474,((Canis_lupus_familiaris:0.0000021423,Felis_catus:0.0000018893)Node31:0.0000018170,Manis_javanica:0.0040140366)Node30:0.0000023220)Node28:0.0000018427)Node2:0.0000018325)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CAMK2G.treefile -m "JTT+I{0.943115}" --length 518
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CAMK2G.prot.filt.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CAMK2G.prot.filt.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 13 16:31:44 2026
+Total CPU time used: 1.09114 seconds (0h:0m:1s)
+Total wall-clock time used: 19.358 seconds (0h:0m:19s)
+

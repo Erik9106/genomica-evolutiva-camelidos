@@ -1,0 +1,2544 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "Q4G163",
+ "uniProtkbId": "FBX43_HUMAN",
+ "entryAudit": {
+  "firstPublicDate": "2006-07-25",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2007-07-10",
+  "entryVersion": 148,
+  "sequenceVersion": 3
+ },
+ "annotationScore": 5.0,
+ "organism": {
+  "scientificName": "Homo sapiens",
+  "commonName": "Human",
+  "taxonId": 9606,
+  "lineage": [
+   "Eukaryota",
+   "Metazoa",
+   "Chordata",
+   "Craniata",
+   "Vertebrata",
+   "Euteleostomi",
+   "Mammalia",
+   "Eutheria",
+   "Euarchontoglires",
+   "Primates",
+   "Haplorrhini",
+   "Catarrhini",
+   "Hominidae",
+   "Homo"
+  ]
+ },
+ "proteinExistence": "1: Evidence at protein level",
+ "proteinDescription": {
+  "recommendedName": {
+   "fullName": {
+    "value": "F-box only protein 43"
+   }
+  },
+  "alternativeNames": [
+   {
+    "fullName": {
+     "value": "Endogenous meiotic inhibitor 2"
+    }
+   }
+  ]
+ },
+ "genes": [
+  {
+   "geneName": {
+    "value": "FBXO43"
+   },
+   "synonyms": [
+    {
+     "value": "EMI2"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q8CDI2"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "34052850"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "34595750"
+      }
+     ],
+     "value": "Required to establish and maintain the arrest of oocytes at the second meiotic metaphase until fertilization. Acts by inhibiting the anaphase-promoting complex/cyclosome (APC/C) ubiquitin ligase. Probably recognizes and binds to some phosphorylated proteins and promotes their ubiquitination and degradation (PubMed:34052850, PubMed:34595750). Plays a vital role in modulating the ubiquitilation of CCNB1 and CDK1 during gametogenesis"
+    }
+   ],
+   "commentType": "FUNCTION"
+  },
+  {
+   "texts": [
+    {
+     "value": "Protein modification; protein ubiquitination"
+    }
+   ],
+   "commentType": "PATHWAY"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q8CDI2"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "34595750"
+      }
+     ],
+     "value": "Part of a SCF (SKP1-cullin-F-box) protein ligase complex. According to PubMed:34595750 interaction with SKP1 does not occur. Interacts with ANAPC2; the interaction is direct, ANAPC4, CDC16, CDC23; the interaction is direct, ANAPC10; the interaction is direct and CDC26, during spermatogenesis (PubMed:34595750). May interact with CDC20 (By similarity)"
+    }
+   ],
+   "commentType": "SUBUNIT"
+  },
+  {
+   "commentType": "INTERACTION",
+   "interactions": [
+    {
+     "interactantOne": {
+      "uniProtKBAccession": "Q4G163",
+      "intActId": "EBI-12053217"
+     },
+     "interactantTwo": {
+      "uniProtKBAccession": "P30153",
+      "geneName": "PPP2R1A",
+      "intActId": "EBI-302388"
+     },
+     "numberOfExperiments": 3,
+     "organismDiffer": false
+    },
+    {
+     "interactantOne": {
+      "uniProtKBAccession": "Q4G163",
+      "intActId": "EBI-12053217"
+     },
+     "interactantTwo": {
+      "uniProtKBAccession": "P63208",
+      "geneName": "SKP1",
+      "intActId": "EBI-307486"
+     },
+     "numberOfExperiments": 3,
+     "organismDiffer": false
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "34595750"
+      }
+     ],
+     "value": "Expressed in the testis"
+    }
+   ],
+   "commentType": "TISSUE SPECIFICITY"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305",
+       "source": "PubMed",
+       "id": "15753281"
+      },
+      {
+       "evidenceCode": "ECO:0000305",
+       "source": "PubMed",
+       "id": "16407128"
+      }
+     ],
+     "value": "Phosphorylated on Ser-76, Thr-234 and Ser-334 in response to calcium, which is a prerequisite for ubiquitination and proteasomal degradation"
+    }
+   ],
+   "commentType": "PTM"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "15753281"
+      }
+     ],
+     "value": "Ubiquitinated in response to calcium, which promotes proteasomal degradation"
+    }
+   ],
+   "commentType": "PTM"
+  },
+  {
+   "commentType": "DISEASE",
+   "disease": {
+    "diseaseId": "Oocyte/zygote/embryo maturation arrest 12",
+    "diseaseAccession": "DI-06313",
+    "acronym": "OZEMA12",
+    "description": "An autosomal recessive disorder characterized by infertility due to early embryonic arrest.",
+    "diseaseCrossReference": {
+     "database": "MIM",
+     "id": "619697"
+    },
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "34052850"
+     }
+    ]
+   },
+   "note": {
+    "texts": [
+     {
+      "value": "The disease is caused by variants affecting the gene represented in this entry"
+     }
+    ]
+   }
+  },
+  {
+   "commentType": "DISEASE",
+   "disease": {
+    "diseaseId": "Spermatogenic failure 64",
+    "diseaseAccession": "DI-06306",
+    "acronym": "SPGF64",
+    "description": "An autosomal recessive male infertility disorder characterized by oligoasthenoteratozoospermia or non-obstructive azoospermia. Some patients have absent sperm due to meiotic arrest at the diplotene stage. Others show low sperm counts and reduced progressive motility.",
+    "diseaseCrossReference": {
+     "database": "MIM",
+     "id": "619696"
+    },
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30878252"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "34595750"
+     }
+    ]
+   },
+   "note": {
+    "texts": [
+     {
+      "value": "The disease is caused by variants affecting the gene represented in this entry"
+     }
+    ]
+   }
+  }
+ ],
+ "features": [
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 708,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F-box only protein 43",
+   "featureId": "PRO_0000247233"
+  },
+  {
+   "type": "Domain",
+   "location": {
+    "start": {
+     "value": 490,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 547,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "F-box"
+  },
+  {
+   "type": "Zinc finger",
+   "location": {
+    "start": {
+     "value": 636,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 684,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "ZBR-type",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 35,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 55,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 320,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 426,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 682,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 708,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Compositional bias",
+   "location": {
+    "start": {
+     "value": 327,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 337,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Polar residues",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Compositional bias",
+   "location": {
+    "start": {
+     "value": 374,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 385,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Basic residues",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Compositional bias",
+   "location": {
+    "start": {
+     "value": 399,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 411,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Basic and acidic residues",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 640,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 640,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "1"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 643,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 643,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "1"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 658,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 658,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "1"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 663,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 663,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "1"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 668,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 668,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "2"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 671,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 671,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "2"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 676,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 676,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "2"
+   }
+  },
+  {
+   "type": "Binding site",
+   "location": {
+    "start": {
+     "value": 681,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 681,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "featureCrossReferences": [
+    {
+     "database": "ChEBI",
+     "id": "CHEBI:29105"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000255",
+     "source": "PROSITE-ProRule",
+     "id": "PRU01220"
+    }
+   ],
+   "ligand": {
+    "name": "Zn(2+)",
+    "id": "ChEBI:CHEBI:29105",
+    "label": "2"
+   }
+  },
+  {
+   "type": "Modified residue",
+   "location": {
+    "start": {
+     "value": 76,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 76,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Phosphoserine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000305",
+     "source": "PubMed",
+     "id": "15753281"
+    }
+   ]
+  },
+  {
+   "type": "Modified residue",
+   "location": {
+    "start": {
+     "value": 234,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 234,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Phosphothreonine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "16407128"
+    }
+   ]
+  },
+  {
+   "type": "Modified residue",
+   "location": {
+    "start": {
+     "value": 334,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 334,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Phosphoserine",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000305",
+     "source": "PubMed",
+     "id": "15753281"
+    }
+   ]
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 98,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 98,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF64; uncertain significance",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "30878252"
+    }
+   ],
+   "featureId": "VAR_086815",
+   "alternativeSequence": {
+    "originalSequence": "E",
+    "alternativeSequences": [
+     "G"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 139,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 139,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs2279102",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs2279102"
+    }
+   ],
+   "featureId": "VAR_061168",
+   "alternativeSequence": {
+    "originalSequence": "P",
+    "alternativeSequences": [
+     "L"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 139,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 139,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs2279102",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs2279102"
+    }
+   ],
+   "featureId": "VAR_061169",
+   "alternativeSequence": {
+    "originalSequence": "P",
+    "alternativeSequences": [
+     "R"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 149,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 149,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF64; uncertain significance",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "30878252"
+    }
+   ],
+   "featureId": "VAR_086816",
+   "alternativeSequence": {
+    "originalSequence": "G",
+    "alternativeSequences": [
+     "A"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 250,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 250,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF64; uncertain significance",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "30878252"
+    }
+   ],
+   "featureId": "VAR_086817",
+   "alternativeSequence": {
+    "originalSequence": "I",
+    "alternativeSequences": [
+     "L"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 583,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 708,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in OZEMA12 and SPGF64; reduced protein abundance; failed to significantly up-regulate CCNB1; the variant does not rescue the mouse knockdown oocyte phenotype compared to wild-type protein",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "34052850"
+    },
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "34595750"
+    }
+   ],
+   "featureId": "VAR_086818",
+   "alternativeSequence": {}
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 594,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 594,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF64; uncertain significance; dbSNP:rs1814398420",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs1814398420"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "30878252"
+    }
+   ],
+   "featureId": "VAR_086819",
+   "alternativeSequence": {
+    "originalSequence": "E",
+    "alternativeSequences": [
+     "G"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 664,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 664,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF64; uncertain significance; dbSNP:rs954702094",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs954702094"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "30878252"
+    }
+   ],
+   "featureId": "VAR_086820",
+   "alternativeSequence": {
+    "originalSequence": "G",
+    "alternativeSequences": [
+     "D"
+    ]
+   }
+  },
+  {
+   "type": "Mutagenesis",
+   "location": {
+    "start": {
+     "value": 75,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 76,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Impairs ubiquitination and degradation in response to calcium.",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "15753281"
+    }
+   ],
+   "alternativeSequence": {
+    "originalSequence": "DS",
+    "alternativeSequences": [
+     "AA"
+    ]
+   }
+  },
+  {
+   "type": "Mutagenesis",
+   "location": {
+    "start": {
+     "value": 333,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 334,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Impairs ubiquitination and degradation in response to calcium.",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "15753281"
+    }
+   ],
+   "alternativeSequence": {
+    "originalSequence": "DS",
+    "alternativeSequences": [
+     "AA"
+    ]
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "KW-0225",
+   "category": "Disease",
+   "name": "Disease variant"
+  },
+  {
+   "id": "KW-0469",
+   "category": "Biological process",
+   "name": "Meiosis"
+  },
+  {
+   "id": "KW-0479",
+   "category": "Ligand",
+   "name": "Metal-binding"
+  },
+  {
+   "id": "KW-0597",
+   "category": "PTM",
+   "name": "Phosphoprotein"
+  },
+  {
+   "id": "KW-1267",
+   "category": "Technical term",
+   "name": "Proteomics identification"
+  },
+  {
+   "id": "KW-1185",
+   "category": "Technical term",
+   "name": "Reference proteome"
+  },
+  {
+   "id": "KW-0832",
+   "category": "PTM",
+   "name": "Ubl conjugation"
+  },
+  {
+   "id": "KW-0833",
+   "category": "Biological process",
+   "name": "Ubl conjugation pathway"
+  },
+  {
+   "id": "KW-0862",
+   "category": "Ligand",
+   "name": "Zinc"
+  },
+  {
+   "id": "KW-0863",
+   "category": "Domain",
+   "name": "Zinc-finger"
+  }
+ ],
+ "references": [
+  {
+   "referenceNumber": 1,
+   "citation": {
+    "id": "16421571",
+    "citationType": "journal article",
+    "authors": [
+     "Nusbaum C.",
+     "Mikkelsen T.S.",
+     "Zody M.C.",
+     "Asakawa S.",
+     "Taudien S.",
+     "Garber M.",
+     "Kodira C.D.",
+     "Schueler M.G.",
+     "Shimizu A.",
+     "Whittaker C.A.",
+     "Chang J.L.",
+     "Cuomo C.A.",
+     "Dewar K.",
+     "FitzGerald M.G.",
+     "Yang X.",
+     "Allen N.R.",
+     "Anderson S.",
+     "Asakawa T.",
+     "Blechschmidt K.",
+     "Bloom T.",
+     "Borowsky M.L.",
+     "Butler J.",
+     "Cook A.",
+     "Corum B.",
+     "DeArellano K.",
+     "DeCaprio D.",
+     "Dooley K.T.",
+     "Dorris L. III",
+     "Engels R.",
+     "Gloeckner G.",
+     "Hafez N.",
+     "Hagopian D.S.",
+     "Hall J.L.",
+     "Ishikawa S.K.",
+     "Jaffe D.B.",
+     "Kamat A.",
+     "Kudoh J.",
+     "Lehmann R.",
+     "Lokitsang T.",
+     "Macdonald P.",
+     "Major J.E.",
+     "Matthews C.D.",
+     "Mauceli E.",
+     "Menzel U.",
+     "Mihalev A.H.",
+     "Minoshima S.",
+     "Murayama Y.",
+     "Naylor J.W.",
+     "Nicol R.",
+     "Nguyen C.",
+     "O'Leary S.B.",
+     "O'Neill K.",
+     "Parker S.C.J.",
+     "Polley A.",
+     "Raymond C.K.",
+     "Reichwald K.",
+     "Rodriguez J.",
+     "Sasaki T.",
+     "Schilhabel M.",
+     "Siddiqui R.",
+     "Smith C.L.",
+     "Sneddon T.P.",
+     "Talamas J.A.",
+     "Tenzin P.",
+     "Topham K.",
+     "Venkataraman V.",
+     "Wen G.",
+     "Yamazaki S.",
+     "Young S.K.",
+     "Zeng Q.",
+     "Zimmer A.R.",
+     "Rosenthal A.",
+     "Birren B.W.",
+     "Platzer M.",
+     "Shimizu N.",
+     "Lander E.S."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "16421571"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1038/nature04406"
+     }
+    ],
+    "title": "DNA sequence and analysis of human chromosome 8.",
+    "publicationDate": "2006",
+    "journal": "Nature",
+    "firstPage": "331",
+    "lastPage": "335",
+    "volume": "439"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+   ]
+  },
+  {
+   "referenceNumber": 2,
+   "citation": {
+    "id": "15520277",
+    "citationType": "journal article",
+    "authors": [
+     "Jin J.",
+     "Cardozo T.",
+     "Lovering R.C.",
+     "Elledge S.J.",
+     "Pagano M.",
+     "Harper J.W."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "15520277"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1101/gad.1255304"
+     }
+    ],
+    "title": "Systematic analysis and nomenclature of mammalian F-box proteins.",
+    "publicationDate": "2004",
+    "journal": "Genes Dev.",
+    "firstPage": "2573",
+    "lastPage": "2580",
+    "volume": "18"
+   },
+   "referencePositions": [
+    "NOMENCLATURE"
+   ]
+  },
+  {
+   "referenceNumber": 3,
+   "citation": {
+    "id": "15753281",
+    "citationType": "journal article",
+    "authors": [
+     "Tung J.J.",
+     "Hansen D.V.",
+     "Ban K.H.",
+     "Loktev A.V.",
+     "Summers M.K.",
+     "Adler J.R. III",
+     "Jackson P.K."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "15753281"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1073/pnas.0501108102"
+     }
+    ],
+    "title": "A role for the anaphase-promoting complex inhibitor Emi2/XErp1, a homolog of early mitotic inhibitor 1, in cytostatic factor arrest of Xenopus eggs.",
+    "publicationDate": "2005",
+    "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+    "firstPage": "4318",
+    "lastPage": "4323",
+    "volume": "102"
+   },
+   "referencePositions": [
+    "UBIQUITINATION",
+    "PHOSPHORYLATION AT SER-76 AND SER-334",
+    "MUTAGENESIS OF 75-ASP-SER-76 AND 333-ASP-SER-334"
+   ]
+  },
+  {
+   "referenceNumber": 4,
+   "citation": {
+    "id": "16407128",
+    "citationType": "journal article",
+    "authors": [
+     "Hansen D.V.",
+     "Tung J.J.",
+     "Jackson P.K."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "16407128"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1073/pnas.0509549102"
+     }
+    ],
+    "title": "CaMKII and polo-like kinase 1 sequentially phosphorylate the cytostatic factor Emi2/XErp1 to trigger its destruction and meiotic exit.",
+    "publicationDate": "2006",
+    "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+    "firstPage": "608",
+    "lastPage": "613",
+    "volume": "103"
+   },
+   "referencePositions": [
+    "PHOSPHORYLATION AT THR-234"
+   ]
+  },
+  {
+   "referenceNumber": 5,
+   "citation": {
+    "id": "30878252",
+    "citationType": "journal article",
+    "authors": [
+     "Ma Y.",
+     "Xie N.",
+     "Xie D.",
+     "Sun L.",
+     "Li S.",
+     "Li P.",
+     "Li Y.",
+     "Li J.",
+     "Dong Z.",
+     "Xie X."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "30878252"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1016/j.fertnstert.2019.01.007"
+     }
+    ],
+    "title": "A novel homozygous FBXO43 mutation associated with male infertility and teratozoospermia in a consanguineous Chinese family.",
+    "publicationDate": "2019",
+    "journal": "Fertil. Steril.",
+    "firstPage": "909.e1",
+    "lastPage": "917.e1",
+    "volume": "111"
+   },
+   "referencePositions": [
+    "INVOLVEMENT IN SPGF64",
+    "VARIANT SPGF64 ASP-664",
+    "VARIANTS GLY-98; ALA-149; LEU-250 AND GLY-594"
+   ]
+  },
+  {
+   "referenceNumber": 6,
+   "citation": {
+    "id": "34052850",
+    "citationType": "journal article",
+    "authors": [
+     "Wang W.",
+     "Wang W.",
+     "Xu Y.",
+     "Shi J.",
+     "Fu J.",
+     "Chen B.",
+     "Mu J.",
+     "Zhang Z.",
+     "Zhao L.",
+     "Lin J.",
+     "Du J.",
+     "Li Q.",
+     "He L.",
+     "Jin L.",
+     "Sun X.",
+     "Wang L.",
+     "Sang Q."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "34052850"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1093/humrep/deab131"
+     }
+    ],
+    "title": "FBXO43 variants in patients with female infertility characterized by early embryonic arrest.",
+    "publicationDate": "2021",
+    "journal": "Hum. Reprod.",
+    "firstPage": "2392",
+    "lastPage": "2402",
+    "volume": "36"
+   },
+   "referencePositions": [
+    "INVOLVEMENT IN OZEMA12",
+    "VARIANT OZEMA12 583-GLN--LEU-708 DEL",
+    "CHARACTERIZATION OF VARIANT OZEMA12 583-GLN--LEU-708 DEL",
+    "FUNCTION"
+   ]
+  },
+  {
+   "referenceNumber": 7,
+   "citation": {
+    "id": "34595750",
+    "citationType": "journal article",
+    "authors": [
+     "Wu H.",
+     "Zhang X.",
+     "Shen Q.",
+     "Liu Y.",
+     "Gao Y.",
+     "Wang G.",
+     "Lv M.",
+     "Hua R.",
+     "Xu Y.",
+     "Zhou P.",
+     "Wei Z.",
+     "Tao F.",
+     "He X.",
+     "Cao Y.",
+     "Liu M."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "34595750"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1111/cge.14069"
+     }
+    ],
+    "title": "A homozygous loss-of-function mutation in FBXO43 causes human non-obstructive azoospermia.",
+    "publicationDate": "2022",
+    "journal": "Clin. Genet.",
+    "firstPage": "55",
+    "lastPage": "64",
+    "volume": "101"
+   },
+   "referencePositions": [
+    "VARIANT SPGF64 583-GLN--LEU-708 DEL",
+    "TISSUE SPECIFICITY",
+    "SUBUNIT",
+    "FUNCTION"
+   ]
+  }
+ ],
+ "uniProtKBCrossReferences": [
+  {
+   "database": "EMBL",
+   "id": "AC021590",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "-"
+    },
+    {
+     "key": "Status",
+     "value": "NOT_ANNOTATED_CDS"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "CCDS",
+   "id": "CCDS47904.1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "RefSeq",
+   "id": "NP_001025031.2",
+   "properties": [
+    {
+     "key": "NucleotideSequenceId",
+     "value": "NM_001029860.4"
+    }
+   ]
+  },
+  {
+   "database": "AlphaFoldDB",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SMR",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioGRID",
+   "id": "130316",
+   "properties": [
+    {
+     "key": "Interactions",
+     "value": "76"
+    }
+   ]
+  },
+  {
+   "database": "ComplexPortal",
+   "id": "CPX-8002",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "SCF E3 ubiquitin ligase complex, FBXO43 variant"
+    }
+   ]
+  },
+  {
+   "database": "ELM",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "FunCoup",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Number of interactors",
+     "value": "1324"
+    }
+   ]
+  },
+  {
+   "database": "IntAct",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Interactions",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "database": "STRING",
+   "id": "9606.ENSP00000403293",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "GlyCosmos",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "glycosylation",
+     "value": "1 site, 1 glycan"
+    }
+   ]
+  },
+  {
+   "database": "GlyGen",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "glycosylation",
+     "value": "1 site, 1 O-linked glycan (1 site)"
+    }
+   ]
+  },
+  {
+   "database": "iPTMnet",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PhosphoSitePlus",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioMuta",
+   "id": "FBXO43",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "DMDM",
+   "id": "152031603",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "jPOST",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MassIVE",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PaxDb",
+   "id": "9606-ENSP00000403293",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PeptideAtlas",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ProteomicsDB",
+   "id": "62156",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Antibodypedia",
+   "id": "6910",
+   "properties": [
+    {
+     "key": "antibodies",
+     "value": "127 antibodies from 33 providers"
+    }
+   ]
+  },
+  {
+   "database": "DNASU",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Ensembl",
+   "id": "ENST00000428847.3",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "ENSP00000403293.2"
+    },
+    {
+     "key": "GeneId",
+     "value": "ENSG00000156509.14"
+    }
+   ]
+  },
+  {
+   "database": "GeneID",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "KEGG",
+   "id": "hsa:286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MANE-Select",
+   "id": "ENST00000428847.3",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "ENSP00000403293.2"
+    },
+    {
+     "key": "RefSeqNucleotideId",
+     "value": "NM_001029860.4"
+    },
+    {
+     "key": "RefSeqProteinId",
+     "value": "NP_001025031.2"
+    }
+   ]
+  },
+  {
+   "database": "UCSC",
+   "id": "uc003yjd.4",
+   "properties": [
+    {
+     "key": "OrganismName",
+     "value": "human"
+    }
+   ]
+  },
+  {
+   "database": "AGR",
+   "id": "HGNC:28521",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ClinPGx",
+   "id": "PA134913061",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "CTD",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "DisGeNET",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "GeneCards",
+   "id": "FBXO43",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HGNC",
+   "id": "HGNC:28521",
+   "properties": [
+    {
+     "key": "GeneName",
+     "value": "FBXO43"
+    }
+   ]
+  },
+  {
+   "database": "HPA",
+   "id": "ENSG00000156509",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "Tissue enriched (testis)"
+    }
+   ]
+  },
+  {
+   "database": "MalaCards",
+   "id": "FBXO43",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MIM",
+   "id": "609110",
+   "properties": [
+    {
+     "key": "Type",
+     "value": "gene"
+    }
+   ]
+  },
+  {
+   "database": "MIM",
+   "id": "619696",
+   "properties": [
+    {
+     "key": "Type",
+     "value": "phenotype"
+    }
+   ]
+  },
+  {
+   "database": "MIM",
+   "id": "619697",
+   "properties": [
+    {
+     "key": "Type",
+     "value": "phenotype"
+    }
+   ]
+  },
+  {
+   "database": "OpenTargets",
+   "id": "ENSG00000156509",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Orphanet",
+   "id": "488191",
+   "properties": [
+    {
+     "key": "Disease",
+     "value": "Female infertility due to oocyte meiotic arrest"
+    }
+   ]
+  },
+  {
+   "database": "Orphanet",
+   "id": "399805",
+   "properties": [
+    {
+     "key": "Disease",
+     "value": "Male infertility with azoospermia or oligozoospermia due to single gene mutation"
+    }
+   ]
+  },
+  {
+   "database": "VEuPathDB",
+   "id": "HostDB:ENSG00000156509",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "eggNOG",
+   "id": "ENOG502QRSQ",
+   "properties": [
+    {
+     "key": "ToxonomicScope",
+     "value": "Eukaryota"
+    }
+   ]
+  },
+  {
+   "database": "GeneTree",
+   "id": "ENSGT00530000063692",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HOGENOM",
+   "id": "CLU_029091_0_0_1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "InParanoid",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OMA",
+   "id": "AAQHMKD",
+   "properties": [
+    {
+     "key": "Fingerprint",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OrthoDB",
+   "id": "9984940at2759",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PAN-GO",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Number of GO annotations",
+     "value": "3 GO annotations based on evolutionary models"
+    }
+   ]
+  },
+  {
+   "database": "PhylomeDB",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PathwayCommons",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SignaLink",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SIGNOR",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "UniPathway",
+   "id": "UPA00143",
+   "properties": [
+    {
+     "key": "RectionId",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Agora",
+   "id": "ENSG00000156509",
+   "properties": [
+    {
+     "key": "NominatedTarget",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioGRID-ORCS",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "hits",
+     "value": "18 hits in 1197 CRISPR screens"
+    }
+   ]
+  },
+  {
+   "database": "ChiTaRS",
+   "id": "FBXO43",
+   "properties": [
+    {
+     "key": "OrganismName",
+     "value": "human"
+    }
+   ]
+  },
+  {
+   "database": "GenomeRNAi",
+   "id": "286151",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Pharos",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "DevelopmentLevel",
+     "value": "Tbio"
+    }
+   ]
+  },
+  {
+   "database": "PRO",
+   "id": "PR:Q4G163",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Proteomes",
+   "id": "UP000005640",
+   "properties": [
+    {
+     "key": "Component",
+     "value": "Chromosome 8"
+    }
+   ]
+  },
+  {
+   "database": "RNAct",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "moleculeType",
+     "value": "protein"
+    }
+   ]
+  },
+  {
+   "database": "Bgee",
+   "id": "ENSG00000156509",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "Expressed in secondary oocyte and 117 other cell types or tissues"
+    }
+   ]
+  },
+  {
+   "database": "ExpressionAtlas",
+   "id": "Q4G163",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "baseline and differential"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005634",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:nucleus"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0019005",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:SCF ubiquitin ligase complex"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "NAS:ComplexPortal"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000303",
+     "source": "PubMed",
+     "id": "34445249"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:1990948",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:ubiquitin ligase inhibitor activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0008270",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:zinc ion binding"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IEA:InterPro"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:1990090",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:cellular response to nerve growth factor stimulus"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IEA:Ensembl"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0000082",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:G1/S transition of mitotic cell cycle"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0010948",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:negative regulation of cell cycle process"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IMP:UniProtKB"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000315",
+     "source": "PubMed",
+     "id": "34052850"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0045835",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:negative regulation of meiotic nuclear division"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0016567",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:protein ubiquitination"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IEA:UniProtKB-UniPathway"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0007088",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:regulation of mitotic nuclear division"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0031146",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:SCF-dependent proteasomal ubiquitin-dependent protein catabolic process"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "NAS:ComplexPortal"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000303",
+     "source": "PubMed",
+     "id": "34445249"
+    }
+   ]
+  },
+  {
+   "database": "CDD",
+   "id": "cd20365",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "BRcat_RBR_FBXO43"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "CDD",
+   "id": "cd22171",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-box_FBXO43"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "FunFam",
+   "id": "2.20.25.20:FF:000006",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-box only protein 5"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "FunFam",
+   "id": "1.20.1280.50:FF:000046",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-box protein 43"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "1.20.1280.50",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "-"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "2.20.25.20",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "-"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR001810",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-box_dom"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR047147",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FBX5_43"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR002867",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "IBR_dom"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR044064",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ZF_ZBR"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR15493:SF1",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-BOX ONLY PROTEIN 43"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR15493",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-BOX ONLY PROTEIN 5 AND 43"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF00646",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "F-box"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF28485",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "FBXO43_helical"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SMART",
+   "id": "SM00647",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "IBR"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SUPFAM",
+   "id": "SSF57850",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "RING/U-box"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PROSITE",
+   "id": "PS51872",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ZF_ZBR"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "sequence": {
+  "value": "MSFKDKDERISCLEAYVTLTSKSSRFTDETEILKMSQRHSGQAGTEAGNGADSPPIVNSKYSTFRDFCSTSSFQDSGYNELKSCSFDNIDKEYLGKKEKGPTLLYEHPETSGLGLTHPLESPTQKKKCILPRKEKDKTPELCETPKISGKKCLPRRRLNVSFALLKGDFESQNSSLESSISQVINLEKNIPSSASGFSRANNFSPLVTSTLKTEEVTSCSQKLRLNFSQQKTSTIDDSKDDCSLFEVECISPIQGNNFKDSITHDFSDSSLCINDENACPELLGSSVSGTTCGTDEDIFVTPISNLVANIRFNASQILSPSPEVRGSISTPEDSGFNSLSLEKSEDSLSDQEGSFQELLQKHKGTPKVGDTIRKTRHLGRSRRLSTLREQSSQSETEEEKQIVHPDSEKRAAAASAISEGQLSSDESGDLTFSLKNLSKTPALQLVHELFMKSKRKRLQENSGHEFLEQGDGEKIAVLQCILAGLIGKKMGIEKLDILTELKYRNLKHILAMVLESLTAESLCSVWKVSRNWREIVVQDKNANRRRKFYITQLKTDSEGAVLNVEDAATRLQLLNRSALRSVQAQARIPGSQREQGSTLSPWGEVLTPLASSSVTHLSSKQEEYVKVAKTLFTDEALKPCPRCQSPAKYQPYKKRGLCSRTACGFDFCVLCLCAYHGSEECSRGAAKPRNRKDALPGSAQSKRNLKRL",
+  "length": 708,
+  "molWeight": 78402,
+  "crc64": "E42A358AE7BD29D1",
+  "md5": "0EFE72168519B192A3C33C6938F57402"
+ },
+ "extraAttributes": {
+  "countByCommentType": {
+   "FUNCTION": 1,
+   "PATHWAY": 1,
+   "SUBUNIT": 1,
+   "INTERACTION": 2,
+   "TISSUE SPECIFICITY": 1,
+   "PTM": 2,
+   "DISEASE": 2
+  },
+  "countByFeatureType": {
+   "Chain": 1,
+   "Domain": 1,
+   "Zinc finger": 1,
+   "Region": 3,
+   "Compositional bias": 3,
+   "Binding site": 8,
+   "Modified residue": 3,
+   "Natural variant": 8,
+   "Mutagenesis": 2
+  },
+  "uniParcId": "UPI000013DE8F"
+ }
+}

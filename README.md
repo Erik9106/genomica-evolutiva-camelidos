@@ -15,12 +15,14 @@ El registro del piloto de selección está en
 
 | Carpeta | Contenido |
 |---|---|
-| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a24`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
+| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a26`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
 | `datos_ncbi/` | Descarga de NCBI Datasets (API REST v2): ortólogos, tabla de genes y paquete con proteína, CDS y locus |
 | `base/` | Los 19 taxones de partida (14 del proyecto previo, con *Bos taurus* corregida contra su genoma, y 5 bóvidos) |
 | `seleccion/` | Elección de isoforma, procedencia de cada secuencia y correcciones hechas desde el genoma |
 | `locus/` | Contraste de cada secuencia con el locus de su propio genoma (miniprot y encadenado exacto del CDS) |
 | `locus_camelidos/` | Contraste de las 147 secuencias de camélidos (del proyecto previo) con su genoma |
+| `huecos/` | Los dos huecos de la matriz frente al genoma (*ACTL9* de caballo, *WBP2NL* del yak) |
+| `sustituciones/` | Paso 6: sustituciones de linaje polarizadas (reconstrucción ancestral de IQ-TREE y dominios de UniProt) |
 | `reconstruccion/` | Genes reconstruidos desde el genoma cuando la anotación no los tenía o estaban mal |
 | `final/` | Matriz final: proteína y CDS de 21 genes × 33 taxones |
 | `alineamientos/` | MAFFT L-INS-i, hilado de codones, filtro de ocupación y control de tramos aberrantes y de marco |
@@ -46,6 +48,10 @@ El registro del piloto de selección está en
    - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
 8. **Contraste de los camélidos con su genoma** (`a24`). Las 147 secuencias de camélidos vienen del proyecto previo:
    83 modelos RefSeq contra su locus y 64 reconstrucciones contra su ensamblaje (blastn y encadenado exacto).
+9. **Huecos de la matriz** (`a25`). *WBP2NL* del yak entra; *ACTL9* de caballo es un pseudogén compartido por los
+   équidos.
+10. **Sustituciones de linaje** (`a26`). Criterio estricto y reconstrucción ancestral (IQ-TREE, árbol T1), con los
+    grupos externos de Laurasiatheria.
 
 ## Resultados principales hasta ahora
 
@@ -59,6 +65,17 @@ El registro del piloto de selección está en
     *C. dromedarius* faltaba un codón del genoma (Val360), que se instala; en *WBP2NL* de *C. ferus* se enmascara una
     base saltada.
   - *STIM1* y *WEE2* no cambian, y la selección no se repite.
+- **Huecos** (`a25`, `LEEME.md` sección 8): el modelo de *WBP2NL* del yak leía a través de su parada propia; con
+  313 aa entra en la matriz. *ACTL9* es un pseudogén en *Equus*: 2 paradas y 5 cambios de marco que comparten el
+  caballo, el caballo de Przewalski y el burro. Es el único hueco que queda.
+- **Sustituciones de linaje con los grupos externos** (`a26`, `LEEME.md` sección 9):
+  - 74 de las 75 sustituciones de Camelidae de la matriz de 23 siguen siendo cambios en la troncal de los camélidos
+    (PP ≥ 0.9). En 49, ningún otro de los 33 taxones tiene el residuo derivado; en 25 hay convergencia en algún grupo
+    externo.
+  - La reconstrucción ancestral da 112 cambios fijados y exclusivos en la troncal de Camelidae (43 radicales), sobre
+    todo en *FBXO43*, *PLCZ1*, *WBP2NL* e *ITPR2*.
+  - 82 de las 88 de Bovidae eran cambios de Pecora: los comparten los rumiantes no bóvidos, que la matriz de 23 no
+    tenía.
 - **El árbol de especies dentro de Cetartiodactyla es idéntico** con los cinco métodos: concatenado, concatenado
   sin ITPR y las tres variantes de ASTRAL. Solo cambia la posición de *Myotis*, que está en la zona anómala de
   Laurasiatheria y no afecta a las ramas que se prueban.
@@ -119,10 +136,12 @@ El registro del piloto de selección está en
 
 | Programa | Versión | Uso |
 |---|---|---|
-| NCBI Datasets REST API | v2 | descarga |
+| NCBI Datasets REST API y E-utilities | v2 | descarga |
+| BLAST+ (blastn) | 2.16.0 | localizar las reconstrucciones de camélidos en su ensamblaje |
+| UniProt REST | consulta del 13-12-2026 | dominios de las proteínas humanas |
 | miniprot | 0.18-r281 | alineamiento proteína-genoma |
 | MAFFT | 7.526 | L-INS-i |
-| IQ-TREE | 3.1.4 | árboles, concordancia y prueba AU |
+| IQ-TREE | 3.1.4 | árboles, concordancia, prueba AU y reconstrucción ancestral |
 | ASTER (astral4, wastral) | 1.25 | árbol de especies por cuartetos |
 | PAML (codeml) | 4.10.10 | modelos de codones |
 | HyPhy | 2.5.103 | RELAX |

@@ -1,0 +1,10 @@
+lesion,nt_locus_caballo,contexto_13nt,en Equus_przewalskii,en Equus_asinus
+N insertada (nt 223 del CDS),354,TAGACTGGTCACC,True,True
+N insertada (nt 224 del CDS),354,TAGACTGGTCACC,True,True
+N insertada (nt 361 del CDS),490,ACCGTGGCTGGAA,True,True
+N insertada (nt 388 del CDS),516,ATCTGGACCACAT,True,True
+N insertada (nt 559 del CDS),686,ATCTATACAAGGG,True,True
+N insertada (nt 560 del CDS),686,ATCTATACAAGGG,True,True
+N insertada (nt 991 del CDS),1116,GAGGTTTAAGGGA,False,True
+parada (codon 33),228,AGACCCTGAGGCA,True,True
+parada (codon 73),348,CCCACCTAGACTG,True,True

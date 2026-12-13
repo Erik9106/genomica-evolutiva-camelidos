@@ -1,0 +1,2755 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "Q9Y615",
+ "secondaryAccessions": [
+  "B2RC83",
+  "Q5JSV0"
+ ],
+ "uniProtkbId": "ACL7A_HUMAN",
+ "entryAudit": {
+  "firstPublicDate": "2003-01-27",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "1999-11-01",
+  "entryVersion": 177,
+  "sequenceVersion": 1
+ },
+ "annotationScore": 5.0,
+ "organism": {
+  "scientificName": "Homo sapiens",
+  "commonName": "Human",
+  "taxonId": 9606,
+  "lineage": [
+   "Eukaryota",
+   "Metazoa",
+   "Chordata",
+   "Craniata",
+   "Vertebrata",
+   "Euteleostomi",
+   "Mammalia",
+   "Eutheria",
+   "Euarchontoglires",
+   "Primates",
+   "Haplorrhini",
+   "Catarrhini",
+   "Hominidae",
+   "Homo"
+  ]
+ },
+ "proteinExistence": "1: Evidence at protein level",
+ "proteinDescription": {
+  "recommendedName": {
+   "fullName": {
+    "value": "Actin-like protein 7A"
+   }
+  },
+  "alternativeNames": [
+   {
+    "fullName": {
+     "value": "Actin-like-7-alpha"
+    }
+   }
+  ]
+ },
+ "genes": [
+  {
+   "geneName": {
+    "value": "ACTL7A"
+   }
+  }
+ ],
+ "comments": [
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q9QY84"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "32923619"
+      }
+     ],
+     "value": "Essential for normal spermatogenesis and male fertility. Required for normal sperm head morphology, acroplaxome formation, acrosome attachment, and acrosome granule stability. May anchor and stabilize acrosomal adherence to the acroplaxome at least in part by facilitating the presence of F-actin in the subacrosomal space (By similarity). May play an important role in formation and fusion of Golgi-derived vesicles during acrosome biogenesis (PubMed:32923619)"
+    }
+   ],
+   "commentType": "FUNCTION"
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000250",
+       "source": "UniProtKB",
+       "id": "Q9QY84"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "21278383"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "33626338"
+      },
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "38573307"
+      }
+     ],
+     "value": "Interacts (via N-terminus) with TES (via LIM domain 2). Heterodimer with TES; the heterodimer interacts with ENAH to form a heterotrimer (PubMed:21278383). Interacts with ACTL9 (PubMed:33626338). Interacts with CYLC1; the interaction may be relevant for proper acrosome attachment to the nuclear envelope (PubMed:38573307). Interacts with FNDC8 and CCIN (By similarity)"
+    }
+   ],
+   "commentType": "SUBUNIT"
+  },
+  {
+   "commentType": "INTERACTION",
+   "interactions": [
+    {
+     "interactantOne": {
+      "uniProtKBAccession": "Q9Y615",
+      "intActId": "EBI-10825302"
+     },
+     "interactantTwo": {
+      "uniProtKBAccession": "Q9UGI8",
+      "geneName": "TES",
+      "intActId": "EBI-2561654"
+     },
+     "numberOfExperiments": 9,
+     "organismDiffer": false
+    }
+   ]
+  },
+  {
+   "commentType": "SUBCELLULAR LOCATION",
+   "note": {
+    "texts": [
+     {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Detected at the Golgi apparatus during acrosome biogenesis. Detected at the subacrosomal layer in round spermatids. Detected in sperm head and tail"
+     }
+    ]
+   },
+   "subcellularLocations": [
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Cytoplasm, cytoskeleton",
+      "id": "SL-0090"
+     }
+    },
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Golgi apparatus",
+      "id": "SL-0132"
+     }
+    },
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Cytoplasm",
+      "id": "SL-0086"
+     }
+    },
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Nucleus",
+      "id": "SL-0191"
+     }
+    },
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000269",
+        "source": "PubMed",
+        "id": "32923619"
+       },
+       {
+        "evidenceCode": "ECO:0000269",
+        "source": "PubMed",
+        "id": "34727571"
+       }
+      ],
+      "value": "Cytoplasmic vesicle, secretory vesicle, acrosome",
+      "id": "SL-0007"
+     }
+    },
+    {
+     "location": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000250",
+        "source": "UniProtKB",
+        "id": "Q9QY84"
+       }
+      ],
+      "value": "Cytoplasm, cytoskeleton, perinuclear theca",
+      "id": "SL-0199"
+     }
+    }
+   ]
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000269",
+       "source": "PubMed",
+       "id": "10373328"
+      }
+     ],
+     "value": "Strongly expressed in testis. Also expressed in other tissues"
+    }
+   ],
+   "commentType": "TISSUE SPECIFICITY"
+  },
+  {
+   "commentType": "DISEASE",
+   "disease": {
+    "diseaseId": "Spermatogenic failure 86",
+    "diseaseAccession": "DI-06755",
+    "acronym": "SPGF86",
+    "description": "An autosomal recessive male infertility disorder characterized by acrosomal defects of the spermatozoa, resulting in oocyte activation deficiency and fertilization failure.",
+    "diseaseCrossReference": {
+     "database": "MIM",
+     "id": "620499"
+    },
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "32923619"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "34727571"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "36593593"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "37004249"
+     }
+    ]
+   },
+   "note": {
+    "texts": [
+     {
+      "value": "The disease is caused by variants affecting the gene represented in this entry"
+     }
+    ]
+   }
+  },
+  {
+   "texts": [
+    {
+     "evidences": [
+      {
+       "evidenceCode": "ECO:0000305"
+      }
+     ],
+     "value": "Belongs to the actin family"
+    }
+   ],
+   "commentType": "SIMILARITY"
+  }
+ ],
+ "features": [
+  {
+   "type": "Chain",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 435,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Actin-like protein 7A",
+   "featureId": "PRO_0000089137"
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 1,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 64,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Disordered",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Region",
+   "location": {
+    "start": {
+     "value": 31,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 51,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Required for interaction with TES"
+  },
+  {
+   "type": "Compositional bias",
+   "location": {
+    "start": {
+     "value": 20,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 31,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Low complexity",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Compositional bias",
+   "location": {
+    "start": {
+     "value": 55,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 64,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Basic and acidic residues",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000256",
+     "source": "SAM",
+     "id": "MobiDB-lite"
+    }
+   ]
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 45,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 45,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs368653764",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs368653764"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "17644991"
+    }
+   ],
+   "featureId": "VAR_031425",
+   "alternativeSequence": {
+    "originalSequence": "R",
+    "alternativeSequences": [
+     "C"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 49,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 435,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF86; likely pathogenic",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "36593593"
+    }
+   ],
+   "featureId": "VAR_088980",
+   "alternativeSequence": {}
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 155,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 435,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF86; likely pathogenic; loss of protein expression in patient sperm",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "34727571"
+    }
+   ],
+   "featureId": "VAR_088981",
+   "alternativeSequence": {}
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 161,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 161,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs35995497",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs35995497"
+    }
+   ],
+   "featureId": "VAR_033460",
+   "alternativeSequence": {
+    "originalSequence": "A",
+    "alternativeSequences": [
+     "P"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 245,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 245,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF86; uncertain significance; dbSNP:rs371671871",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs371671871"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "32923619"
+    },
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "37004249"
+    }
+   ],
+   "featureId": "VAR_085430",
+   "alternativeSequence": {
+    "originalSequence": "A",
+    "alternativeSequences": [
+     "T"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 246,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 246,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF86; uncertain significance",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "37004249"
+    }
+   ],
+   "featureId": "VAR_088982",
+   "alternativeSequence": {
+    "originalSequence": "G",
+    "alternativeSequences": [
+     "A"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 340,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 340,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs7872077",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs7872077"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "17644991"
+    }
+   ],
+   "featureId": "VAR_024362",
+   "alternativeSequence": {
+    "originalSequence": "V",
+    "alternativeSequences": [
+     "M"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 343,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 343,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in dbSNP:rs56031956",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs56031956"
+    }
+   ],
+   "featureId": "VAR_060998",
+   "alternativeSequence": {
+    "originalSequence": "L",
+    "alternativeSequences": [
+     "V"
+    ]
+   }
+  },
+  {
+   "type": "Natural variant",
+   "location": {
+    "start": {
+     "value": 362,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 362,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "in SPGF86; uncertain significance; dbSNP:rs779515458",
+   "featureCrossReferences": [
+    {
+     "database": "dbSNP",
+     "id": "rs779515458"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "34727571"
+    }
+   ],
+   "featureId": "VAR_088983",
+   "alternativeSequence": {
+    "originalSequence": "G",
+    "alternativeSequences": [
+     "R"
+    ]
+   }
+  },
+  {
+   "type": "Mutagenesis",
+   "location": {
+    "start": {
+     "value": 31,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 31,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Abolishes interaction with TES.",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "21278383"
+    }
+   ],
+   "alternativeSequence": {
+    "originalSequence": "A",
+    "alternativeSequences": [
+     "Y"
+    ]
+   }
+  },
+  {
+   "type": "Mutagenesis",
+   "location": {
+    "start": {
+     "value": 41,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 41,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "Abolishes interaction with TES.",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000269",
+     "source": "PubMed",
+     "id": "21278383"
+    }
+   ],
+   "alternativeSequence": {
+    "originalSequence": "A",
+    "alternativeSequences": [
+     "Y"
+    ]
+   }
+  },
+  {
+   "type": "Beta strand",
+   "location": {
+    "start": {
+     "value": 42,
+     "modifier": "EXACT"
+    },
+    "end": {
+     "value": 44,
+     "modifier": "EXACT"
+    }
+   },
+   "description": "",
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0007829",
+     "source": "PDB",
+     "id": "2XQN"
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  {
+   "id": "KW-0002",
+   "category": "Technical term",
+   "name": "3D-structure"
+  },
+  {
+   "id": "KW-0963",
+   "category": "Cellular component",
+   "name": "Cytoplasm"
+  },
+  {
+   "id": "KW-0968",
+   "category": "Cellular component",
+   "name": "Cytoplasmic vesicle"
+  },
+  {
+   "id": "KW-0206",
+   "category": "Cellular component",
+   "name": "Cytoskeleton"
+  },
+  {
+   "id": "KW-0221",
+   "category": "Biological process",
+   "name": "Differentiation"
+  },
+  {
+   "id": "KW-0225",
+   "category": "Disease",
+   "name": "Disease variant"
+  },
+  {
+   "id": "KW-0278",
+   "category": "Biological process",
+   "name": "Fertilization"
+  },
+  {
+   "id": "KW-0333",
+   "category": "Cellular component",
+   "name": "Golgi apparatus"
+  },
+  {
+   "id": "KW-0539",
+   "category": "Cellular component",
+   "name": "Nucleus"
+  },
+  {
+   "id": "KW-1267",
+   "category": "Technical term",
+   "name": "Proteomics identification"
+  },
+  {
+   "id": "KW-1185",
+   "category": "Technical term",
+   "name": "Reference proteome"
+  },
+  {
+   "id": "KW-0744",
+   "category": "Biological process",
+   "name": "Spermatogenesis"
+  }
+ ],
+ "references": [
+  {
+   "referenceNumber": 1,
+   "citation": {
+    "id": "10373328",
+    "citationType": "journal article",
+    "authors": [
+     "Chadwick B.P.",
+     "Mull J.",
+     "Helbling L.A.",
+     "Gill S.",
+     "Leyne M.",
+     "Robbins C.M.",
+     "Pinkett H.W.",
+     "Makalowska I.",
+     "Maayan C.",
+     "Blumenfeld A.",
+     "Axelrod F.B.",
+     "Brownstein M.",
+     "Gusella J.F.",
+     "Slaugenhaupt S.A."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "10373328"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1006/geno.1999.5848"
+     }
+    ],
+    "title": "Cloning, mapping, and expression of two novel actin genes, actin-like-7A (ACTL7A) and actin-like-7B (ACTL7B), from the familial dysautonomia candidate region on 9q31.",
+    "publicationDate": "1999",
+    "journal": "Genomics",
+    "firstPage": "302",
+    "lastPage": "309",
+    "volume": "58"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [GENOMIC DNA]",
+    "TISSUE SPECIFICITY"
+   ]
+  },
+  {
+   "referenceNumber": 2,
+   "citation": {
+    "id": "17644991",
+    "citationType": "journal article",
+    "authors": [
+     "Tanaka H.",
+     "Hirose M.",
+     "Tokuhiro K.",
+     "Matsuoka Y.",
+     "Miyagawa Y.",
+     "Tsujimura A.",
+     "Okuyama A.",
+     "Nishimune Y."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "17644991"
+     }
+    ],
+    "title": "Single nucleotide polymorphisms: discovery of the genetic causes of male infertility.",
+    "publicationDate": "2007",
+    "journal": "Soc. Reprod. Fertil. Suppl.",
+    "firstPage": "531",
+    "lastPage": "534",
+    "volume": "65"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [GENOMIC DNA]",
+    "VARIANTS CYS-45 AND MET-340"
+   ],
+   "referenceComments": [
+    {
+     "value": "Blood",
+     "type": "TISSUE"
+    }
+   ]
+  },
+  {
+   "referenceNumber": 3,
+   "citation": {
+    "id": "14702039",
+    "citationType": "journal article",
+    "authors": [
+     "Ota T.",
+     "Suzuki Y.",
+     "Nishikawa T.",
+     "Otsuki T.",
+     "Sugiyama T.",
+     "Irie R.",
+     "Wakamatsu A.",
+     "Hayashi K.",
+     "Sato H.",
+     "Nagai K.",
+     "Kimura K.",
+     "Makita H.",
+     "Sekine M.",
+     "Obayashi M.",
+     "Nishi T.",
+     "Shibahara T.",
+     "Tanaka T.",
+     "Ishii S.",
+     "Yamamoto J.",
+     "Saito K.",
+     "Kawai Y.",
+     "Isono Y.",
+     "Nakamura Y.",
+     "Nagahari K.",
+     "Murakami K.",
+     "Yasuda T.",
+     "Iwayanagi T.",
+     "Wagatsuma M.",
+     "Shiratori A.",
+     "Sudo H.",
+     "Hosoiri T.",
+     "Kaku Y.",
+     "Kodaira H.",
+     "Kondo H.",
+     "Sugawara M.",
+     "Takahashi M.",
+     "Kanda K.",
+     "Yokoi T.",
+     "Furuya T.",
+     "Kikkawa E.",
+     "Omura Y.",
+     "Abe K.",
+     "Kamihara K.",
+     "Katsuta N.",
+     "Sato K.",
+     "Tanikawa M.",
+     "Yamazaki M.",
+     "Ninomiya K.",
+     "Ishibashi T.",
+     "Yamashita H.",
+     "Murakawa K.",
+     "Fujimori K.",
+     "Tanai H.",
+     "Kimata M.",
+     "Watanabe M.",
+     "Hiraoka S.",
+     "Chiba Y.",
+     "Ishida S.",
+     "Ono Y.",
+     "Takiguchi S.",
+     "Watanabe S.",
+     "Yosida M.",
+     "Hotuta T.",
+     "Kusano J.",
+     "Kanehori K.",
+     "Takahashi-Fujii A.",
+     "Hara H.",
+     "Tanase T.-O.",
+     "Nomura Y.",
+     "Togiya S.",
+     "Komai F.",
+     "Hara R.",
+     "Takeuchi K.",
+     "Arita M.",
+     "Imose N.",
+     "Musashino K.",
+     "Yuuki H.",
+     "Oshima A.",
+     "Sasaki N.",
+     "Aotsuka S.",
+     "Yoshikawa Y.",
+     "Matsunawa H.",
+     "Ichihara T.",
+     "Shiohata N.",
+     "Sano S.",
+     "Moriya S.",
+     "Momiyama H.",
+     "Satoh N.",
+     "Takami S.",
+     "Terashima Y.",
+     "Suzuki O.",
+     "Nakagawa S.",
+     "Senoh A.",
+     "Mizoguchi H.",
+     "Goto Y.",
+     "Shimizu F.",
+     "Wakebe H.",
+     "Hishigaki H.",
+     "Watanabe T.",
+     "Sugiyama A.",
+     "Takemoto M.",
+     "Kawakami B.",
+     "Yamazaki M.",
+     "Watanabe K.",
+     "Kumagai A.",
+     "Itakura S.",
+     "Fukuzumi Y.",
+     "Fujimori Y.",
+     "Komiyama M.",
+     "Tashiro H.",
+     "Tanigami A.",
+     "Fujiwara T.",
+     "Ono T.",
+     "Yamada K.",
+     "Fujii Y.",
+     "Ozaki K.",
+     "Hirao M.",
+     "Ohmori Y.",
+     "Kawabata A.",
+     "Hikiji T.",
+     "Kobatake N.",
+     "Inagaki H.",
+     "Ikema Y.",
+     "Okamoto S.",
+     "Okitani R.",
+     "Kawakami T.",
+     "Noguchi S.",
+     "Itoh T.",
+     "Shigeta K.",
+     "Senba T.",
+     "Matsumura K.",
+     "Nakajima Y.",
+     "Mizuno T.",
+     "Morinaga M.",
+     "Sasaki M.",
+     "Togashi T.",
+     "Oyama M.",
+     "Hata H.",
+     "Watanabe M.",
+     "Komatsu T.",
+     "Mizushima-Sugano J.",
+     "Satoh T.",
+     "Shirai Y.",
+     "Takahashi Y.",
+     "Nakagawa K.",
+     "Okumura K.",
+     "Nagase T.",
+     "Nomura N.",
+     "Kikuchi H.",
+     "Masuho Y.",
+     "Yamashita R.",
+     "Nakai K.",
+     "Yada T.",
+     "Nakamura Y.",
+     "Ohara O.",
+     "Isogai T.",
+     "Sugano S."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "14702039"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1038/ng1285"
+     }
+    ],
+    "title": "Complete sequencing and characterization of 21,243 full-length human cDNAs.",
+    "publicationDate": "2004",
+    "journal": "Nat. Genet.",
+    "firstPage": "40",
+    "lastPage": "45",
+    "volume": "36"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+   ],
+   "referenceComments": [
+    {
+     "value": "Testis",
+     "type": "TISSUE"
+    }
+   ]
+  },
+  {
+   "referenceNumber": 4,
+   "citation": {
+    "id": "15164053",
+    "citationType": "journal article",
+    "authors": [
+     "Humphray S.J.",
+     "Oliver K.",
+     "Hunt A.R.",
+     "Plumb R.W.",
+     "Loveland J.E.",
+     "Howe K.L.",
+     "Andrews T.D.",
+     "Searle S.",
+     "Hunt S.E.",
+     "Scott C.E.",
+     "Jones M.C.",
+     "Ainscough R.",
+     "Almeida J.P.",
+     "Ambrose K.D.",
+     "Ashwell R.I.S.",
+     "Babbage A.K.",
+     "Babbage S.",
+     "Bagguley C.L.",
+     "Bailey J.",
+     "Banerjee R.",
+     "Barker D.J.",
+     "Barlow K.F.",
+     "Bates K.",
+     "Beasley H.",
+     "Beasley O.",
+     "Bird C.P.",
+     "Bray-Allen S.",
+     "Brown A.J.",
+     "Brown J.Y.",
+     "Burford D.",
+     "Burrill W.",
+     "Burton J.",
+     "Carder C.",
+     "Carter N.P.",
+     "Chapman J.C.",
+     "Chen Y.",
+     "Clarke G.",
+     "Clark S.Y.",
+     "Clee C.M.",
+     "Clegg S.",
+     "Collier R.E.",
+     "Corby N.",
+     "Crosier M.",
+     "Cummings A.T.",
+     "Davies J.",
+     "Dhami P.",
+     "Dunn M.",
+     "Dutta I.",
+     "Dyer L.W.",
+     "Earthrowl M.E.",
+     "Faulkner L.",
+     "Fleming C.J.",
+     "Frankish A.",
+     "Frankland J.A.",
+     "French L.",
+     "Fricker D.G.",
+     "Garner P.",
+     "Garnett J.",
+     "Ghori J.",
+     "Gilbert J.G.R.",
+     "Glison C.",
+     "Grafham D.V.",
+     "Gribble S.",
+     "Griffiths C.",
+     "Griffiths-Jones S.",
+     "Grocock R.",
+     "Guy J.",
+     "Hall R.E.",
+     "Hammond S.",
+     "Harley J.L.",
+     "Harrison E.S.I.",
+     "Hart E.A.",
+     "Heath P.D.",
+     "Henderson C.D.",
+     "Hopkins B.L.",
+     "Howard P.J.",
+     "Howden P.J.",
+     "Huckle E.",
+     "Johnson C.",
+     "Johnson D.",
+     "Joy A.A.",
+     "Kay M.",
+     "Keenan S.",
+     "Kershaw J.K.",
+     "Kimberley A.M.",
+     "King A.",
+     "Knights A.",
+     "Laird G.K.",
+     "Langford C.",
+     "Lawlor S.",
+     "Leongamornlert D.A.",
+     "Leversha M.",
+     "Lloyd C.",
+     "Lloyd D.M.",
+     "Lovell J.",
+     "Martin S.",
+     "Mashreghi-Mohammadi M.",
+     "Matthews L.",
+     "McLaren S.",
+     "McLay K.E.",
+     "McMurray A.",
+     "Milne S.",
+     "Nickerson T.",
+     "Nisbett J.",
+     "Nordsiek G.",
+     "Pearce A.V.",
+     "Peck A.I.",
+     "Porter K.M.",
+     "Pandian R.",
+     "Pelan S.",
+     "Phillimore B.",
+     "Povey S.",
+     "Ramsey Y.",
+     "Rand V.",
+     "Scharfe M.",
+     "Sehra H.K.",
+     "Shownkeen R.",
+     "Sims S.K.",
+     "Skuce C.D.",
+     "Smith M.",
+     "Steward C.A.",
+     "Swarbreck D.",
+     "Sycamore N.",
+     "Tester J.",
+     "Thorpe A.",
+     "Tracey A.",
+     "Tromans A.",
+     "Thomas D.W.",
+     "Wall M.",
+     "Wallis J.M.",
+     "West A.P.",
+     "Whitehead S.L.",
+     "Willey D.L.",
+     "Williams S.A.",
+     "Wilming L.",
+     "Wray P.W.",
+     "Young L.",
+     "Ashurst J.L.",
+     "Coulson A.",
+     "Blocker H.",
+     "Durbin R.M.",
+     "Sulston J.E.",
+     "Hubbard T.",
+     "Jackson M.J.",
+     "Bentley D.R.",
+     "Beck S.",
+     "Rogers J.",
+     "Dunham I."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "15164053"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1038/nature02465"
+     }
+    ],
+    "title": "DNA sequence and analysis of human chromosome 9.",
+    "publicationDate": "2004",
+    "journal": "Nature",
+    "firstPage": "369",
+    "lastPage": "374",
+    "volume": "429"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+   ]
+  },
+  {
+   "referenceNumber": 5,
+   "citation": {
+    "id": "CI-5GBDQ6B103N1E",
+    "citationType": "submission",
+    "authors": [
+     "Mural R.J.",
+     "Istrail S.",
+     "Sutton G.G.",
+     "Florea L.",
+     "Halpern A.L.",
+     "Mobarry C.M.",
+     "Lippert R.",
+     "Walenz B.",
+     "Shatkay H.",
+     "Dew I.",
+     "Miller J.R.",
+     "Flanigan M.J.",
+     "Edwards N.J.",
+     "Bolanos R.",
+     "Fasulo D.",
+     "Halldorsson B.V.",
+     "Hannenhalli S.",
+     "Turner R.",
+     "Yooseph S.",
+     "Lu F.",
+     "Nusskern D.R.",
+     "Shue B.C.",
+     "Zheng X.H.",
+     "Zhong F.",
+     "Delcher A.L.",
+     "Huson D.H.",
+     "Kravitz S.A.",
+     "Mouchard L.",
+     "Reinert K.",
+     "Remington K.A.",
+     "Clark A.G.",
+     "Waterman M.S.",
+     "Eichler E.E.",
+     "Adams M.D.",
+     "Hunkapiller M.W.",
+     "Myers E.W.",
+     "Venter J.C."
+    ],
+    "publicationDate": "JUL-2005",
+    "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+   ]
+  },
+  {
+   "referenceNumber": 6,
+   "citation": {
+    "id": "15489334",
+    "citationType": "journal article",
+    "authoringGroup": [
+     "The MGC Project Team"
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "15489334"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1101/gr.2596504"
+     }
+    ],
+    "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+    "publicationDate": "2004",
+    "journal": "Genome Res.",
+    "firstPage": "2121",
+    "lastPage": "2127",
+    "volume": "14"
+   },
+   "referencePositions": [
+    "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+   ],
+   "referenceComments": [
+    {
+     "value": "Testis",
+     "type": "TISSUE"
+    }
+   ]
+  },
+  {
+   "referenceNumber": 7,
+   "citation": {
+    "id": "21278383",
+    "citationType": "journal article",
+    "authors": [
+     "Boeda B.",
+     "Knowles P.P.",
+     "Briggs D.C.",
+     "Murray-Rust J.",
+     "Soriano E.",
+     "Garvalov B.K.",
+     "McDonald N.Q.",
+     "Way M."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "21278383"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1074/jbc.m110.171264"
+     }
+    ],
+    "title": "Molecular recognition of the Tes LIM2-3 domains by the actin-related protein Arp7A.",
+    "publicationDate": "2011",
+    "journal": "J. Biol. Chem.",
+    "firstPage": "11543",
+    "lastPage": "11554",
+    "volume": "286"
+   },
+   "referencePositions": [
+    "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH ENAH AND TES",
+    "SUBUNIT",
+    "MUTAGENESIS OF ALA-31 AND ALA-41"
+   ]
+  },
+  {
+   "referenceNumber": 8,
+   "citation": {
+    "id": "32923619",
+    "citationType": "journal article",
+    "authors": [
+     "Xin A.",
+     "Qu R.",
+     "Chen G.",
+     "Zhang L.",
+     "Chen J.",
+     "Tao C.",
+     "Fu J.",
+     "Tang J.",
+     "Ru Y.",
+     "Chen Y.",
+     "Peng X.",
+     "Shi H.",
+     "Zhang F.",
+     "Sun X."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "32923619"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1126/sciadv.aaz4796"
+     }
+    ],
+    "title": "Disruption in ACTL7A causes acrosomal ultrastructural defects in human and mouse sperm as a novel male factor inducing early embryonic arrest.",
+    "publicationDate": "2020",
+    "journal": "Sci. Adv.",
+    "firstPage": "eaaz4796",
+    "lastPage": "eaaz4796",
+    "volume": "6"
+   },
+   "referencePositions": [
+    "INVOLVEMENT IN SPGF86",
+    "VARIANT SPGF86 THR-245",
+    "SUBCELLULAR LOCATION",
+    "FUNCTION"
+   ]
+  },
+  {
+   "referenceNumber": 9,
+   "citation": {
+    "id": "33626338",
+    "citationType": "journal article",
+    "authors": [
+     "Dai J.",
+     "Zhang T.",
+     "Guo J.",
+     "Zhou Q.",
+     "Gu Y.",
+     "Zhang J.",
+     "Hu L.",
+     "Zong Y.",
+     "Song J.",
+     "Zhang S.",
+     "Dai C.",
+     "Gong F.",
+     "Lu G.",
+     "Zheng W.",
+     "Lin G."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "33626338"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1016/j.ajhg.2021.02.004"
+     }
+    ],
+    "title": "Homozygous pathogenic variants in ACTL9 cause fertilization failure and male infertility in humans and mice.",
+    "publicationDate": "2021",
+    "journal": "Am. J. Hum. Genet.",
+    "firstPage": "469",
+    "lastPage": "481",
+    "volume": "108"
+   },
+   "referencePositions": [
+    "INTERACTION WITH ACTL9"
+   ]
+  },
+  {
+   "referenceNumber": 10,
+   "citation": {
+    "id": "38573307",
+    "citationType": "journal article",
+    "authors": [
+     "Jin H.J.",
+     "Fan Y.",
+     "Yang X.",
+     "Dong Y.",
+     "Zhang X.Z.",
+     "Geng X.Y.",
+     "Yan Z.",
+     "Wu L.",
+     "Ma M.",
+     "Li B.",
+     "Lyu Q.",
+     "Pan Y.",
+     "Liu M.",
+     "Kuang Y.",
+     "Chen S.R."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "38573307"
+     },
+     {
+      "database": "DOI",
+      "id": "10.7554/elife.95054"
+     }
+    ],
+    "title": "Disruption in CYLC1 leads to acrosome detachment, sperm head deformity, and male in/subfertility in humans and mice.",
+    "publicationDate": "2024",
+    "journal": "Elife",
+    "firstPage": "0",
+    "lastPage": "0",
+    "volume": "13"
+   },
+   "referencePositions": [
+    "INTERACTION WITH CYLC1"
+   ]
+  },
+  {
+   "referenceNumber": 11,
+   "citation": {
+    "id": "34727571",
+    "citationType": "journal article",
+    "authors": [
+     "Wang J.",
+     "Zhang J.",
+     "Sun X.",
+     "Lin Y.",
+     "Cai L.",
+     "Cui Y.",
+     "Liu J.",
+     "Liu M.",
+     "Yang X."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "34727571"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1093/humrep/deab228"
+     }
+    ],
+    "title": "Novel bi-allelic variants in ACTL7A are associated with male infertility and total fertilization failure.",
+    "publicationDate": "2021",
+    "journal": "Hum. Reprod.",
+    "firstPage": "3161",
+    "lastPage": "3169",
+    "volume": "36"
+   },
+   "referencePositions": [
+    "VARIANTS SPGF86 155-ARG--PHE-435 DEL AND ARG-362",
+    "CHARACTERIZATION OF VARIANTS SPGF86 155-ARG--PHE-435 DEL AND ARG-362",
+    "SUBCELLULAR LOCATION"
+   ]
+  },
+  {
+   "referenceNumber": 12,
+   "citation": {
+    "id": "36593593",
+    "citationType": "journal article",
+    "authors": [
+     "Zhao S.",
+     "Cui Y.",
+     "Guo S.",
+     "Liu B.",
+     "Bian Y.",
+     "Zhao S.",
+     "Chen Z.",
+     "Zhao H."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "36593593"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1111/cge.14293"
+     }
+    ],
+    "title": "Novel variants in ACTL7A and PLCZ1 are associated with male infertility and total fertilization failure.",
+    "publicationDate": "2023",
+    "journal": "Clin. Genet.",
+    "firstPage": "603",
+    "lastPage": "608",
+    "volume": "103"
+   },
+   "referencePositions": [
+    "VARIANT SPGF86 49-SER--LYS-345 DEL"
+   ]
+  },
+  {
+   "referenceNumber": 13,
+   "citation": {
+    "id": "37004249",
+    "citationType": "journal article",
+    "authors": [
+     "Hua R.",
+     "Xue R.",
+     "Liu Y.",
+     "Li Y.",
+     "Sha X.",
+     "Li K.",
+     "Gao Y.",
+     "Shen Q.",
+     "Lv M.",
+     "Xu Y.",
+     "Zhang Z.",
+     "He X.",
+     "Cao Y.",
+     "Wu H."
+    ],
+    "citationCrossReferences": [
+     {
+      "database": "PubMed",
+      "id": "37004249"
+     },
+     {
+      "database": "DOI",
+      "id": "10.1093/humrep/dead059"
+     }
+    ],
+    "title": "ACROSIN deficiency causes total fertilization failure in humans by preventing the sperm from penetrating the zona pellucida.",
+    "publicationDate": "2023",
+    "journal": "Hum. Reprod.",
+    "firstPage": "1213",
+    "lastPage": "1223",
+    "volume": "38"
+   },
+   "referencePositions": [
+    "VARIANTS SPGF86 THR-245 AND ALA-246"
+   ]
+  }
+ ],
+ "uniProtKBCrossReferences": [
+  {
+   "database": "EMBL",
+   "id": "AF113526",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "AAD44109.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "AB284520",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "BAF41971.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "AK314981",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "BAG37480.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "mRNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "AL359692",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "-"
+    },
+    {
+     "key": "Status",
+     "value": "NOT_ANNOTATED_CDS"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "CH471105",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "EAW59026.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "Genomic_DNA"
+    }
+   ]
+  },
+  {
+   "database": "EMBL",
+   "id": "BC014610",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "AAH14610.1"
+    },
+    {
+     "key": "Status",
+     "value": "-"
+    },
+    {
+     "key": "MoleculeType",
+     "value": "mRNA"
+    }
+   ]
+  },
+  {
+   "database": "CCDS",
+   "id": "CCDS6772.1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "RefSeq",
+   "id": "NP_006678.1",
+   "properties": [
+    {
+     "key": "NucleotideSequenceId",
+     "value": "NM_006687.4"
+    }
+   ]
+  },
+  {
+   "database": "PDB",
+   "id": "2XQN",
+   "properties": [
+    {
+     "key": "Method",
+     "value": "X-ray"
+    },
+    {
+     "key": "Resolution",
+     "value": "2.62 A"
+    },
+    {
+     "key": "Chains",
+     "value": "A=1-65"
+    }
+   ]
+  },
+  {
+   "database": "AlphaFoldDB",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SMR",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioGRID",
+   "id": "116089",
+   "properties": [
+    {
+     "key": "Interactions",
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "database": "FunCoup",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Number of interactors",
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "database": "IntAct",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Interactions",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "database": "STRING",
+   "id": "9606.ENSP00000334300",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "iPTMnet",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PhosphoSitePlus",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioMuta",
+   "id": "ACTL7A",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "DMDM",
+   "id": "27923725",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MassIVE",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PaxDb",
+   "id": "9606-ENSP00000334300",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PeptideAtlas",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ProteomicsDB",
+   "id": "86577",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Antibodypedia",
+   "id": "14911",
+   "properties": [
+    {
+     "key": "antibodies",
+     "value": "175 antibodies from 25 providers"
+    }
+   ]
+  },
+  {
+   "database": "DNASU",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Ensembl",
+   "id": "ENST00000333999.5",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "ENSP00000334300.3"
+    },
+    {
+     "key": "GeneId",
+     "value": "ENSG00000187003.7"
+    }
+   ]
+  },
+  {
+   "database": "GeneID",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "KEGG",
+   "id": "hsa:10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MANE-Select",
+   "id": "ENST00000333999.5",
+   "properties": [
+    {
+     "key": "ProteinId",
+     "value": "ENSP00000334300.3"
+    },
+    {
+     "key": "RefSeqNucleotideId",
+     "value": "NM_006687.4"
+    },
+    {
+     "key": "RefSeqProteinId",
+     "value": "NP_006678.1"
+    }
+   ]
+  },
+  {
+   "database": "UCSC",
+   "id": "uc004bdj.3",
+   "properties": [
+    {
+     "key": "OrganismName",
+     "value": "human"
+    }
+   ]
+  },
+  {
+   "database": "AGR",
+   "id": "HGNC:161",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "ClinPGx",
+   "id": "PA24483",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "CTD",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "DisGeNET",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "GeneCards",
+   "id": "ACTL7A",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HGNC",
+   "id": "HGNC:161",
+   "properties": [
+    {
+     "key": "GeneName",
+     "value": "ACTL7A"
+    }
+   ]
+  },
+  {
+   "database": "HPA",
+   "id": "ENSG00000187003",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "Tissue enriched (testis)"
+    }
+   ]
+  },
+  {
+   "database": "MalaCards",
+   "id": "ACTL7A",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "MIM",
+   "id": "604303",
+   "properties": [
+    {
+     "key": "Type",
+     "value": "gene"
+    }
+   ]
+  },
+  {
+   "database": "MIM",
+   "id": "620499",
+   "properties": [
+    {
+     "key": "Type",
+     "value": "phenotype"
+    }
+   ]
+  },
+  {
+   "database": "OpenTargets",
+   "id": "ENSG00000187003",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "VEuPathDB",
+   "id": "HostDB:ENSG00000187003",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "eggNOG",
+   "id": "KOG0676",
+   "properties": [
+    {
+     "key": "ToxonomicScope",
+     "value": "Eukaryota"
+    }
+   ]
+  },
+  {
+   "database": "GeneTree",
+   "id": "ENSGT00940000162158",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "HOGENOM",
+   "id": "CLU_027965_0_2_1",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "InParanoid",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OMA",
+   "id": "ACDSVWA",
+   "properties": [
+    {
+     "key": "Fingerprint",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "OrthoDB",
+   "id": "9925380at2759",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PAN-GO",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Number of GO annotations",
+     "value": "2 GO annotations based on evolutionary models"
+    }
+   ]
+  },
+  {
+   "database": "PhylomeDB",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "PathwayCommons",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "SignaLink",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Agora",
+   "id": "ENSG00000187003",
+   "properties": [
+    {
+     "key": "NominatedTarget",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "BioGRID-ORCS",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "hits",
+     "value": "14 hits in 1147 CRISPR screens"
+    }
+   ]
+  },
+  {
+   "database": "ChiTaRS",
+   "id": "ACTL7A",
+   "properties": [
+    {
+     "key": "OrganismName",
+     "value": "human"
+    }
+   ]
+  },
+  {
+   "database": "EvolutionaryTrace",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "GeneWiki",
+   "id": "ACTL7A",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "GenomeRNAi",
+   "id": "10881",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Pharos",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "DevelopmentLevel",
+     "value": "Tbio"
+    }
+   ]
+  },
+  {
+   "database": "PRO",
+   "id": "PR:Q9Y615",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "Proteomes",
+   "id": "UP000005640",
+   "properties": [
+    {
+     "key": "Component",
+     "value": "Chromosome 9"
+    }
+   ]
+  },
+  {
+   "database": "RNAct",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "moleculeType",
+     "value": "protein"
+    }
+   ]
+  },
+  {
+   "database": "Bgee",
+   "id": "ENSG00000187003",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "Expressed in left testis and 66 other cell types or tissues"
+    }
+   ]
+  },
+  {
+   "database": "ExpressionAtlas",
+   "id": "Q9Y615",
+   "properties": [
+    {
+     "key": "ExpressionPatterns",
+     "value": "baseline and differential"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0001669",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:acrosomal vesicle"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IDA:UniProtKB"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000314",
+     "source": "PubMed",
+     "id": "32923619"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005737",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:cytoplasm"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005856",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:cytoskeleton"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "TAS:ProtInc"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000304",
+     "source": "PubMed",
+     "id": "10373328"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005794",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:Golgi apparatus"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005634",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:nucleus"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "HDA:UniProtKB"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0007005",
+     "source": "PubMed",
+     "id": "21630459"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0033011",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:perinuclear theca"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IDA:HPA"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0032991",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "C:protein-containing complex"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IDA:UniProtKB"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000314",
+     "source": "PubMed",
+     "id": "21278383"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005200",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:structural constituent of cytoskeleton"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "TAS:ProtInc"
+    }
+   ],
+   "evidences": [
+    {
+     "evidenceCode": "ECO:0000304",
+     "source": "PubMed",
+     "id": "10373328"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0005198",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "F:structural molecule activity"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "IBA:GO_Central"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0001675",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:acrosome assembly"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0009566",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:fertilization"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "GO",
+   "id": "GO:0007286",
+   "properties": [
+    {
+     "key": "GoTerm",
+     "value": "P:spermatid development"
+    },
+    {
+     "key": "GoEvidenceType",
+     "value": "ISS:UniProtKB"
+    }
+   ]
+  },
+  {
+   "database": "CDD",
+   "id": "cd10214",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ASKHA_NBD_ACTL7"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "FunFam",
+   "id": "3.90.640.10:FF:000007",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin like 7B"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "FunFam",
+   "id": "3.30.420.40:FF:000050",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin, alpha skeletal muscle"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "3.30.420.40",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "-"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "database": "Gene3D",
+   "id": "3.90.640.10",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin, Chain A, domain 4"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "IDEAL",
+   "id": "IID00687",
+   "properties": [
+    {
+     "key": "Description",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR004000",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR031769",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ACTL7A_N"
+    }
+   ]
+  },
+  {
+   "database": "InterPro",
+   "id": "IPR043129",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ATPase_NBD"
+    }
+   ]
+  },
+  {
+   "database": "PANTHER",
+   "id": "PTHR11937",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ACTIN"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF00022",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "Pfam",
+   "id": "PF16840",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ACTL7A_N"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "PRINTS",
+   "id": "PR00190",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ACTIN"
+    }
+   ]
+  },
+  {
+   "database": "SMART",
+   "id": "SM00268",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "ACTIN"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "database": "SUPFAM",
+   "id": "SSF53067",
+   "properties": [
+    {
+     "key": "EntryName",
+     "value": "Actin-like ATPase domain"
+    },
+    {
+     "key": "MatchStatus",
+     "value": "2"
+    }
+   ]
+  }
+ ],
+ "sequence": {
+  "value": "MWAPPAAIMGDGPTKKVGNQAPLQTQALQTASLRDGPAKRAVWVRHTSSEPQEPTESKAAKERPKQEVTKAVVVDLGTGYCKCGFAGLPRPTHKISTTVGKPYMETAKTGDNRKETFVGQELNNTNVHLKLVNPLRHGIIVDWDTVQDIWEYLFRQEMKIAPEEHAVLVSDPPLSPHTNREKYAEMLFEAFNTPAMHIAYQSRLSMYSYGRTSGLVVEVGHGVSYVVPIYEGYPLPSITGRLDYAGSDLTAYLLGLLNSAGNEFTQDQMGIVEDIKKKCCFVALDPIEEKKVPLSEHTIRYVLPDGKEIQLCQERFLCSEMFFKPSLIKSMQLGLHTQTVSCLNKCDIALKRDLMGNILLCGGSTMLSGFPNRLQKELSSMCPNDTPQVNVLPERDSAVWTGGSILASLQGFQPLWVHRFEYEEHGPFFLYRRCF",
+  "length": 435,
+  "molWeight": 48644,
+  "crc64": "FE73995971B5600C",
+  "md5": "CD023FC8E4C49D212E4D35DBFE719E90"
+ },
+ "extraAttributes": {
+  "countByCommentType": {
+   "FUNCTION": 1,
+   "SUBUNIT": 1,
+   "INTERACTION": 1,
+   "SUBCELLULAR LOCATION": 1,
+   "TISSUE SPECIFICITY": 1,
+   "DISEASE": 1,
+   "SIMILARITY": 1
+  },
+  "countByFeatureType": {
+   "Chain": 1,
+   "Region": 2,
+   "Compositional bias": 2,
+   "Natural variant": 9,
+   "Mutagenesis": 2,
+   "Beta strand": 1
+  },
+  "uniParcId": "UPI0000125052"
+ }
+}
