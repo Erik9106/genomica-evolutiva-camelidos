@@ -1,0 +1,6 @@
+WEE2_ramasitio	A	r0
+WEE2_ramasitio	A	r1
+WEE2_ramasitio	A	r2
+WEE2_ramasitio	A_nula	r0
+WEE2_ramasitio	A_nula	r1
+WEE2_ramasitio	A_nula	r2

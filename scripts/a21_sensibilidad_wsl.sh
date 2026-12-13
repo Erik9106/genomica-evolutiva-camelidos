@@ -3,7 +3,7 @@
 # piloto_seleccion/sensibilidad/: codeml (CmC y M2a_rel de STIM1 sin alpaca, NCODEML procesos de un hilo) y HyPhy
 # (RELAX de STIM1 sin alpaca, RELAX de WEE2 con Bovidae como prueba y aBSREL de las ramas de Bovidae; NHYPHY trabajos
 # de HILOS hilos). Registro en sensibilidad/registro/{codeml,hyphy}.tsv y entorno.txt. Reanudable: lo terminado se
-# salta. HORAS es un tope de seguridad.
+# salta. HORAS es un tope de seguridad. TAREAS_CODEML y TAREAS_HYPHY cambian las colas (a23 las usa).
 #   bash scripts/a21_sensibilidad_wsl.sh
 set -uo pipefail
 R=$(cd "$(dirname "$0")/.." && pwd)
@@ -57,9 +57,9 @@ uno_hyphy() {
 }
 export -f uno_codeml uno_hyphy
 
-xargs -P "$NCODEML" -L 1 bash -c 'uno_codeml "$0" "$1" "$2"' < "$S/tareas_codeml.txt" &
+xargs -r -P "$NCODEML" -L 1 bash -c 'uno_codeml "$0" "$1" "$2"' < "${TAREAS_CODEML:-$S/tareas_codeml.txt}" &
 PC=$!
-xargs -P "$NHYPHY" -L 1 bash -c 'uno_hyphy "$0" "$1" "$2" "$3"' < "$S/tareas_hyphy.txt" &
+xargs -r -P "$NHYPHY" -L 1 bash -c 'uno_hyphy "$0" "$1" "$2" "$3"' < "${TAREAS_HYPHY:-$S/tareas_hyphy.txt}" &
 PH=$!
 wait $PC $PH
 echo "fin: $(date '+%F %T %Z') ($(( ($(date +%s) - INICIO) / 60 )) min)" | tee -a "$REG/entorno.txt"

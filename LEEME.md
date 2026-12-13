@@ -49,6 +49,7 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a20_sitios.py` | sitios que sostienen las señales de *STIM1* y *WEE2*: aporte por sitio a CmC y RELAX, controles de calidad y de linaje | `piloto_seleccion/resultados/sitios/` |
 | `a21_preparar_sensibilidad.py` + `a21_sensibilidad_wsl.sh` | pruebas de sensibilidad: *STIM1* sin alpaca (CmC, M2a_rel, RELAX); *WEE2* con RELAX Bovidae frente a los demás rumiantes y aBSREL en Bovidae | `piloto_seleccion/sensibilidad/` |
 | `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
+| `a23_preparar_ramasitio.py` + `a23_ramasitio_wsl.sh` | modelo A de rama-sitio de codeml en la troncal de Bovidae de *WEE2* (comprobación de aBSREL) | `piloto_seleccion/sensibilidad/codeml/WEE2_ramasitio/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -436,12 +437,25 @@ registro de tiempos y entorno en `piloto_seleccion/sensibilidad/registro/`; resu
   con ω = 1, entre el 25 y el 30 % de los cambios de una sola base serían sinónimos, y la probabilidad de no ver
   ninguno en 7 es de 0.08 a 0.13, lo que equivale a un LRT de 4 a 5. Por eso el p de aBSREL probablemente está
   inflado. Lo que sí apoyan los datos es un episodio corto de cambios de aminoácido en la troncal de Bovidae.
-- **Lectura:** en *WEE2* la señal es una relajación de la restricción repartida por Bovidae, más un posible episodio
-  de cambio en su troncal. No hay señal de selección en camélidos.
+- **Lectura provisional** (antes de la comprobación del punto 3): relajación repartida por Bovidae, más un posible
+  episodio de cambio en su troncal. No hay señal de selección en camélidos.
 
-**Comprobación posible** (no lanzada): el modelo A de rama-sitio de codeml con la troncal de Bovidae como rama de
-primer plano (con ω2 libre y con ω2 = 1, 3 réplicas cada uno), para ver si un método sin variación de la tasa
-sinónima entre sitios da la misma señal. Unos 15-20 min con 6 procesos.
+**3. Comprobación con el modelo A de rama-sitio de codeml** (`a23_preparar_ramasitio.py`, `a23_ramasitio_wsl.sh`;
+14:43-14:59, 15 min con 6 procesos). La troncal de Bovidae es la rama de primer plano. Se compara ω2 libre con ω2 = 1
+fijo, con 3 réplicas de cada uno (κ inicial 2, 1 y 4). Este modelo no tiene variación de la tasa sinónima entre sitios
+ni cambios múltiples.
+- **LRT = 1.48, p = 0.22 con χ² de 1 g. l.** (0.11 con la mezcla 50:50). No es significativo. La nula llega al mismo
+  óptimo en las 3 réplicas y la alternativa en 2 de 3.
+- El ω2 de la troncal sube al tope de codeml (999), porque esa rama no tiene cambios sinónimos. Aun así, ω = 1 explica
+  los datos casi igual de bien: con 7 cambios en total, que no haya ninguno sinónimo puede ser azar.
+- Los sitios con probabilidad posterior BEB de ω > 1 son los codones 255, 302 y 562, con probabilidades entre 0.55 y
+  0.75; ninguno llega a 0.95.
+- **Lectura:** el LRT de 40 de aBSREL no se reproduce. El LRT de codeml (1.5) está en el orden de la cuenta
+  aproximada (4 a 5 como máximo). El episodio de la troncal de Bovidae no es un resultado robusto.
+
+**Conclusión de *WEE2*:** la señal es una relajación de la restricción repartida por los linajes de Bovidae (RELAX
+k = 0.46 frente a los demás rumiantes). Ni los camélidos ni una rama concreta de Bovidae muestran selección
+positiva que resista las comprobaciones.
 
 ## Entornos
 

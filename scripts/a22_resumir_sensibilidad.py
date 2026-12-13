@@ -2,7 +2,8 @@
 
   STIM1 sin alpaca   CmC frente a M2a_rel (mejor de 5 replicas; LRT con 2 g. l.) y RELAX (Camelidae frente a Bovidae)
   WEE2               RELAX con Bovidae como prueba y los demas rumiantes como referencia; aBSREL en las 15 ramas de
-                     Bovidae (p corregido por Holm-Bonferroni, el que da aBSREL)
+                     Bovidae (p corregido por Holm-Bonferroni, el que da aBSREL); modelo A de rama-sitio de codeml en
+                     la troncal de Bovidae (a23)
 Lee piloto_seleccion/sensibilidad/ y, para comparar, piloto_seleccion/resultados/{codeml_pruebas,relax}.csv.
 Escribe piloto_seleccion/resultados/sensibilidad/: codeml_replicas.csv, absrel_ramas.csv y SENSIBILIDAD.md.
 """
@@ -75,6 +76,22 @@ def subst(sub, par, b):
     return sorted(out, key=lambda c: c["pos"])
 
 
+def modelo_a(f):
+    """proporciones y omegas de las clases 0, 1, 2a y 2b del modelo A, y sitios BEB del primer plano"""
+    t = f.read_text(errors="replace")
+    b = t.split("MLEs of dN/dS (w) for site classes")[-1]
+    num = lambda clave: [float(x) for x in re.search(clave + r"\s+([\d.\s]+)", b).group(1).split()[:4]]
+    beb = []
+    if "Bayes Empirical Bayes" in t:
+        bloque = t.split("Bayes Empirical Bayes")[1].split("Prob(w>1):")[1]
+        for l in bloque.split("\n")[1:]:
+            m = re.match(r"\s+(\d+)\s+(\S)\s+([\d.]+\**)", l)
+            if m: beb.append(m.groups())
+            elif l.strip() and beb: break
+            elif "The grid" in l or "Note:" in l: break
+    return num("proportion"), num("background w"), num("foreground w"), beb
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     reg = {(r["caso"], r["analisis"], r.get("replica", "")): r for r in tsv(S / "registro/codeml.tsv")}
@@ -94,6 +111,15 @@ if __name__ == "__main__":
             r = reg.get((caso, an, f"r{k}"), {})
             filas.append([caso, an, f"r{k}", r.get("estado", "pendiente"), r.get("segundos", ""), d["lnL"] if d else ""])
             if d: res.setdefault(an, []).append(d)
+    ram = {}
+    for an in ("A", "A_nula"):
+        for k in range(3):
+            f = S / "codeml/WEE2_ramasitio" / f"{an}_r{k}" / "salida.txt"
+            d = leer_codeml(f) if f.exists() else None
+            r = reg.get(("WEE2_ramasitio", an, f"r{k}"), {})
+            if r or d:
+                filas.append(["WEE2_ramasitio", an, f"r{k}", r.get("estado", "pendiente"), r.get("segundos", ""), d["lnL"] if d else ""])
+            if d: ram.setdefault(an, []).append((d["lnL"], f))
     with open(OUT / "codeml_replicas.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["caso", "analisis", "replica", "estado", "segundos", "lnL"]); w.writerows(filas)
     orig = fila(RES / "codeml_pruebas.csv", "STIM1")
@@ -188,5 +214,26 @@ if __name__ == "__main__":
             md.append("")
     else:
         md += [f"aBSREL: {regh.get(('WEE2_bovidae', 'absrel'), {}).get('estado', 'pendiente')}.", ""]
+    # ---- WEE2: modelo A de rama-sitio en la troncal de Bovidae (a23)
+    if "A" in ram and "A_nula" in ram:
+        (la, fa), (l0, _) = max(ram["A"]), max(ram["A_nula"])
+        en = {an: sum(1 for l, _ in ram[an] if max(ram[an])[0] - l <= 0.01) for an in ram}
+        lrt = max(0.0, 2 * (la - l0)); p1 = math.erfc(math.sqrt(lrt / 2))
+        prop, fondo, frente, beb = modelo_a(fa)
+        md += ["### Modelo A de rama-sitio de codeml (troncal de Bovidae como primer plano)", "",
+               "Guiones `a23_preparar_ramasitio.py` y `a23_ramasitio_wsl.sh`. Modelo A (model = 2, NSsites = 2) con ω2 libre "
+               "frente al mismo modelo con ω2 = 1 fijo; 3 réplicas de cada uno. Sin variación de la tasa sinónima entre sitios "
+               "ni cambios múltiples, a diferencia de aBSREL.", "",
+               f"- lnL: alternativa {la:.3f}, nula {l0:.3f}; réplicas en el óptimo {en['A']}/{len(ram['A'])} y "
+               f"{en['A_nula']}/{len(ram['A_nula'])}.",
+               f"- **LRT = {lrt:.2f}; p = {p1:.3g} con χ² de 1 g. l.** (con la mezcla 50:50 de 0 y χ²₁, p = {p1 / 2:.3g}).",
+               "- Clases de sitios (0, 1, 2a, 2b): proporciones " + ", ".join(f"{x:.3f}" for x in prop) +
+               "; ω de fondo " + ", ".join(f"{x:.3g}" for x in fondo) + "; ω de primer plano " + ", ".join(f"{x:.3g}" for x in frente) + "." + (" Con p0 = p1 = 0 todo el gen cae en las clases 2a y 2b: en el fondo equivalen a las 0 y 1, y en la "
+               "troncal de Bovidae todos los sitios toman ω2." if prop[0] + prop[1] < 0.001 else ""),
+               "- Sitios con probabilidad posterior BEB > 0.5 de ω > 1 en la troncal de Bovidae (codón; residuo de *Homo sapiens*, "
+               "la primera secuencia; probabilidad): " +
+               (", ".join(f"{a} {b} ({c})" for a, b, c in beb) if beb else "ninguno") + ".", ""]
+    elif ram:
+        md += ["### Modelo A de rama-sitio de codeml", "", "codeml sin terminar.", ""]
     (OUT / "SENSIBILIDAD.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
     print("escrito", OUT / "SENSIBILIDAD.md")

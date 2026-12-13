@@ -9,6 +9,12 @@ sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RA
 codeml: PAML 4.10.10 (sha256 5e43b591910b5627)
 hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
 fin: 2026-12-13 14:35:33 -05 (81 min)
+inicio: 2026-12-13 14:43:34 -05   tope: 2026-12-13 18:43:34 -05
+colas: codeml 6 procesos de 1 hilo; HyPhy 1 trabajos de 4 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+codeml: PAML 4.10.10 (sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+fin: 2026-12-13 14:59:18 -05 (15 min)
 ```
 
 ## 1. *STIM1* sin *Vicugna pacos*
@@ -71,3 +77,12 @@ Cambios en Node11 (troncal de Bovidae), con el residuo actual de los bóvidos y 
 | 436 | GCC (A) → ACC (T) | T8 | A3T1 |  |
 | 543 | ACC (T) → GCC (A) | A8 | T3A1 |  |
 | 562 | TCT (S) → ACT (T) | T5I2N1 | S3 |  |
+
+### Modelo A de rama-sitio de codeml (troncal de Bovidae como primer plano)
+
+Guiones `a23_preparar_ramasitio.py` y `a23_ramasitio_wsl.sh`. Modelo A (model = 2, NSsites = 2) con ω2 libre frente al mismo modelo con ω2 = 1 fijo; 3 réplicas de cada uno. Sin variación de la tasa sinónima entre sitios ni cambios múltiples, a diferencia de aBSREL.
+
+- lnL: alternativa -11616.663, nula -11617.405; réplicas en el óptimo 2/3 y 3/3.
+- **LRT = 1.48; p = 0.223 con χ² de 1 g. l.** (con la mezcla 50:50 de 0 y χ²₁, p = 0.112).
+- Clases de sitios (0, 1, 2a, 2b): proporciones 0.000, 0.000, 0.656, 0.344; ω de fondo 0.116, 1, 0.116, 1; ω de primer plano 0.116, 1, 999, 999. Con p0 = p1 = 0 todo el gen cae en las clases 2a y 2b: en el fondo equivalen a las 0 y 1, y en la troncal de Bovidae todos los sitios toman ω2.
+- Sitios con probabilidad posterior BEB > 0.5 de ω > 1 en la troncal de Bovidae (codón; residuo de *Homo sapiens*, la primera secuencia; probabilidad): 255 N (0.750), 302 I (0.746), 562 R (0.550).

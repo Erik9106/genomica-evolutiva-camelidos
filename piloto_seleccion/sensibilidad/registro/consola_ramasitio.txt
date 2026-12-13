@@ -1,0 +1,13 @@
+inicio: 2026-12-13 14:43:34 -05   tope: 2026-12-13 18:43:34 -05
+colas: codeml 6 procesos de 1 hilo; HyPhy 1 trabajos de 4 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+codeml: PAML 4.10.10 (sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+[hyphy ] bash  0 s fallo_rc0
+[codeml] WEE2_ramasitio A_nula r0 653 s ok
+[codeml] WEE2_ramasitio A_nula r2 707 s ok
+[codeml] WEE2_ramasitio A r2 736 s ok
+[codeml] WEE2_ramasitio A r1 907 s ok
+[codeml] WEE2_ramasitio A_nula r1 920 s ok
+[codeml] WEE2_ramasitio A r0 943 s ok
+fin: 2026-12-13 14:59:18 -05 (15 min)

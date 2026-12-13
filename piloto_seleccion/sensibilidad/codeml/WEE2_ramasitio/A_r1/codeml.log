@@ -1,0 +1,42 @@
+CODONML in paml version 4.10.10, 27 Jan 2026
+1 ambiguous codons are seen in the data:
+ ---
+
+
+     4224 bytes for distance
+   523136 bytes for conP
+    17152 bytes for fhK
+  5000000 bytes for space
+
+2 branch types are in tree. Stop if wrong.
+Tree is 
+(Homo_sapiens, Mus_musculus, ((((((((((((Bos_taurus, Bos_indicus), (Bos_grunniens, (Bison_bison, Bison_bonasus))), Bubalus_bubalis), (Capra_hircus, Ovis_aries)) #1, Moschus_berezovskii), (Cervus_elaphus, Odocoileus_virginianus)), Giraffa_tippelskirchi), (((Tursiops_truncatus, Delphinapterus_leucas), Balaenoptera_musculus), Hippopotamus_amphibius)), (Sus_scrofa, Phacochoerus_africanus)), (((Camelus_ferus, Camelus_bactrianus), Camelus_dromedarius), ((Vicugna_pacos, (Lama_guanicoe, Lama_glama)), Vicugna_vicugna))), Myotis_myotis), ((Equus_caballus, Ceratotherium_simum), ((Canis_lupus_familiaris, Felis_catus), Manis_javanica))));
+
+TREE #  1
+(1, 2, ((((((((((((4, 15), (16, (18, 19))), 17), (5, 6)), 27), (24, 25)), 26), (((7, 22), 23), 21)), (3, 20)), (((8, 9), 10), ((11, (13, 14)), 12))), 33), ((28, 29), ((30, 31), 32))));   MP score: -1
+  8108608 bytes for conP, adjusted
+
+ntime & nrate & np:    63     3    68
+branch=0  freq=0.721121 w0 = 0.210217
+branch=0  freq=0.278879 w1 = 1.000000
+			Qfactor for branch 0 = 10.921903
+branch=1  freq=0.584627 w0 = 0.210217
+branch=1  freq=0.226093 w1 = 1.000000
+branch=1  freq=0.189281 w2 = 4.521260
+			Qfactor for branch 1 = 5.350384
+w[0] = 0.210217
+w[1] = 1.000000
+w[2] = 4.521260
+Out..
+lnL  = -11616.663203
+11608 lfun, 58040 eigenQcodon, 2925216 P(t)
+
+BEBing (dim = 4).  This may take many minutes.
+Calculating f(x_h|w) for 121 w's
+	   10 / 121 sets.  w for branches:  0.9500 0.9500 lnfX = -12392.9167	   20 / 121 sets.  w for branches:  0.0500 9.5000 lnfX = -13027.1493	   30 / 121 sets.  w for branches:  0.1500 9.5000 lnfX = -12198.6646	   40 / 121 sets.  w for branches:  0.2500 9.5000 lnfX = -11951.2783	   50 / 121 sets.  w for branches:  0.3500 9.5000 lnfX = -11875.1314	   60 / 121 sets.  w for branches:  0.4500 9.5000 lnfX = -11881.7188	   70 / 121 sets.  w for branches:  0.5500 9.5000 lnfX = -11936.7482	   80 / 121 sets.  w for branches:  0.6500 9.5000 lnfX = -12023.2692	   90 / 121 sets.  w for branches:  0.7500 9.5000 lnfX = -12131.6418	  100 / 121 sets.  w for branches:  0.8500 9.5000 lnfX = -12255.8529	  110 / 121 sets.  w for branches:  0.9500 9.5000 lnfX = -12391.8970	  120 / 121 sets.  w for branches:  1.0000 9.5000 lnfX = -12463.4474	  121 / 121 sets.  w for branches:  1.0000 10.5000 lnfX = -12463.3544
+Time: 15:07
+Calculating the marginal likelihood f(X).
+	1000 / 10000 grid points, 15:07	2000 / 10000 grid points, 15:07	3000 / 10000 grid points, 15:07	4000 / 10000 grid points, 15:07	5000 / 10000 grid points, 15:07	6000 / 10000 grid points, 15:07	7000 / 10000 grid points, 15:07	8000 / 10000 grid points, 15:07	9000 / 10000 grid points, 15:07	10000 / 10000 grid points, 15:07	log(fX) = -11640.755326  S = -11159.861466  -478.093933
+Calculating f(w_k|X), posterior for site classes for each site.  Slow!
+	did  10 / 536 site patterns  15:07	did  20 / 536 site patterns  15:07	did  30 / 536 site patterns  15:07	did  40 / 536 site patterns  15:07	did  50 / 536 site patterns  15:07	did  60 / 536 site patterns  15:07	did  70 / 536 site patterns  15:07	did  80 / 536 site patterns  15:07	did  90 / 536 site patterns  15:07	did 100 / 536 site patterns  15:07	did 110 / 536 site patterns  15:07	did 120 / 536 site patterns  15:07	did 130 / 536 site patterns  15:07	did 140 / 536 site patterns  15:07	did 150 / 536 site patterns  15:07	did 160 / 536 site patterns  15:07	did 170 / 536 site patterns  15:07	did 180 / 536 site patterns  15:07	did 190 / 536 site patterns  15:07	did 200 / 536 site patterns  15:07	did 210 / 536 site patterns  15:07	did 220 / 536 site patterns  15:07	did 230 / 536 site patterns  15:07	did 240 / 536 site patterns  15:07	did 250 / 536 site patterns  15:07	did 260 / 536 site patterns  15:07	did 270 / 536 site patterns  15:07	did 280 / 536 site patterns  15:07	did 290 / 536 site patterns  15:07	did 300 / 536 site patterns  15:07	did 310 / 536 site patterns  15:07	did 320 / 536 site patterns  15:07	did 330 / 536 site patterns  15:07	did 340 / 536 site patterns  15:07	did 350 / 536 site patterns  15:07	did 360 / 536 site patterns  15:07	did 370 / 536 site patterns  15:07	did 380 / 536 site patterns  15:07	did 390 / 536 site patterns  15:07	did 400 / 536 site patterns  15:07	did 410 / 536 site patterns  15:07	did 420 / 536 site patterns  15:07	did 430 / 536 site patterns  15:07	did 440 / 536 site patterns  15:07	did 450 / 536 site patterns  15:07	did 460 / 536 site patterns  15:07	did 470 / 536 site patterns  15:07	did 480 / 536 site patterns  15:07	did 490 / 536 site patterns  15:07	did 500 / 536 site patterns  15:07	did 510 / 536 site patterns  15:07	did 520 / 536 site patterns  15:07	did 530 / 536 site patterns  15:07	did 536 / 536 site patterns  15:07
+Time used: 15:07
