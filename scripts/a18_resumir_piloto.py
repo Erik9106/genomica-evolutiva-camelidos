@@ -98,6 +98,8 @@ if __name__ == "__main__":
         w.writerows(filas)
     mejor = {k: max(v, key=lambda d: d["lnL"]) for k, v in res.items()}
     difrep = {k: max(d["lnL"] for d in v) - min(d["lnL"] for d in v) for k, v in res.items() if len(v) > 1}
+    # convergencia: cuantas replicas alcanzan la mejor lnL (a 0.01 o menos)
+    en_opt = {k: sum(1 for d in v if mejor[k]["lnL"] - d["lnL"] <= 0.01) for k, v in res.items()}
     # ---- codeml: pruebas por gen
     pr, p_ramas, p_cmc = [], {}, {}
     for g in GENES:
@@ -116,6 +118,8 @@ if __name__ == "__main__":
             lrt = max(0.0, 2 * (cm["lnL"] - m2["lnL"])); f["LRT_CmC"] = lrt; p_cmc[g] = f["p_CmC"] = math.exp(-lrt / 2)
         if r4: f["T4_w_troncal_Camelidae"] = r4["w"][1]
         f["dif_lnL_replicas_max"] = max((difrep.get((g, a), 0) for a in ANALISIS), default=0)
+        for a in ("CmC", "M2a_rel"):
+            if (g, a) in res: f[f"replicas_en_optimo_{a}"] = f"{en_opt[(g, a)]}/{len(res[(g, a)])}"
         pr.append(f)
     qr, qc = bh(p_ramas), bh(p_cmc)
     for f in pr:
@@ -123,7 +127,7 @@ if __name__ == "__main__":
         if f["gen"] in qc: f["q_CmC"] = qc[f["gen"]]
     cols = ["gen", "w_M0", "w_fondo", "w_troncal_Camelidae", "w_troncal_Bovidae", "LRT_ramas", "p_ramas", "q_ramas",
             "CmC_p_clase2", "CmC_w2_fondo", "CmC_w2_Camelidae", "CmC_w2_Bovidae", "M2a_rel_w2", "LRT_CmC", "p_CmC", "q_CmC",
-            "T4_w_troncal_Camelidae", "dif_lnL_replicas_max"]
+            "T4_w_troncal_Camelidae", "dif_lnL_replicas_max", "replicas_en_optimo_CmC", "replicas_en_optimo_M2a_rel"]
     with open(OUT / "codeml_pruebas.csv", "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(cols); w.writerows([[fmt(f.get(c)) for c in cols] for f in pr])
     # ---- RELAX
@@ -171,9 +175,11 @@ if __name__ == "__main__":
     hechos = sum(len(v) for v in res.values())
     # ---- RESUMEN.md
     ent = (P / "registro/entorno.txt").read_text().strip().split("\n")
-    L = ["# Piloto de selección: codeml y RELAX sobre la matriz de 33 taxones", "",
+    completo = hechos == len(tareas) and all(f["estado"] == "ok" for f in rel)
+    L = ["# Selección: codeml y RELAX sobre la matriz de 33 taxones (piloto de 7 h y corrida completa)", "",
          "Generado por `scripts/a18_resumir_piloto.py` a partir de `piloto_seleccion/registro/` y de las salidas de codeml",
-         "y HyPhy. Diseño, árboles y ajustes en `scripts/a17_preparar_seleccion.py`; ejecución en `scripts/a17_piloto_wsl.sh`.", "",
+         "y HyPhy. Diseño, árboles y ajustes en `scripts/a17_preparar_seleccion.py`; ejecución en `scripts/a17_piloto_wsl.sh`.",
+         "Réplicas nuevas y cola de la corrida completa en `scripts/a19_preparar_completo.py` y `scripts/a19_completo_wsl.sh`.", "",
          "## Ejecución", "", "```", *ent, "```", "",
          f"- codeml: **{hechos} de {len(tareas)}** análisis terminados (estados en `resultados/codeml_replicas.csv`).",
          f"- RELAX: **{sum(1 for f in rel if f['estado'] == 'ok')} de {len(rel)}** genes terminados.", ""]
@@ -195,12 +201,18 @@ if __name__ == "__main__":
         L.append(f"| {f['gen']} | {fmt(f.get('w_M0'), 3)} | {fmt(f.get('w_fondo'), 3)} | {fmt(f.get('w_troncal_Camelidae'), 3)} | "
                  f"{fmt(f.get('w_troncal_Bovidae'), 3)} | {pq(f.get('p_ramas'), f.get('q_ramas'))} | {cmc} | "
                  f"{pq(f.get('p_CmC'), f.get('q_CmC'))} | {fmt(f.get('T4_w_troncal_Camelidae'), 3)} |")
-    malas = [(k, v) for k, v in difrep.items() if v > 0.01]
-    L += ["", f"Réplicas con lnL distinto en más de 0.01: {len(malas)}" + (": " + ", ".join(f"{g} {a} ({v:.2f})" for (g, a), v in malas) if malas else "."), ""]
+    multi = [k for k, v in res.items() if len(v) > 1]
+    solas = sorted(k for k in multi if en_opt[k] < 2)
+    L += ["", "**Convergencia.** Réplicas que alcanzan la mejor lnL de su modelo (a 0.01 o menos): "
+          + "; ".join(f"{g} {a} {en_opt[(g, a)]}/{len(res[(g, a)])}" for g, a in sorted(multi)) + ".", "",
+          f"Modelos cuyo mejor valor lo encontró una sola réplica: {len(solas)}"
+          + (" (" + ", ".join(f"{g} {a}" for g, a in solas) + "). Si es CmC, su LRT frente a M2a_rel puede estar "
+             "subestimado (la prueba es conservadora); si es M2a_rel, sobrestimado." if solas else "."), ""]
     L += ["## RELAX (prueba: Camelidae; referencia: Bovidae)", "", "k < 1: relajación en Camelidae respecto de Bovidae; k > 1: intensificación.", "",
           "| Gen | Estado | k | LRT | p | q (BH) | Segundos |", "|---|---|---|---|---|---|---|"]
     for f in rel:
         L.append(f"| {f['gen']} | {f['estado']} | {fmt(f.get('k'), 3)} | {fmt(f.get('LRT'), 3)} | {fmt(f.get('p'), 3)} | {fmt(f.get('q'), 3)} | {fmt(f.get('segundos'))} |")
-    L += ["", "Es un piloto: los q se calculan solo sobre los genes terminados y cambiarán con la corrida completa.", ""]
+    L += ["", "Corrida completa: los q de BH se calculan sobre los 21 genes." if completo else
+          "Corrida incompleta: los q se calculan solo sobre los genes terminados y cambiarán al completarla.", ""]
     (OUT / "RESUMEN.md").write_text("\n".join(L), encoding="utf-8", newline="\n")
     print(f"codeml {hechos}/{len(tareas)}; RELAX {sum(1 for f in rel if f['estado'] == 'ok')}/{len(rel)}; escrito {OUT / 'RESUMEN.md'}")

@@ -1,0 +1,103 @@
+multiple-files: No
+
+Analysis Description
+--------------------
+RELAX (a random effects test of selection relaxation) uses a random
+effects branch-site model framework to test whether a set of 'Test'
+branches evolves under relaxed selection relative to a set of
+'Reference' branches (R), as measured by the relaxation parameter (K).
+Version 2.1 adds a check for stability in K estimates to try to mitigate
+convergence problems. Version 3 provides support for >2 branch sets.
+Version 3.1 adds LHC + Nedler-Mead initial fit phase and keyword
+support. Version 3.1.1 adds some bug fixes for better convergence.
+Version 4.0 adds support for synonymous rate variation. Version 4.1 adds
+further support for multiple hit models. Version 4.1.1 adds reporting
+for convergence diagnostics. Version 4.5 adds support for multiple
+datasets for joint testing. Version 4.6 adds support for branch- and
+site-level evidence ratio calculation. Version 4.7 adds support for
+error-sink options to accommodate sequencing/alignment errors.
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree, with at least two
+groups of branches defined using the {} notation (one group can be
+defined as all unlabeled branches)
+
+- __Citation__: RELAX: Detecting Relaxed Selection in a Phylogenetic Framework (2015).
+Mol Biol Evol 32 (3): 820-832
+
+- __Written by__: Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM /
+UCSD viral evolution g
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 4.7
+
+
+>code => Universal
+
+-------
+>[WARNING]
+'/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/MARCKS.fasta'
+contains 4 duplicate sequences. Identical sequences do not contribute
+any information to the analysis and only slow down computation. Please
+consider removing duplicate or 'nearly' duplicate sequences, e.g. using
+https://github.com/veg/hyphy-analyses/tree/master/remove-duplicates
+prior to running selection analyses
+-------
+/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/MARCKS.T1.relax.nwk
+/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/MARCKS.T1.relax.nwk
+
+>Loaded a multiple sequence alignment with **33** sequences, **333** codons, and **1** partitions from `/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/MARCKS.fasta`
+
+>mode => Classic mode
+
+>test => Test
+
+>reference => Reference
+The number of points in the initial distributional guess for likelihood fitting (permissible range = [1,10000], default value = 250, integer): 
+>grid-size => 250
+The number of initial random guesses to 'seed' rate values optimization (permissible range = [1,25], default value = 1, integer): 
+>starting-points => 20
+
+
+### Branch sets for RELAX analysis
+
+>multiple-hits => Double+Triple
+
+* Selected 15 branches as the _Reference_ set: `Bison_bison, Bison_bonasus, Bos_grunniens, Bos_indicus, Bos_taurus, Bubalus_bubalis, Capra_hircus, Node11, Node12, Node13, Node14, Node17, Node19, Node23, Ovis_aries`
+
+* Selected 13 branches as the _Test_ set: `Camelus_bactrianus, Camelus_dromedarius, Camelus_ferus, Lama_glama, Lama_guanicoe, Node41, Node42, Node43, Node47, Node48, Node50, Vicugna_pacos, Vicugna_vicugna`
+* 35 branches are in the unclassified (nuisance) set: `Balaenoptera_musculus, Canis_lupus_familiaris, Ceratotherium_simum, Cervus_elaphus, Delphinapterus_leucas, Equus_caballus, Felis_catus, Giraffa_tippelskirchi, Hippopotamus_amphibius, Homo_sapiens, Manis_javanica, Moschus_berezovskii, Mus_musculus, Myotis_myotis, Node10, Node27, Node3, Node31, Node32, Node33, Node38, Node4, Node5, Node55, Node56, Node59, Node6, Node60, Node7, Node8, Node9, Odocoileus_virginianus, Phacochoerus_africanus, Sus_scrofa, Tursiops_truncatus`
+The number omega rate classes to include in the model (permissible range = [2,10], default value = 3, integer): 
+>rates => 3
+
+>models => Minimal
+
+>srv => Yes
+The number omega rate classes to include in the model (permissible range = [1,10], default value = 3, integer): 
+>syn-rates => 3
+
+>error-sink => No
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+Error:
+Internal error 
+Internal error in ComputeBranchCache (branch wFwTInaO.tree_0.Homo_sapiens, eval #79 ) reversible model cached likelihood =   -10350.99973130782, directly computed likelihood =   -10350.99932651282. This is most likely because a non-reversible model was incorrectly auto-detected (or specified by the model file in environment variables; for smaller errors, this could be due to numerical instability of calculations for larger alignments). To treat numerical errors as warnings, please specify "ENV=TOLERATE_NUMERICAL_ERRORS=1;" as the command line argument. This often resolves the issue, which is indicative of numerical instability.
+
+Function call stack
+1 :  [namespace = wFwTInaO] Optimize(mles, likelihoodFunction);
+-------
+2 :  [namespace = fXjSiHvR] return estimators.FitSingleModel_Ext(data_filter,tree,"models.DNA.GTR.ModelDescription",initial_values,run_options);
+-------
+3 :  [namespace = AEfJNXmK] return estimators.FitGTR_Ext(data_filter,tree,initial_values,{});
+-------
+4 :  [namespace = relax] gtr_results=estimators.FitGTR(filter_names,trees,gtr_results);
+-------
+5 :  [namespace = relax] doGTR("relax");
+-------
+6 :  namespace 
+
+Step 0.doGTR("relax");;
+-------
+
+Check errors.log for execution error details.

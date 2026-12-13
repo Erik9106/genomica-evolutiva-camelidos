@@ -44,7 +44,8 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a15_comparar_topologias.py` | biparticiones de los 5 árboles de especies, RF frente al concatenado y frecuencias de cuarteto | `arboles/contrastes/comparacion_topologias.csv`, `resumen_rf.csv` |
 | `a16_candidatas.py` + `a16_pruebas_wsl.sh` + `a16b_resumen.py` | 4 posiciones de *Myotis* (incluida la de Foley et al. 2023): prueba AU con y sin ITPR, puntuación de cuartetos ASTRAL | `arboles/contrastes/pruebas_topologia.csv` |
 | `a17_preparar_seleccion.py` + `a17_piloto_wsl.sh` | piloto de selección con límite de 7 h: codeml (M0, modelo de rama con las troncales de Camelidae y Bovidae, CmC frente a M2a_rel, rama con T4) y RELAX (Camelidae frente a Bovidae) | `piloto_seleccion/` |
-| `a18_resumir_piloto.py` | LRT, BH, k de RELAX, concordancia entre réplicas, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
+| `a18_resumir_piloto.py` | LRT, BH, k de RELAX, réplicas que alcanzan el óptimo, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
+| `a19_preparar_completo.py` + `a19_completo_wsl.sh` | corrida completa: 3 réplicas más de CmC y M2a_rel, RELAX de los 11 genes pendientes | `piloto_seleccion/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -249,15 +250,75 @@ trabajo de 5 hilos sin codeml en paralelo (17-23 s con la máquina llena).
 valores de p más bajos son los de *CDC20* (k = 0.26, p = 0.041) y *WBP2NL* (k = 0.25, p = 0.062); en los dos, k < 1
 apuntaría a relajación en Camelidae. Con 11 genes pendientes, los q cambiarán.
 
-**Lo que falta y cuánto tardaría** (medido en este piloto, misma máquina):
+**Lo que faltaba y la estimación que se hizo al terminar el piloto** (misma máquina):
 - RELAX de los 11 genes pendientes (13 754 codones): unas 36 h-trabajo a 9.5 s por codón. Con 4 trabajos de 5 hilos,
   **10-14 h**; los tres ITPR (unas 7 h cada uno) marcan el mínimo.
 - 3 réplicas más de CmC y M2a_rel para los 21 genes: unas 37 CPU-h (las dos del piloto sumaron 25). Con 14 procesos,
   **unas 3-4 h**, compartiendo la máquina con RELAX.
-- En total, **12-16 h** de máquina si se lanzan juntos. No se lanza sin el visto bueno del usuario.
+- En total, **12-16 h** de máquina si se lanzan juntos. Tardó 5 h 52 min (sección 6b).
 
-Después, como antes: polarizar las sustituciones de linaje (paso 6); motivo PPxY de *WBP2NL* en los taxones nuevos,
-con el cambio de marco del gato y del facóquero (paso 8); *WBP2NL* del yak.
+## 6b. Corrida completa (13 de diciembre de 2026)
+
+Guiones `a19_preparar_completo.py` (3 réplicas más de CmC y M2a_rel con ω inicial 0.05, 0.8 y 3.0; cola de RELAX con
+los 11 genes pendientes, del más largo al más corto) y `a19_completo_wsl.sh` (lanza `a17_piloto_wsl.sh` con esas colas;
+*MARCKS* con `ENV=TOLERATE_NUMERICAL_ERRORS=1`). Mismas entradas que el piloto (a19 comprueba su sha256) y mismo
+registro, marcado con "fase: completa" en `registro/entorno.txt`.
+
+**Ejecución.** De 06:56 a 12:48 (5 h 52 min): 8 procesos de codeml y 4 trabajos de RELAX de 4 hilos.
+- codeml: **126 de 126** réplicas nuevas (38 CPU-h; la cola acabó a las 11:46). En total, 294 análisis.
+- RELAX: **11 de 11** genes (21 h-trabajo); *MARCKS* terminó con la opción de tolerancia. En total, 21 de 21.
+- Tardó menos de lo estimado (12-16 h): los genes largos de RELAX corrieron mucho más rápido por codón que los del
+  piloto (*ITPR3*: 1.8 h, 2.4 s por codón, frente a unas 7 h estimadas a 9.5 s por codón). La extrapolación lineal
+  desde genes cortos sobrestimaba los largos.
+
+**Convergencia de codeml.** De los 42 modelos CmC y M2a_rel (5 réplicas cada uno), en 35 al menos 2 réplicas llegan a
+la mejor lnL (a 0.01 o menos). En 7 CmC solo una: *ACTL7A*, *ACTL9*, *CCNB1*, *ITPR3*, *MARCKS*, *PLCZ1* y *PLK1*; en
+*ACTL7A*, *CCNB1* y *PLK1* las demás quedan a menos de 0.5. Ninguno de los 7 es significativo, y un CmC mal optimizado
+hace la prueba conservadora (LRT subestimado). El modelo de rama de *WBP2NL* (2 réplicas, difieren en 1.6) tampoco
+está confirmado. La mejor réplica de las 4 pruebas significativas ya era la del piloto: las réplicas nuevas confirmaron
+esos óptimos, no los cambiaron.
+
+**codeml, resultados finales** (las tablas completas, en `piloto_seleccion/resultados/RESUMEN.md`):
+- *Modelo de rama*: igual que en el piloto, ningún gen con q < 0.05.
+- *Modelo C de clados frente a M2a_rel*: los mismos 4 genes con q = 0.016, ahora con el óptimo repetido en 3-5
+  réplicas de CmC y 2-5 de M2a_rel (*STIM1* 4/5 y 5/5; *CDC20* 3/5 y 4/5; *WEE2* 3/5 y 3/5; *ATP2A2* 3/5 y 2/5). El de
+  *ATP2A2* sigue descansando en el 0.2 % de los sitios.
+
+**RELAX, resultados finales** (q de BH sobre los 21 genes):
+
+| Gen | k | LRT | p | q | Lectura |
+|---|---|---|---|---|---|
+| *WEE2* | **3.12** | 18.7 | 1.5 × 10⁻⁵ | **0.0003** | intensificación en Camelidae respecto de Bovidae |
+| *STIM1* | **0.45** | 13.3 | 0.00026 | **0.003** | relajación en Camelidae respecto de Bovidae |
+| *ITPR1* | 1.38 | 5.6 | 0.017 | 0.12 | no significativo |
+| *CDC20* | 0.26 | 4.2 | 0.041 | 0.22 | no significativo |
+
+Los otros 17 genes, q ≥ 0.25.
+
+**Las dos pruebas coinciden en *STIM1* y *WEE2*:**
+- ***STIM1*.** En CmC, la clase divergente tiene ω = 1.16 en Camelidae, 0.36 en el fondo y 0.04 en Bovidae; RELAX da
+  k = 0.45. Encaja mejor con una **relajación de la restricción en camélidos** que con selección positiva: ω ≈ 1 es lo
+  esperable si la restricción se pierde, y k < 1 acerca los ω a 1.
+- ***WEE2*.** En CmC, la clase divergente tiene ω = 0.07 en Camelidae frente a 0.46 en Bovidae y 0.29 en el fondo;
+  RELAX da k = 3.12. Indica **restricción más fuerte en camélidos que en bóvidos**. RELAX compara un grupo con otro:
+  el mismo resultado se leería como relajación en Bovidae (la troncal de Bovidae tiene ω = 999 en el modelo de rama,
+  es decir, ninguna sustitución sinónima, lo que no aclara la dirección).
+- *CDC20* (CmC q = 0.016: ω de la clase divergente 0.0001 en Bovidae frente a 0.16-0.17 en el resto) apunta en la
+  misma dirección que su RELAX (k = 0.26), pero RELAX no es significativo tras BH.
+
+**Cautelas.**
+- Son las mismas secuencias analizadas con dos modelos: la coincidencia refuerza la lectura, pero no son pruebas
+  independientes.
+- Un error de alineamiento o de anotación en pocos codones puede producir estas señales: hay que revisar en
+  `alineamientos/` los sitios que más aportan en *STIM1* y *WEE2* antes de interpretarlas (la base de *STIM1* de *Sus
+  scrofa* ya se corrigió desde su genoma; sección 3).
+- La introgresión de llama en la alpaca (sección 5b) afecta a las ramas internas de Lamini, que entran en el grupo
+  de prueba de RELAX y en el clado Camelidae de CmC.
+- Es un curso con 21 genes elegidos de antemano: los q corrigen solo dentro de este conjunto.
+
+**Siguientes pasos posibles** (no lanzados): revisar los sitios de *STIM1* y *WEE2*; RELAX con `--models All` en esos
+dos genes para ver la distribución de ω de cada grupo; polarizar las sustituciones de linaje (paso 6); motivo PPxY de
+*WBP2NL* en los taxones nuevos, con el cambio de marco del gato y del facóquero (paso 8); *WBP2NL* del yak.
 
 ## Entornos
 

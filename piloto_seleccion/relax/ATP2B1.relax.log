@@ -1,0 +1,403 @@
+multiple-files: No
+
+Analysis Description
+--------------------
+RELAX (a random effects test of selection relaxation) uses a random
+effects branch-site model framework to test whether a set of 'Test'
+branches evolves under relaxed selection relative to a set of
+'Reference' branches (R), as measured by the relaxation parameter (K).
+Version 2.1 adds a check for stability in K estimates to try to mitigate
+convergence problems. Version 3 provides support for >2 branch sets.
+Version 3.1 adds LHC + Nedler-Mead initial fit phase and keyword
+support. Version 3.1.1 adds some bug fixes for better convergence.
+Version 4.0 adds support for synonymous rate variation. Version 4.1 adds
+further support for multiple hit models. Version 4.1.1 adds reporting
+for convergence diagnostics. Version 4.5 adds support for multiple
+datasets for joint testing. Version 4.6 adds support for branch- and
+site-level evidence ratio calculation. Version 4.7 adds support for
+error-sink options to accommodate sequencing/alignment errors.
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree, with at least two
+groups of branches defined using the {} notation (one group can be
+defined as all unlabeled branches)
+
+- __Citation__: RELAX: Detecting Relaxed Selection in a Phylogenetic Framework (2015).
+Mol Biol Evol 32 (3): 820-832
+
+- __Written by__: Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM /
+UCSD viral evolution g
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 4.7
+
+
+>code => Universal
+/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/ATP2B1.T1.relax.nwk
+/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/ATP2B1.T1.relax.nwk
+
+>Loaded a multiple sequence alignment with **33** sequences, **1220** codons, and **1** partitions from `/mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/piloto_seleccion/entradas/ATP2B1.fasta`
+
+>mode => Classic mode
+
+>test => Test
+
+>reference => Reference
+The number of points in the initial distributional guess for likelihood fitting (permissible range = [1,10000], default value = 250, integer): 
+>grid-size => 250
+The number of initial random guesses to 'seed' rate values optimization (permissible range = [1,25], default value = 1, integer): 
+>starting-points => 20
+
+
+### Branch sets for RELAX analysis
+
+>multiple-hits => Double+Triple
+
+* Selected 15 branches as the _Reference_ set: `Bison_bison, Bison_bonasus, Bos_grunniens, Bos_indicus, Bos_taurus, Bubalus_bubalis, Capra_hircus, Node11, Node12, Node13, Node14, Node17, Node19, Node23, Ovis_aries`
+
+* Selected 13 branches as the _Test_ set: `Camelus_bactrianus, Camelus_dromedarius, Camelus_ferus, Lama_glama, Lama_guanicoe, Node41, Node42, Node43, Node47, Node48, Node50, Vicugna_pacos, Vicugna_vicugna`
+* 35 branches are in the unclassified (nuisance) set: `Balaenoptera_musculus, Canis_lupus_familiaris, Ceratotherium_simum, Cervus_elaphus, Delphinapterus_leucas, Equus_caballus, Felis_catus, Giraffa_tippelskirchi, Hippopotamus_amphibius, Homo_sapiens, Manis_javanica, Moschus_berezovskii, Mus_musculus, Myotis_myotis, Node10, Node27, Node3, Node31, Node32, Node33, Node38, Node4, Node5, Node55, Node56, Node59, Node6, Node60, Node7, Node8, Node9, Odocoileus_virginianus, Phacochoerus_africanus, Sus_scrofa, Tursiops_truncatus`
+The number omega rate classes to include in the model (permissible range = [2,10], default value = 3, integer): 
+>rates => 3
+
+>models => Minimal
+
+>srv => Yes
+The number omega rate classes to include in the model (permissible range = [1,10], default value = 3, integer): 
+>syn-rates => 3
+
+>error-sink => No
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+
+### Deleted 3 zero-length internal branches: `Node19, Node48, Node55`
+* Log(L) = -14067.19, AIC-c = 28276.47 (71 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.438
+
+### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
+* Log(L) = -12431.13, AIC-c = 25016.55 (77 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.477
+* non-synonymous/synonymous rate ratio for *Reference* =   0.0344
+* non-synonymous/synonymous rate ratio for *Test* =   0.0364
+* non-synonymous/synonymous rate ratio for *Unclassified* =   0.0211
+
+### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
+* Log(L) = -12361.75, AIC-c = 24877.80 (77 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.478
+* non-synonymous/synonymous rate ratio for *Reference* =   0.0329
+* non-synonymous/synonymous rate ratio for *Test* =   0.0335
+* non-synonymous/synonymous rate ratio for *Unclassified* =   0.0182
+
+### Fitting the alternative model to test K != 1
+* Log(L) = -12184.96, AIC-c = 24562.37 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.01
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.018     |   20.130    |                                   |
+|        Negative selection         |     0.033     |   79.870    |                                   |
+|      Diversifying selection       |     2.133     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.019     |   20.130    |                                   |
+|        Negative selection         |     0.034     |   79.870    |                                   |
+|      Diversifying selection       |     2.111     |    0.000    |       Not supported by data       |
+
+
+### * Potential convergence issues due to flat likelihood surfaces; checking to see whether K > 1 or K < 1 is robustly inferred
+
+### * Attempt to fit an alternative direction of K
+* Log(L) = -12184.91, AIC-c = 24562.29 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.00
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   25.676    |                                   |
+|        Negative selection         |     0.033     |   74.324    |                                   |
+|      Diversifying selection       |     6.032     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   25.676    |                                   |
+|        Negative selection         |     0.033     |   74.324    |                                   |
+|      Diversifying selection       |     6.032     |    0.000    |       Not supported by data       |
+
+
+### Potential for highly unreliable K inference due to multiple local maxima in the likelihood function, treat results with caution 
+> Relaxation parameter reset to opposite mode of evolution from that obtained in the initial optimization.
+* Log(L) = -12184.91, AIC-c = 24562.29 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.00
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   25.676    |                                   |
+|        Negative selection         |     0.033     |   74.324    |                                   |
+|      Diversifying selection       |     6.032     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   25.676    |                                   |
+|        Negative selection         |     0.033     |   74.324    |                                   |
+|      Diversifying selection       |     6.032     |    0.000    |       Not supported by data       |
+
+
+### Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.462     |                                   |
+|               0.700               |    65.488     |                                   |
+|               2.842               |    19.050     |                                   |
+
+
+### Fitting the null (K := 1) model
+* Log(L) = -12184.91, AIC-c = 24560.27 (95 estimated parameters)
+* The following rate distribution for test/reference branches was inferred
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   26.533    |                                   |
+|        Negative selection         |     0.033     |   73.467    |                                   |
+|      Diversifying selection       |     6.032     |    0.000    |       Not supported by data       |
+
+
+### Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.462     |                                   |
+|               0.700               |    65.469     |                                   |
+|               2.842               |    19.069     |                                   |
+
+----
+## Test for relaxation (or intensification) of selection [RELAX]
+Likelihood ratio test **p =   1.0000**.
+>No significant evidence for relaxation (or intensification) of selection among **test** branches _relative_ to the **reference** branches at P<=0.05
+----
+
+
+### * Detected convergence issues (negative LRT). Refitting the alterative/null model pair from a new starting point
+* Log(L) = -12184.90, AIC-c = 24562.27 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.01
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.022     |   27.353    |                                   |
+|        Negative selection         |     0.033     |   72.647    |                                   |
+|      Diversifying selection       |    35.483     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.353    |                                   |
+|        Negative selection         |     0.034     |   72.647    |                                   |
+|      Diversifying selection       |    34.478     |    0.000    |       Not supported by data       |
+
+* Potential convergence issues due to flat likelihood surfaces; checking to see whether K > 1 or K < 1 is robustly inferred
+* Attempt to fit an alternative direction of K
+* Log(L) = -12184.90, AIC-c = 24562.26 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.00
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.938    |                                   |
+|        Negative selection         |     0.033     |   72.062    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.938    |                                   |
+|        Negative selection         |     0.033     |   72.062    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+
+### Potential for highly unreliable K inference due to multiple local maxima in the likelihood function, treat results with caution 
+> Relaxation parameter reset to opposite mode of evolution from that obtained in the initial optimization.
+* Log(L) = -12184.90, AIC-c = 24562.26 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.00
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.938    |                                   |
+|        Negative selection         |     0.033     |   72.062    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.938    |                                   |
+|        Negative selection         |     0.033     |   72.062    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.463     |                                   |
+|               0.700               |    65.459     |                                   |
+|               2.841               |    19.079     |                                   |
+
+Fitting the null (K := 1) model
+* Log(L) = -12184.90, AIC-c = 24560.25 (95 estimated parameters)
+* The following rate distribution for test/reference branches was inferred
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   27.776    |                                   |
+|        Negative selection         |     0.033     |   72.224    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.463     |                                   |
+|               0.700               |    65.459     |                                   |
+|               2.841               |    19.079     |                                   |
+
+----
+## Test for relaxation (or intensification) of selection [RELAX]
+Likelihood ratio test **p =   1.0000**.
+>No significant evidence for relaxation (or intensification) of selection among **test** branches _relative_ to the **reference** branches at P<=0.05
+----
+
+* Detected convergence issues (negative LRT). Refitting the alterative/null model pair from a new starting point
+* Log(L) = -12184.89, AIC-c = 24562.24 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.01
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.023     |   29.899    |                                   |
+|        Negative selection         |     0.033     |   70.101    |                                   |
+|      Diversifying selection       |     5.785     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.024     |   29.899    |                                   |
+|        Negative selection         |     0.034     |   70.101    |                                   |
+|      Diversifying selection       |     5.719     |    0.000    |       Not supported by data       |
+
+* Potential convergence issues due to flat likelihood surfaces; checking to see whether K > 1 or K < 1 is robustly inferred
+* Attempt to fit an alternative direction of K
+* Log(L) = -12184.89, AIC-c = 24562.25 (96 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.00
+* The following rate distribution was inferred for **test** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.024     |   33.675    |                                   |
+|        Negative selection         |     0.034     |   66.325    |                                   |
+|      Diversifying selection       |     5.798     |    0.000    |       Not supported by data       |
+
+* The following rate distribution was inferred for **reference** branches
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.024     |   33.675    |                                   |
+|        Negative selection         |     0.034     |   66.325    |                                   |
+|      Diversifying selection       |     5.798     |    0.000    |       Not supported by data       |
+
+> Restoring the original set of parameters (alternative optimization did not yield an improvement).
+Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.462     |                                   |
+|               0.699               |    65.450     |                                   |
+|               2.841               |    19.088     |                                   |
+
+Fitting the null (K := 1) model
+* Log(L) = -12184.89, AIC-c = 24560.24 (95 estimated parameters)
+* The following rate distribution for test/reference branches was inferred
+
+|          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
+|-----------------------------------|---------------|-------------|-----------------------------------|
+|        Negative selection         |     0.024     |   33.214    |                                   |
+|        Negative selection         |     0.034     |   66.786    |                                   |
+|      Diversifying selection       |    30.260     |    0.000    |       Not supported by data       |
+
+Partition-level rates for multiple-hit substitutions
+
+* 2H rate for **reference**:   0.0000
+* 2H rate for **test**:   0.0000
+* 2H rate for **unclassified**:   0.0000
+* 3H rate for **reference**:   0.0000
+* 3H rate for **test**:   0.0000
+* 3H rate for **unclassified**:   0.0000
+* The following rate distribution for site-to-site **synonymous** rate variation was inferred
+
+|               Rate                | Proportion, % |               Notes               |
+|-----------------------------------|---------------|-----------------------------------|
+|               0.000               |    15.462     |                                   |
+|               0.699               |    65.450     |                                   |
+|               2.841               |    19.088     |                                   |
+
+----
+## Test for relaxation (or intensification) of selection [RELAX]
+Likelihood ratio test **p =   0.9473**.
+>No significant evidence for relaxation (or intensification) of selection among **test** branches _relative_ to the **reference** branches at P<=0.05
+----
+

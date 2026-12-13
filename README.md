@@ -39,7 +39,7 @@ El registro del piloto de selección está en
    particiones (`-p`); factores de concordancia gCF y sCF (`--scfl`).
 6. **Contrastes del árbol de especies** (`a14`-`a16`). ASTRAL-IV, wASTRAL, concatenado sin ITPR y prueba AU de
    cuatro topologías.
-7. **Selección: piloto de 7 h** (`a17`, `a18`).
+7. **Selección: piloto de 7 h y corrida completa** (`a17`-`a19`).
    - codeml: M0, modelo de rama con las troncales de Camelidae y Bovidae, modelo C de clados frente a M2a_rel, y
      sensibilidad a la topología.
    - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
@@ -54,15 +54,14 @@ El registro del piloto de selección está en
   Laurasiatheria y no afecta a las ramas que se prueban.
 - **Alpaca + *Lama*** probablemente refleja la introgresión de llama en la alpaca, no la historia de las especies.
   Las sustituciones dentro de Lamini deben leerse con cautela.
-- **Selección (piloto de 7 h, resultados preliminares).**
-  - codeml terminó los 168 análisis; RELAX, 10 de 21 genes.
-  - Modelo de rama: ningún gen pasa q < 0.05.
-  - Modelo C de clados frente a M2a_rel: 4 genes con q = 0.016. Solo el de *STIM1* es estable entre réplicas
-    (clase divergente de Camelidae con ω ≈ 1).
-  - RELAX: ningún gen con q < 0.3 por ahora.
-  - Dos réplicas no bastan: en 22 pares la verosimilitud difiere. La corrida completa necesita al menos 5.
-  - Con 33 taxones cada análisis tarda 12 a 15 veces más que con 14. Lo pendiente se estima en 12-16 h.
-  - Detalle en `LEEME.md` (sección 6) y en `piloto_seleccion/resultados/RESUMEN.md`.
+- **Selección (piloto de 7 h y corrida completa; 294 análisis de codeml y 21 genes de RELAX).**
+  - Modelo de rama (troncales de Camelidae y Bovidae): ningún gen pasa q < 0.05.
+  - Modelo C de clados frente a M2a_rel: *STIM1*, *CDC20*, *WEE2* y *ATP2A2* con q = 0.016. El óptimo se repite en
+    varias de las 5 réplicas. El de *ATP2A2* descansa en el 0.2 % de los sitios.
+  - RELAX (Camelidae frente a Bovidae): *WEE2* (k = 3.1, q = 0.0003) y *STIM1* (k = 0.45, q = 0.003).
+  - Las dos pruebas coinciden: en *STIM1*, relajación de la restricción en camélidos (ω ≈ 1 en su clase divergente);
+    en *WEE2*, restricción más fuerte en camélidos que en bóvidos. Falta revisar los sitios que sostienen ambas señales.
+  - Detalle y cautelas en `LEEME.md` (secciones 6 y 6b) y en `piloto_seleccion/resultados/RESUMEN.md`.
 
 ## Cómo comprobarlo
 
@@ -73,7 +72,8 @@ El registro del piloto de selección está en
   ```
 - **Registro de ejecución.**
   - `piloto_seleccion/registro/codeml.tsv` y `relax.tsv`: inicio, fin, segundos y estado de cada análisis.
-  - `registro/entorno.txt`: máquina, versiones y huella del binario de codeml.
+  - `registro/entorno.txt`: máquina, versiones y huella del binario de codeml, para el piloto y para la corrida
+    completa ("fase: completa").
   - `registro/consola.txt`: salida de consola.
 - **Recalcular las pruebas** desde las salidas sin volver a correr nada:
   ```bash

@@ -1,0 +1,19 @@
+CODONML in paml version 4.10.10, 27 Jan 2026
+
+
+     4224 bytes for distance
+   660752 bytes for conP
+    16248 bytes for fhK
+  5000000 bytes for space
+
+TREE #  1
+(1, 2, ((((((((((((4, 15), (16, (18, 19))), 17), (5, 6)), 27), (24, 25)), 26), (((7, 22), 23), 21)), (3, 20)), (((8, 9), 10), ((11, (13, 14)), 12))), 33), ((28, 29), ((30, 31), 32))));   MP score: 1583
+ 10241656 bytes for conP, adjusted
+
+ntime & nrate & np:    63     3    68
+Qfactor_NS = 7.177325
+Out..
+lnL  = -11735.078157
+12358 lfun, 49432 eigenQcodon, 2335662 P(t)
+
+Time used: 16:32
