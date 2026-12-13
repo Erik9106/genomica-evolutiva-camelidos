@@ -26,3 +26,4 @@ __pycache__/
 # errors.log que HyPhy deja en la carpeta desde la que se lanza; los errores de cada trabajo quedan en su
 # <GEN>.<analisis>.log
 errors.log
+huecos/toga/

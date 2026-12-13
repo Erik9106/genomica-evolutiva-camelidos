@@ -1,5 +1,9 @@
 """a25. Los dos huecos de la matriz, buscados en el genoma: ACTL9 de Equus caballus y WBP2NL de Bos grunniens.
 
+AVISO (a27): la conclusion «pseudogen en Equus» de este guion es falsa. miniprot se corrio con -N 1 y en ventanas
+que no incluian las demas copias. LOC100064595 es solo la copia degradada; Equus tiene copias intactas de ACTL9
+(LOC100064420 y LOC111774307 en el caballo). Ver a27_actl9_copias.py.
+
 Modelos (NCBI Datasets, unico gen anotado por especie; huecos/ncbi/):
   - ACTL9 de caballo: LOC100064595, XP_005614791.2 (416 aa), gen sin intrones en NC_091690.1 (TB-T2T,
     GCF_041296265.1). Comprobaciones: encadenado del CDS de RefSeq sobre el locus, miniprot de ACTL9 de 5
@@ -91,8 +95,9 @@ if sys.argv[1] == "analizar":
                   f"{len(ns)} N insertadas por RefSeq en {len(dd)} sitios del CDS (nt {ns}) para compensar cambios de marco",
                   " | ".join(mp),
                   "; ".join(f"{a}-{b} {ident_aln(al, a, b):.2f}" for a, b in pares),
-                  "PSEUDOGEN (lesiones compartidas con E. przewalskii y E. asinus: ver actl9_lesiones_equidos.csv; "
-                  + " | ".join(eq) + "): no se incorpora"])
+                  "COPIA DEGRADADA (lesiones compartidas con E. przewalskii y E. asinus: ver actl9_lesiones_equidos.csv; "
+                  + " | ".join(eq) + "): no se incorpora. CORREGIDO EN a27: no es el unico ACTL9 de Equus; hay copias "
+                  "intactas (huecos/copias/copias_actl9.csv)"])
     # --- WBP2NL del yak y de B. mutus
     for acc, xm, sec, ens in [("XP_086260487.1", "XM_086404361.1", "NC_141169.1", "GCF_055505025.1 (Bosgru_T2T1.0)"),
                               ("XP_005907247.2", "XM_005907185.2", "NC_091621.1", "GCF_027580195.1 (NWIPB_WYAK_1.1)")]:

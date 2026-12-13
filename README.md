@@ -15,13 +15,13 @@ El registro del piloto de selección está en
 
 | Carpeta | Contenido |
 |---|---|
-| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a26`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
+| `scripts/` | Todos los guiones, numerados en el orden en que se ejecutan (`a01` a `a27`). Los `.py` corren en Python 3 sin dependencias externas; los `*_wsl.sh`, en Linux (WSL2) |
 | `datos_ncbi/` | Descarga de NCBI Datasets (API REST v2): ortólogos, tabla de genes y paquete con proteína, CDS y locus |
 | `base/` | Los 19 taxones de partida (14 del proyecto previo, con *Bos taurus* corregida contra su genoma, y 5 bóvidos) |
 | `seleccion/` | Elección de isoforma, procedencia de cada secuencia y correcciones hechas desde el genoma |
 | `locus/` | Contraste de cada secuencia con el locus de su propio genoma (miniprot y encadenado exacto del CDS) |
 | `locus_camelidos/` | Contraste de las 147 secuencias de camélidos (del proyecto previo) con su genoma |
-| `huecos/` | Los dos huecos de la matriz frente al genoma (*ACTL9* de caballo, *WBP2NL* del yak) |
+| `huecos/` | Los dos huecos de la matriz frente al genoma (*ACTL9* de caballo, *WBP2NL* del yak) y las copias de *ACTL9* en *Equus* (`copias/`) |
 | `sustituciones/` | Paso 6: sustituciones de linaje polarizadas (reconstrucción ancestral de IQ-TREE y dominios de UniProt) |
 | `reconstruccion/` | Genes reconstruidos desde el genoma cuando la anotación no los tenía o estaban mal |
 | `final/` | Matriz final: proteína y CDS de 21 genes × 33 taxones |
@@ -48,8 +48,8 @@ El registro del piloto de selección está en
    - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
 8. **Contraste de los camélidos con su genoma** (`a24`). Las 147 secuencias de camélidos vienen del proyecto previo:
    83 modelos RefSeq contra su locus y 64 reconstrucciones contra su ensamblaje (blastn y encadenado exacto).
-9. **Huecos de la matriz** (`a25`). *WBP2NL* del yak entra; *ACTL9* de caballo es un pseudogén compartido por los
-   équidos.
+9. **Huecos de la matriz** (`a25`, `a27`). *WBP2NL* del yak entra. En *ACTL9* de caballo, el modelo usado es una
+   copia degradada; *Equus* tiene otras copias intactas (`a27`).
 10. **Sustituciones de linaje** (`a26`). Criterio estricto y reconstrucción ancestral (IQ-TREE, árbol T1), con los
     grupos externos de Laurasiatheria.
 
@@ -66,8 +66,15 @@ El registro del piloto de selección está en
     base saltada.
   - *STIM1* y *WEE2* no cambian, y la selección no se repite.
 - **Huecos** (`a25`, `LEEME.md` sección 8): el modelo de *WBP2NL* del yak leía a través de su parada propia; con
-  313 aa entra en la matriz. *ACTL9* es un pseudogén en *Equus*: 2 paradas y 5 cambios de marco que comparten el
-  caballo, el caballo de Przewalski y el burro. Es el único hueco que queda.
+  313 aa entra en la matriz. En *ACTL9*, el modelo del caballo (LOC100064595) es una copia degradada, con
+  lesiones que comparten los équidos.
+- ***ACTL9* en *Equus*** (`a27`, `LEEME.md` sección 10; corrige a `a25`): el gen no se perdió.
+  - Está amplificado en tándem: el caballo tiene dos copias con ORF intacto de 416 aa (LOC100064420 y LOC111774307),
+    y el burro seis.
+  - Su identidad con el rinoceronte es de 0.84-0.86.
+  - Ensembl anota esas copias como codificantes y la degradada como pseudogén.
+  - No hay literatura sobre *ACTL9* en équidos.
+  - Queda por elegir con qué copia se rellena el hueco.
 - **Sustituciones de linaje con los grupos externos** (`a26`, `LEEME.md` sección 9):
   - 74 de las 75 sustituciones de Camelidae de la matriz de 23 siguen siendo cambios en la troncal de los camélidos
     (PP ≥ 0.9). En 49, ningún otro de los 33 taxones tiene el residuo derivado; en 25 hay convergencia en algún grupo

@@ -1,0 +1,17 @@
+gene_id,especie,simbolo,proteina,modelo_corregido,ident_Ceratotherium_simum,ident_Canis_lupus_familiaris,ident_Bos_taurus,ident_Homo_sapiens,clase
+100064420,Equus caballus,LOC100064420,XP_014597106.3,no,0.844,0.829,0.834,0.796,B (conservada)
+111774307,Equus caballus,LOC111774307,XP_023501301.2,no,0.856,0.841,0.846,0.81,B (conservada)
+100064595,Equus caballus,LOC100064595,XP_005614791.2,si,0.704,0.707,0.714,0.673,A (degradada)
+111774306,,,,no,,,,,sin proteina RefSeq
+103543096,Equus przewalskii,LOC103543096,XP_008508229.2,no,0.861,0.846,0.849,0.812,B (conservada)
+103540907,Equus przewalskii,LOC103540907,,no,,,,,sin proteina RefSeq
+103545412,,,,no,,,,,sin proteina RefSeq
+139041091,Equus asinus,LOC139041091,XP_070346341.1,no,0.851,0.839,0.841,0.805,B (conservada)
+139041090,Equus asinus,LOC139041090,XP_070346340.1,no,0.853,0.844,0.841,0.805,B (conservada)
+139041089,Equus asinus,LOC139041089,XP_070346339.1,no,0.849,0.839,0.837,0.8,B (conservada)
+139041088,Equus asinus,LOC139041088,XP_070346338.1,no,0.853,0.841,0.841,0.805,B (conservada)
+139039715,Equus asinus,LOC139039715,XP_014696668.3,no,0.844,0.829,0.832,0.8,B (conservada)
+106844479,Equus asinus,LOC106844479,XP_014717417.2,si,0.68,0.689,0.689,0.655,A (degradada)
+106831147,Equus asinus,LOC106831147,XP_070346337.1,no,0.853,0.841,0.841,0.805,B (conservada)
+124252068,Equus quagga,ACTL9,XP_046541118.1,si,0.707,0.712,0.714,0.678,A (degradada)
+124232270,Equus quagga,LOC124232270,XP_046505192.1,si,0.851,0.837,0.844,0.803,B (conservada)

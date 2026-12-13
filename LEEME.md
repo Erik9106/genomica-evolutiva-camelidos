@@ -20,12 +20,12 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 
 - **Beluga en vez de orca**: las dos tienen los 21 genes y coinciden con su genoma. *Delphinapterus* (Monodontidae) rompe
   la rama de Odontoceti fuera de la familia de *Tursiops* (Delphinidae). La orca se descargó y contrastó igualmente.
-- **Huecos de la matriz**: *ACTL9* de *Equus* (único modelo, LOC100064595, con paradas en los codones 33 y 73) y
+- **Huecos de la matriz**: *ACTL9* de *Equus* (modelo LOC100064595, con paradas en los codones 33 y 73) y
   *WBP2NL* de *Bos grunniens* (heredado). El resto está completo: 21 genes × 33, menos esos dos.
   - Revisados después contra el genoma (sección 8). *WBP2NL* del yak entra con 313 aa: el modelo leía a través de su
     parada propia.
-  - *ACTL9* es un pseudogén en *Equus*, con lesiones compartidas por el caballo, el caballo de Przewalski y el burro.
-    Es el único hueco que queda, y es una pérdida real.
+  - *ACTL9*: LOC100064595 es una copia degradada, pero *Equus* tiene otras copias intactas (sección 10, que corrige
+    la conclusión «pseudogén» de la sección 8). Sigue siendo un hueco hasta elegir qué copia entra.
 - Procedencia de cada secuencia: `seleccion/procedencia_33.csv`.
 
 ## 2. Pasos y guiones (`scripts/`, rutas resueltas en `comun.py`)
@@ -55,7 +55,8 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
 | `a23_preparar_ramasitio.py` + `a23_ramasitio_wsl.sh` | modelo A de rama-sitio de codeml en la troncal de Bovidae de *WEE2* (comprobación de aBSREL) | `piloto_seleccion/sensibilidad/codeml/WEE2_ramasitio/` |
 | `a24_camelidos_genoma.py` + `a24_camelidos_wsl.sh` | contraste de las 147 secuencias de camélidos con su genoma: locus RefSeq (miniprot y encadenado) para las 83 XP_, blastn y encadenado sobre el ensamblaje para las 64 reconstrucciones; corrección de la matriz del curso | `locus_camelidos/`, `seleccion/correcciones_camelidos.csv` |
-| `a25_huecos_genoma.py` | los dos huecos frente al genoma: *ACTL9* de caballo (pseudogén, lesiones compartidas por los équidos) y *WBP2NL* del yak (instalado hasta su parada propia); realineado de *WBP2NL* y enmascarado de marco del gato | `huecos/` |
+| `a25_huecos_genoma.py` | los dos huecos frente al genoma: *ACTL9* de caballo (copia degradada; la conclusión «pseudogén» la corrige a27) y *WBP2NL* del yak (instalado hasta su parada propia); realineado de *WBP2NL* y enmascarado de marco del gato | `huecos/` |
+| `a27_actl9_copias.py` | las copias de *ACTL9* en *Equus*: región del caballo T2T, productos de NCBI, ORF, identidad con grupos externos y clasificación de TOGA | `huecos/copias/`, `huecos/toga/` (fuera de git) |
 | `a26_sustituciones_linaje.py` + `a26_asr_wsl.sh` | paso 6: sustituciones de linaje con 33 taxones, con el criterio estricto del 09 y con reconstrucción ancestral de IQ-TREE sobre T1; seguimiento de las 75 + 13 del 09; dominios de UniProt | `sustituciones/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
@@ -554,7 +555,8 @@ Guion `a25_huecos_genoma.py` (pasos `equidos`, `analizar`, `instalar` y `marco_g
     que se restituye el enmascarado anterior (170-236) con el paso `marco_gato`. **Si se repite a10, hay que repetir
     `marco_gato`.**
 
-**2. *ACTL9* de caballo: pseudogén en *Equus*; el hueco se mantiene.**
+**2. *ACTL9* de caballo: la copia del modelo es un pseudogén; el hueco se mantiene.** *Corregido en la sección 10:
+la conclusión de que* ACTL9 *se perdió en* Equus *es falsa; lo que sigue vale solo para la copia LOC100064595.*
 - El único modelo, `XP_005614791.2` (LOC100064595, gen sin intrones, ensamblaje TB-T2T), tiene paradas en los codones
   33 y 73. Además, RefSeq insertó 7 N en 5 sitios del CDS para compensar cambios de marco.
 - miniprot de *ACTL9* de rinoceronte, perro, gato, *Bos* y humano sobre el locus da 5-7 cambios de marco, paradas e
@@ -565,10 +567,11 @@ Guion `a25_huecos_genoma.py` (pasos `equidos`, `analizar`, `instalar` y `marco_g
   - miniprot da el mismo cuadro (6-11 cambios de marco, identidad de ~0.70);
   - el contexto de 13 nt de cada lesión del caballo está en el burro (9 de 9) y en Przewalski (8 de 9; el noveno
     difiere por una base vecina).
-  - *ACTL9* se perdió antes de que *Equus* se diversificara. El rinoceronte, el otro perisodáctilo, lo tiene intacto.
+  - Esta copia se degradó antes de que *Equus* se diversificara.
 - El BLAST remoto contra `refseq_genomes` no salió de la cola de NCBI en 20 min; se usó la sintenia.
-- **No se incorpora**: es un pseudogén, y en los modelos de selección añadiría una rama sin restricción. Que no esté
-  es en sí un dato: una pérdida génica en *Equus* (`seleccion/procedencia_33.csv`).
+- **No se incorpora**: es un pseudogén, y en los modelos de selección añadiría una rama sin restricción.
+- **Error de esta sección:** miniprot se corrió con `-N 1` (solo el mejor alineamiento) y las ventanas de Przewalski y
+  del burro no incluían las demás copias. Ver la sección 10.
 
 **Efecto en lo ya corrido.** Los árboles y la selección de *WBP2NL* se hicieron sin el yak y con el alineamiento
 anterior, y no se repiten: *WBP2NL* no tenía ninguna señal.
@@ -639,6 +642,47 @@ Se adaptó `../scripts/09_sustituciones_linaje.py`, que no se modificó. Unos 2 
   - En la troncal de Camelidae, la PP alta se apoya en grupos externos lejanos, porque Tylopoda no tiene otra familia
     viva.
   - Los modelos estructurales (5.2.5 de la tesis) no existen; los dominios salen de UniProt.
+
+## 10. Las copias de *ACTL9* en *Equus* (13 de diciembre de 2026; corrige la sección 8)
+
+Guion `a27_actl9_copias.py` (pasos `descargar` y `analizar`; miniprot y MAFFT en WSL). Salidas en `huecos/copias/`.
+Las tablas crudas de TOGA quedan en `huecos/toga/`, fuera de git.
+
+**Resultado: *Equus* no perdió *ACTL9*.** Tiene el gen amplificado en tándem en el cromosoma 7, y LOC100064595, la
+copia que se usó como modelo, es la única degradada.
+- **NCBI anota 16 genes «actin-like protein 9» en *Equus*:** 3 en caballo (TB-T2T), 3 en Przewalski, 7 en burro y
+  2 en cebra (`copias_actl9.csv`).
+- **Hay dos clases de copia:**
+  - **Clase A, degradada.** LOC100064595 en caballo, LOC106844479 en burro y el gen que NCBI llama *ACTL9* en la
+    cebra. Son todos modelos «corrected» de RefSeq, con una identidad de 0.68-0.71 con los grupos externos.
+  - **Clase B, conservada.** En el caballo son LOC100064420 (`XP_014597106.3`) y LOC111774307 (`XP_023501301.2`),
+    sin corrección de RefSeq. A esta clase pertenecen también 1 copia de Przewalski, 6 del burro y 1 de la cebra.
+    Su identidad es de 0.84-0.86 con el rinoceronte y de 0.80-0.81 con el humano, en el rango de los pares
+    funcionales de la matriz (rinoceronte-perro 0.81).
+- **Sobre el genoma del caballo T2T** (NC_091690.1, región 54.90-55.40 Mb), las dos copias B tienen un ORF de 416 aa
+  sin interrupciones, que empiezan en 54,995,657 y 55,137,237 (`orf_caballo_T2T.csv`). miniprot `-N 20` las alinea
+  sin cambios de marco.
+- **Ensembl (EquCab3)** anota las dos copias B como `protein_coding` y la A (7:54,772,786) como `pseudogene`.
+- **TOGA** (Kirilenko et al. 2023, referencia hg38; `toga_actl9.csv`):
+  - Przewalski: una copia B intacta y ortóloga 1:1.
+  - Burro HLequAsi1: una copia B intacta y ortóloga 1:1.
+  - Caballo EquCab3: las dos copias B salen como «pérdida incierta», con una deleción de 2 pb en cada una. Ninguna
+    de las dos deleciones está en el T2T.
+  - Cebras y el otro burro: solo proyecta la copia A, que da por perdida.
+  - TOGA tampoco es fiable aquí para el rinoceronte (faltante o perdido en 5 de 6 ensamblajes): es un gen de un solo
+    exón y con muchas copias.
+- **Literatura** (PubMed, Consensus y Scholar Gateway): no hay ningún trabajo sobre *ACTL9* en équidos, ni sobre
+  pérdida ni sobre duplicación. Lo publicado es la función en el espermatozoide humano y de ratón:
+  - *ACTL9* forma con ACTL7A, ACTRT1 y ACTRT2 un complejo de la teca perinuclear;
+  - sus variantes bialélicas causan fallo de fecundación (Dai et al. 2021, AJHG, doi:10.1016/j.ajhg.2021.02.004; Zhang
+    et al. 2022, Development, doi:10.1242/dev.200489).
+- **Qué falta verificar:**
+  - Que las copias B se expresan en testículo (RNA-seq), y cuál.
+  - Que las deleciones de 2 pb de EquCab3 no son reales en la población. Esto requiere llamado de variantes sobre
+    lecturas de varios caballos, con cuidado de mapeo: las copias B se parecen un 97-99 % entre sí. Ensembl no tiene
+    variantes registradas en ellas, lo que indica que las lecturas cortas no se asignan bien a cada copia.
+  - Con qué copia ocupar el hueco de la matriz. Todas las copias B son co-ortólogas del *ACTL9* de los demás
+    mamíferos, así que es una decisión de diseño.
 
 ## Entornos
 
