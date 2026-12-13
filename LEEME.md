@@ -46,6 +46,7 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a17_preparar_seleccion.py` + `a17_piloto_wsl.sh` | piloto de selección con límite de 7 h: codeml (M0, modelo de rama con las troncales de Camelidae y Bovidae, CmC frente a M2a_rel, rama con T4) y RELAX (Camelidae frente a Bovidae) | `piloto_seleccion/` |
 | `a18_resumir_piloto.py` | LRT, BH, k de RELAX, réplicas que alcanzan el óptimo, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
 | `a19_preparar_completo.py` + `a19_completo_wsl.sh` | corrida completa: 3 réplicas más de CmC y M2a_rel, RELAX de los 11 genes pendientes | `piloto_seleccion/` |
+| `a20_sitios.py` | sitios que sostienen las señales de *STIM1* y *WEE2*: aporte por sitio a CmC y RELAX, controles de calidad y de linaje | `piloto_seleccion/resultados/sitios/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -316,9 +317,76 @@ Los otros 17 genes, q ≥ 0.25.
   de prueba de RELAX y en el clado Camelidae de CmC.
 - Es un curso con 21 genes elegidos de antemano: los q corrigen solo dentro de este conjunto.
 
-**Siguientes pasos posibles** (no lanzados): revisar los sitios de *STIM1* y *WEE2*; RELAX con `--models All` en esos
+**Siguientes pasos posibles** (no lanzados): ~~revisar los sitios de *STIM1* y *WEE2*~~ (hecho, sección 6c); RELAX con `--models All` en esos
 dos genes para ver la distribución de ω de cada grupo; polarizar las sustituciones de linaje (paso 6); motivo PPxY de
 *WBP2NL* en los taxones nuevos, con el cambio de marco del gato y del facóquero (paso 8); *WBP2NL* del yak.
+
+## 6c. Revisión de los sitios de *STIM1* y *WEE2* (13 de diciembre de 2026)
+
+Guion `a20_sitios.py`; tablas en `piloto_seleccion/resultados/sitios/` (`SITIOS.md` y un CSV por gen con todos los
+codones). Para cada codón:
+- **CmC.** Aporte del sitio al LRT, calculado con la lnL de cada sitio (`lnf`) de la mejor réplica de CmC y de
+  M2a_rel. La suma de todos los sitios da el LRT.
+- **RELAX.** Evidence ratio del sitio (2 ln ER).
+- **Residuos** de Camelidae, Bovidae y el resto.
+- **Marcas** de los controles de alineamiento (a10) y de correcciones desde el genoma.
+
+Además, controles de calidad y de linaje:
+- cambios exclusivos de cada especie: un exceso es la huella de error de secuencia de los NP_ de *Bos* y *Sus*;
+- diferencias de aminoácido y sinónimas por par dentro de cada grupo;
+- en qué linaje cae cada cambio, polarizado con el grupo externo.
+
+**Ninguna especie de camélido ni de bóvido muestra la huella de error de secuencia.** Los camélidos tienen 0 cambios
+de aminoácido exclusivos en *STIM1* y como mucho 2 en *WEE2*; el máximo de los bóvidos es *Bubalus* en *WEE2*, con 9
+(y 5 sinónimos), en su rama larga. En *STIM1*, ningún sitio principal cae en un tramo marcado por el control de a10. En
+*WEE2*, varios caen en tramos marcados del ratón (que cubren casi todo el gen), de *Myotis* o del pangolín. Son tramos
+de divergencia en el mismo marco, que se conservaron, y no afectan a camélidos ni bóvidos.
+
+**STIM1: la señal es frágil y depende de la discordancia alpaca-llama.**
+- **Concentración.** El LRT de CmC (11.8) se concentra en pocos sitios: los 5 primeros suman 11.4. En RELAX solo 15
+  sitios tienen 2 ln ER > 0.1, y 12 de los 15 principales coinciden con los de CmC.
+- **Los dos sitios que más pesan en las dos pruebas** son el 441 (N→S) y el 604 (S→T): aportan 3.5 y 3.1 al LRT, y
+  su 2 ln ER es de 7.7 cada uno, el doble que cualquier otro. Los residuos derivados los tienen **solo la alpaca y la
+  llama**, no la vicuña ni el guanaco.
+  - En el árbol fijo (T1) la alpaca es hermana de guanaco + llama, así que ese patrón exige dos cambios paralelos.
+  - Es el patrón de la introgresión de llama en la alpaca (sección 5b). Los cambios que no siguen el árbol inflan ω
+    en las ramas donde se colocan (hemiplasia; Mendes y Hahn 2016).
+  - **Sin esos dos sitios, el LRT de CmC baja a 5.2 (p ≈ 0.07)**. Es una resta directa, sin reoptimizar.
+- **El resto de la señal** son cambios coherentes con el árbol:
+  - **en la troncal de Camelidae** (los 7 camélidos comparten el residuo derivado): 23 L→F, 43 A→E, 52 P→L, 101 V→A,
+    525 M→T, 529 Q→L, 558 I→M, 600 P→L y 608 H→T, varios en la región C-terminal (codones 525-608). En 23, 525 y 558
+    el residuo derivado aparece también en 2 o 3 taxones fuera de Camelidae;
+  - **entre Camelini y Lamini**: 7, 28, 533 y 542.
+- **Los bóvidos casi no cambian *STIM1*.** Su cociente de aminoácido / sinónimas por par es 0.06, frente a 0.40 en
+  camélidos. Por eso RELAX y CmC ven a los camélidos "relajados" en comparación.
+- **Lectura:** hay una aceleración moderada de los cambios de aminoácido en la troncal de los camélidos, pero la
+  significación de CmC descansa en dos sitios que contradicen el árbol. No se sostiene como resultado robusto.
+
+**WEE2: la señal es difusa y la producen los bóvidos, no los camélidos.**
+- **Difusa.** 116 sitios aportan más de 0.1 al LRT de CmC. Sin los dos principales queda en 11.5 (p ≈ 0.003). En
+  RELAX, 511 sitios tienen 2 ln ER > 0.1.
+- **Lo que la produce es la evolución de aminoácidos en Bovidae**:
+  - por par, los bóvidos tienen 26.2 diferencias de aminoácido y 15.7 sinónimas (cociente 1.67); los camélidos, 4.1 y
+    16.0 (0.26);
+  - Bovidae tiene 45 sitios con residuo exclusivo y Camelidae, 13.
+- **Los cambios de Bovidae siguen la filogenia** y se reparten en varios linajes: 14 en la troncal de *Bos* +
+  *Bison*, 13 en Caprinae (*Capra* + *Ovis*), 7 en la troncal de Bovini y 9 en *Bubalus*. Se concentran en los
+  extremos N y C de la proteína (codones 1-100 y 451-550). Varias especies independientes comparten cada cambio: no
+  es un error de una secuencia.
+- **Lectura:** RELAX da k = 3.1 porque compara Camelidae con un grupo de referencia acelerado. Los camélidos
+  evolucionan con normalidad; lo excepcional es Bovidae, con relajación o selección positiva en varios de sus linajes.
+  La pregunta adecuada es otra: Bovidae como grupo de prueba frente a los demás rumiantes.
+
+**Límites.**
+- Las secuencias de camélidos vienen del OE1 y en este bloque no se contrastaron con su genoma (sección 3).
+- Los aportes por sitio no se reoptimizan: sirven para ordenar sitios y estimar la dependencia, no como prueba nueva.
+
+**Pruebas de sensibilidad propuestas** (no lanzadas; tiempos medidos en las corridas anteriores):
+1. *STIM1* sin *Vicugna pacos*: CmC y M2a_rel con 5 réplicas (unos 15-20 min con 10 procesos) y RELAX (unas 2 h).
+2. *WEE2*: RELAX con Bovidae como prueba y los demás rumiantes como referencia (1-1.5 h), y aBSREL sobre las ramas
+   de Bovidae para ver en cuáles hay selección episódica (1-2 h).
+
+Juntas, unas 2-3 h de máquina.
 
 ## Entornos
 
