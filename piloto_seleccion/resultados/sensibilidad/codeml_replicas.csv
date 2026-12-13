@@ -1,0 +1,11 @@
+caso,analisis,replica,estado,segundos,lnL
+STIM1_sin_alpaca,CmC,r0,ok,798,-7926.317864
+STIM1_sin_alpaca,CmC,r1,ok,922,-7926.317864
+STIM1_sin_alpaca,CmC,r2,ok,732,-7926.317864
+STIM1_sin_alpaca,CmC,r3,ok,769,-7926.317864
+STIM1_sin_alpaca,CmC,r4,ok,858,-7937.230763
+STIM1_sin_alpaca,M2a_rel,r0,ok,804,-7930.553069
+STIM1_sin_alpaca,M2a_rel,r1,ok,670,-7930.553069
+STIM1_sin_alpaca,M2a_rel,r2,ok,748,-7930.553069
+STIM1_sin_alpaca,M2a_rel,r3,ok,642,-7930.553069
+STIM1_sin_alpaca,M2a_rel,r4,ok,1006,-7937.230821

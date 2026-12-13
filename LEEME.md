@@ -47,6 +47,8 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a18_resumir_piloto.py` | LRT, BH, k de RELAX, réplicas que alcanzan el óptimo, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
 | `a19_preparar_completo.py` + `a19_completo_wsl.sh` | corrida completa: 3 réplicas más de CmC y M2a_rel, RELAX de los 11 genes pendientes | `piloto_seleccion/` |
 | `a20_sitios.py` | sitios que sostienen las señales de *STIM1* y *WEE2*: aporte por sitio a CmC y RELAX, controles de calidad y de linaje | `piloto_seleccion/resultados/sitios/` |
+| `a21_preparar_sensibilidad.py` + `a21_sensibilidad_wsl.sh` | pruebas de sensibilidad: *STIM1* sin alpaca (CmC, M2a_rel, RELAX); *WEE2* con RELAX Bovidae frente a los demás rumiantes y aBSREL en Bovidae | `piloto_seleccion/sensibilidad/` |
+| `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
 
@@ -381,12 +383,65 @@ de divergencia en el mismo marco, que se conservaron, y no afectan a camélidos 
 - Las secuencias de camélidos vienen del OE1 y en este bloque no se contrastaron con su genoma (sección 3).
 - Los aportes por sitio no se reoptimizan: sirven para ordenar sitios y estimar la dependencia, no como prueba nueva.
 
-**Pruebas de sensibilidad propuestas** (no lanzadas; tiempos medidos en las corridas anteriores):
+**Pruebas de sensibilidad propuestas** (lanzadas después; resultados en la sección 6d):
 1. *STIM1* sin *Vicugna pacos*: CmC y M2a_rel con 5 réplicas (unos 15-20 min con 10 procesos) y RELAX (unas 2 h).
 2. *WEE2*: RELAX con Bovidae como prueba y los demás rumiantes como referencia (1-1.5 h), y aBSREL sobre las ramas
    de Bovidae para ver en cuáles hay selección episódica (1-2 h).
 
 Juntas, unas 2-3 h de máquina.
+
+## 6d. Pruebas de sensibilidad de *STIM1* y *WEE2* (13 de diciembre de 2026)
+
+Guiones `a21_preparar_sensibilidad.py` (entradas, árboles marcados y ctl), `a21_sensibilidad_wsl.sh` (10 procesos de
+codeml y 3 trabajos de HyPhy de 4 hilos) y `a22_resumir_sensibilidad.py`. Mismos ajustes que la corrida completa:
+5 réplicas de CmC y M2a_rel con distinto ω inicial; HyPhy con `--multiple-hits Double+Triple --srv Yes`; RELAX en
+modo clásico con `--models Minimal` y 20 puntos de inicio. Entradas y su sha256 en `piloto_seleccion/sensibilidad/entradas/`;
+registro de tiempos y entorno en `piloto_seleccion/sensibilidad/registro/`; resumen en
+`piloto_seleccion/resultados/sensibilidad/SENSIBILIDAD.md`.
+
+**Tiempos** (13:13-14:35, 81 min): codeml de 11 a 17 min por réplica; aBSREL 9 min; RELAX de *STIM1* 66 min y de
+*WEE2* 82 min. Las estimaciones previas (2-3 h) se quedaron largas.
+
+**1. *STIM1* sin *Vicugna pacos* (32 taxones).** Quitar la alpaca elimina la discordancia alpaca-llama de la sección 6c.
+
+| | Con alpaca | Sin alpaca |
+|---|---|---|
+| CmC frente a M2a_rel: LRT (p) | 11.79 (0.0028) | 8.47 (0.015) |
+| ω de la clase divergente: fondo / Camelidae / Bovidae | 0.36 / 1.16 / 0.038 | 0.29 / 0.65 / 0.0009 |
+| RELAX Camelidae frente a Bovidae: k (p) | 0.45 (0.0003) | 0.50 (0.0009) |
+
+- Las dos pruebas siguen siendo significativas sin la alpaca (p nominales, una sola prueba por análisis). La resta
+  de los dos sitios de la sección 6c (LRT ≈ 5.2) era más severa: quitar la alpaca deja los residuos de la llama como
+  un cambio en una sola rama, que el modelo ya no tiene que explicar con dos cambios paralelos.
+- **Lo que cambia es la lectura.** El ω de Camelidae en la clase divergente baja de 1.16 a 0.65: sin la alpaca no
+  queda ninguna estimación por encima de 1. El modelo C sigue detectando que esa clase de sitios evoluciona distinto
+  en camélidos y bóvidos, pero es porque los bóvidos están casi inmóviles (ω = 0.0009), no porque los camélidos
+  muestren selección positiva.
+- **Lectura:** *STIM1* tiene una restricción algo más relajada en Camelidae que en Bovidae (RELAX k ≈ 0.5, robusto a
+  la alpaca), con cambios en la troncal de los camélidos. No hay apoyo para selección positiva en camélidos.
+
+**2. *WEE2*: Bovidae como grupo de prueba.**
+- **RELAX, Bovidae (15 ramas) frente a los demás rumiantes** (*Cervus*, *Odocoileus*, troncal de Cervidae, *Giraffa*,
+  *Moschus*): **k = 0.46, p = 0.014**. Relajación en Bovidae: ω ≈ 0.57-0.59 en Bovidae frente a 0.29-0.32 en los
+  demás rumiantes. Confirma que el k = 3.1 de la corrida completa (Camelidae frente a Bovidae) lo produce un
+  Bovidae acelerado.
+- **aBSREL en las ramas de Bovidae** (13 probadas: aBSREL borró por longitud cero dos ramas internas de *Bos*):
+  - **solo la troncal de Bovidae** pasa la corrección de Holm (p = 7 × 10⁻⁹, LRT = 40.4, ω sin límite);
+  - según la reconstrucción ancestral de aBSREL, esa rama tiene **7 cambios no sinónimos y ningún sinónimo**
+    (codones 65, 255, 302, 363, 436, 543 y 562); ninguno cae en tramos marcados de rumiantes;
+  - las ramas con más cambios no son significativas, con ω entre 0.47 y 1.2: troncal de *Bos* + *Bison* (17 no
+    sinónimos y 6 sinónimos), Caprinae (16 y 11), *Bubalus* (14 y 11).
+- **Cautela con la troncal de Bovidae.** Es una rama corta y sin ningún cambio sinónimo, así que su ω no tiene límite
+  superior. Un LRT de 40 es mucho más de lo que dan 7 cambios no sinónimos contra 0 sinónimos. Cuenta aproximada:
+  con ω = 1, entre el 25 y el 30 % de los cambios de una sola base serían sinónimos, y la probabilidad de no ver
+  ninguno en 7 es de 0.08 a 0.13, lo que equivale a un LRT de 4 a 5. Por eso el p de aBSREL probablemente está
+  inflado. Lo que sí apoyan los datos es un episodio corto de cambios de aminoácido en la troncal de Bovidae.
+- **Lectura:** en *WEE2* la señal es una relajación de la restricción repartida por Bovidae, más un posible episodio
+  de cambio en su troncal. No hay señal de selección en camélidos.
+
+**Comprobación posible** (no lanzada): el modelo A de rama-sitio de codeml con la troncal de Bovidae como rama de
+primer plano (con ω2 libre y con ω2 = 1, 3 réplicas cada uno), para ver si un método sin variación de la tasa
+sinónima entre sitios da la misma señal. Unos 15-20 min con 6 procesos.
 
 ## Entornos
 

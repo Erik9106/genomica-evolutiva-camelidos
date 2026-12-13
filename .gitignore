@@ -10,12 +10,16 @@ piloto_seleccion/codeml/**/rub
 piloto_seleccion/codeml/**/lnf
 piloto_seleccion/codeml/**/2NG.*
 piloto_seleccion/codeml/**/rst1
+piloto_seleccion/sensibilidad/codeml/**/rub
+piloto_seleccion/sensibilidad/codeml/**/lnf
+piloto_seleccion/sensibilidad/codeml/**/2NG.*
+piloto_seleccion/sensibilidad/codeml/**/rst1
 
 # Temporales de HyPhy y de Python
 *.json.tmp
 *.cache
 __pycache__/
 
-# errors.log que HyPhy deja en la carpeta desde la que se lanza al cortarse un trabajo; los errores de cada gen
-# quedan en piloto_seleccion/relax/<GEN>.relax.log
-/errors.log
+# errors.log que HyPhy deja en la carpeta desde la que se lanza; los errores de cada trabajo quedan en su
+# <GEN>.<analisis>.log
+errors.log

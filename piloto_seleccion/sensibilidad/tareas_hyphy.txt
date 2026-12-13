@@ -1,0 +1,3 @@
+STIM1_sin_alpaca	relax	STIM1_sin_alpaca.fasta	STIM1_sin_alpaca.T1.relax.nwk
+WEE2_bovidae	relax	WEE2.fasta	WEE2.T1.relax_bovidae.nwk
+WEE2_bovidae	absrel	WEE2.fasta	WEE2.T1.absrel_bovidae.nwk

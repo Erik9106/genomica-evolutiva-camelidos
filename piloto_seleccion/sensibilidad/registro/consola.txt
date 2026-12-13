@@ -1,0 +1,19 @@
+inicio: 2026-12-13 13:13:44 -05   tope: 2026-12-14 01:13:44 -05
+colas: codeml 10 procesos de 1 hilo; HyPhy 3 trabajos de 4 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+codeml: PAML 4.10.10 (sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+[hyphy ] WEE2_bovidae absrel 559 s ok
+[codeml] STIM1_sin_alpaca M2a_rel r3 642 s ok
+[codeml] STIM1_sin_alpaca M2a_rel r1 670 s ok
+[codeml] STIM1_sin_alpaca CmC r2 732 s ok
+[codeml] STIM1_sin_alpaca M2a_rel r2 748 s ok
+[codeml] STIM1_sin_alpaca CmC r3 769 s ok
+[codeml] STIM1_sin_alpaca CmC r0 798 s ok
+[codeml] STIM1_sin_alpaca M2a_rel r0 804 s ok
+[codeml] STIM1_sin_alpaca CmC r4 858 s ok
+[codeml] STIM1_sin_alpaca CmC r1 922 s ok
+[codeml] STIM1_sin_alpaca M2a_rel r4 1006 s ok
+[hyphy ] STIM1_sin_alpaca relax 3944 s ok
+[hyphy ] WEE2_bovidae relax 4908 s ok
+fin: 2026-12-13 14:35:33 -05 (81 min)

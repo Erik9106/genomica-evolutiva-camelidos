@@ -39,7 +39,7 @@ El registro del piloto de selección está en
    particiones (`-p`); factores de concordancia gCF y sCF (`--scfl`).
 6. **Contrastes del árbol de especies** (`a14`-`a16`). ASTRAL-IV, wASTRAL, concatenado sin ITPR y prueba AU de
    cuatro topologías.
-7. **Selección: piloto de 7 h, corrida completa y revisión de sitios** (`a17`-`a20`).
+7. **Selección: piloto de 7 h, corrida completa, revisión de sitios y pruebas de sensibilidad** (`a17`-`a22`).
    - codeml: M0, modelo de rama con las troncales de Camelidae y Bovidae, modelo C de clados frente a M2a_rel, y
      sensibilidad a la topología.
    - RELAX: Camelidae frente a Bovidae, MH+SRV, 20 puntos de partida.
@@ -65,7 +65,14 @@ El registro del piloto de selección está en
     - *WEE2*: la señal es difusa y no viene de los camélidos sino de los bóvidos, que acumulan cambios de aminoácido
       en varios linajes (cociente de aminoácido / sinónimas de 1.67 dentro de Bovidae, frente a 0.26 en camélidos).
     - Ninguna secuencia muestra la huella de error de los NP_ de *Bos* y *Sus*.
-  - Detalle y cautelas en `LEEME.md` (secciones 6, 6b y 6c) y en `piloto_seleccion/resultados/RESUMEN.md`.
+  - **Pruebas de sensibilidad** (`a21`-`a22`, `piloto_seleccion/resultados/sensibilidad/SENSIBILIDAD.md`):
+    - *STIM1* sin la alpaca: CmC sigue significativo (LRT 8.5, p = 0.015) y RELAX también (k = 0.50, p = 0.0009),
+      pero el ω de los camélidos en la clase divergente baja de 1.16 a 0.65. Queda una restricción algo más relajada
+      en camélidos que en bóvidos, sin apoyo para selección positiva.
+    - *WEE2*: RELAX con Bovidae frente a los demás rumiantes da k = 0.46 (p = 0.014): la relajación está en Bovidae.
+      aBSREL solo marca la troncal de Bovidae (7 cambios no sinónimos, 0 sinónimos); su LRT de 40 probablemente está
+      inflado por la falta de cambios sinónimos.
+  - Detalle y cautelas en `LEEME.md` (secciones 6, 6b, 6c y 6d) y en `piloto_seleccion/resultados/RESUMEN.md`.
 
 ## Cómo comprobarlo
 

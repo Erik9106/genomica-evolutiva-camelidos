@@ -1,0 +1,10 @@
+STIM1_sin_alpaca	CmC	r0
+STIM1_sin_alpaca	CmC	r1
+STIM1_sin_alpaca	CmC	r2
+STIM1_sin_alpaca	CmC	r3
+STIM1_sin_alpaca	CmC	r4
+STIM1_sin_alpaca	M2a_rel	r0
+STIM1_sin_alpaca	M2a_rel	r1
+STIM1_sin_alpaca	M2a_rel	r2
+STIM1_sin_alpaca	M2a_rel	r3
+STIM1_sin_alpaca	M2a_rel	r4

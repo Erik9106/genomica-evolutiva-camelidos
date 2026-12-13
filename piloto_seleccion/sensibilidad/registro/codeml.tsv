@@ -1,0 +1,11 @@
+caso	analisis	replica	inicio	fin	segundos	estado
+STIM1_sin_alpaca	M2a_rel	r3	2026-12-13 13:13:45	2026-12-13 13:24:27	642	ok
+STIM1_sin_alpaca	M2a_rel	r1	2026-12-13 13:13:45	2026-12-13 13:24:55	670	ok
+STIM1_sin_alpaca	CmC	r2	2026-12-13 13:13:45	2026-12-13 13:25:57	732	ok
+STIM1_sin_alpaca	M2a_rel	r2	2026-12-13 13:13:45	2026-12-13 13:26:13	748	ok
+STIM1_sin_alpaca	CmC	r3	2026-12-13 13:13:45	2026-12-13 13:26:34	769	ok
+STIM1_sin_alpaca	CmC	r0	2026-12-13 13:13:45	2026-12-13 13:27:03	798	ok
+STIM1_sin_alpaca	M2a_rel	r0	2026-12-13 13:13:45	2026-12-13 13:27:09	804	ok
+STIM1_sin_alpaca	CmC	r4	2026-12-13 13:13:45	2026-12-13 13:28:03	858	ok
+STIM1_sin_alpaca	CmC	r1	2026-12-13 13:13:45	2026-12-13 13:29:07	922	ok
+STIM1_sin_alpaca	M2a_rel	r4	2026-12-13 13:13:45	2026-12-13 13:30:31	1006	ok
