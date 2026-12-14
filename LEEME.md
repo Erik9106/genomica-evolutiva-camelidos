@@ -105,7 +105,7 @@ especie. Por eso cada secuencia se contrastó con el genoma de su especie:
 
 | Tipo | Casos | Corrección |
 |---|---|---|
-| NP_ de cDNA antiguos con bases ajenas al genoma | *Sus scrofa*: 7 de 12 NP_ (*ATP2B1* D33E, V34L; *PLCZ1* Q34R, P81S, D137Y, N184D, L254P; *STIM1* P400S). 7 de los 8 residuos no los tiene ningún otro taxón. Gato *ATP2A2* (K435E, F437V); caballo y perro, solo sinónimas; *CDK1* de *Ovis*, 2 sinónimas | Se instalan las bases del genoma |
+| NP_ de cDNA antiguos con bases ajenas al genoma | *Sus scrofa*: 7 de 11 NP_ (*ATP2B1* D33E, V34L; *PLCZ1* Q34R, P81S, D137Y, N184D, L254P; *STIM1* P400S). 7 de los 8 residuos no los tiene ningún otro taxón. Gato *ATP2A2* (K435E, F437V); caballo y perro, solo sinónimas; *CDK1* de *Ovis*, 2 sinónimas | Se instalan las bases del genoma |
 | XP_ que RefSeq modificó para compensar un indel del ensamblaje | 7 en taxones nuevos (*ACTL9* rinoceronte, *CCNB1* y *CDC20* facóquero, *FBXO43* gato y pangolín, *ITPR1* rorcual, *ORAI1* hipopótamo); *C. ferus* *CCNB1*, *PLK1*, *ATP2A2*; *FBXO43* de *Capra*. En *CCNB1* de *C. ferus* deja un residuo falso (A31) | Se enmascaran el codón y sus dos vecinos (NNN); no se inventan bases |
 | Exones restituidos con error en el análisis anterior | *PLCZ1* de *C. ferus* y *C. dromedarius*: falta el codón Val360 del genoma; *WBP2NL* de *C. ferus*: se salta una base | Val360 instalado; la base, enmascarada |
 | Modelo que lee a través de su parada | *WBP2NL* del yak (X en el residuo 314, TAG en el genoma) | Se usan los 313 residuos anteriores |
@@ -132,7 +132,7 @@ especie. Por eso cada secuencia se contrastó con el genoma de su especie:
     enmascara en los filtrados (versiones sin enmascarar en `*.filt.sin_enmascarar.fasta`). Su genoma codifica también
     el marco normal (sección 9).
   - El resto está en el marco correcto: es divergencia real y se conserva.
-- ***ATP2A2* mezcla dos isoformas:** SERCA2b (1042 aa) en 25 taxones y SERCA2a (997 aa) en 7 (*Bos indicus*,
+- ***ATP2A2* mezcla dos isoformas:** SERCA2b (1042 aa; 1044 en el ratón) en 26 taxones y SERCA2a (997 aa) en 7 (*Bos indicus*,
   *Bubalus*, *Odocoileus*, perro, gato, pangolín y *Myotis*), las únicas que tienen en RefSeq. Comparten los residuos
   1-993; las columnas 996-997 del filtrado alinean el final propio de SERCA2a con residuos de SERCA2b y no son
   homólogas. Produce un falso positivo en la selección (sección 7). En los demás genes no pasa: o las longitudes son
@@ -238,7 +238,7 @@ Ningún camélido ni bóvido muestra en *STIM1* o *WEE2* la huella de error de c
   (p ≈ 0.004). Refleja restricción más fuerte en Bovidae. RELAX (k = 0.26, q = 0.22) se apoya en 4 sitios con cambios
   de los camélidos: 487 N (S en el resto), 233 S, 409 S y 39 V en *Camelus*.
 - ***ATP2A2*: artefacto.** El codón 997, no homólogo entre isoformas (sección 5), aporta 11.66 de un LRT de 11.59;
-  sin él, −0.17. No se corrigió: queda documentado como falso positivo. Para corregirlo bastaría enmascarar los
+  sin él queda −0.07 y sin los dos sitios que más aportan (997 y 852), −0.17 (restas directas, sin reoptimizar). No se corrigió: queda documentado como falso positivo. Para corregirlo bastaría enmascarar los
   residuos 994-997 de SERCA2a en los 7 taxones y repetir *ATP2A2*.
 
 **Pruebas de sensibilidad** (`a21`-`a23`; `piloto_seleccion/resultados/sensibilidad/SENSIBILIDAD.md`).

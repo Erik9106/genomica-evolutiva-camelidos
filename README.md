@@ -108,7 +108,7 @@ El modelo que busca un cambio de ω en la rama troncal no da ningún gen.
 Cada una de las 692 secuencias se contrastó con el genoma de su especie (21 × 33, menos un hueco). Aparecieron
 errores que, sin esa revisión, se habrían leído como evolución:
 
-- **cDNA antiguos** con bases que no están en el genoma: 7 de 12 secuencias de cerdo, varias de vaca y una de oveja.
+- **cDNA antiguos** con bases que no están en el genoma: 7 de 11 secuencias NP_ de cerdo, varias de vaca y una de oveja.
   Casi todos los aminoácidos afectados no los tenía ninguna otra especie, que es justo lo que parece un cambio de
   linaje.
 - **Modelos automáticos que compensan errores del ensamblaje** (camello salvaje, cabra), y uno que leía de largo un
