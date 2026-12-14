@@ -59,12 +59,12 @@ ACTL9,Cervus_elaphus,416,RefSeq XP_043766586.1 (GCF_910594005.1)
 ACTL9,Odocoileus_virginianus,416,RefSeq XP_020754325.1 (GCF_023699985.2)
 ACTL9,Giraffa_tippelskirchi,416,RefSeq XP_081355432.1 (GCF_054371585.1)
 ACTL9,Moschus_berezovskii,416,RefSeq XP_055284748.1 (GCF_049115385.1)
-ACTL9,Ceratotherium_simum,469,"RefSeq XP_087281418.1 (GCF_057802395.1); modelo modificado frente al genoma: codones [37, 38, 39] enmascarados"
+ACTL9,Ceratotherium_simum,0,"AUSENTE: ninguna copia de rinoceronte tiene el marco completo; la de la matriz (XP_087281418.1) comparte su cambio de marco con el rinoceronte negro (a29, a30, a30b); excluida por decision del usuario (a30c)"
 ACTL9,Canis_lupus_familiaris,416,RefSeq XP_038284772.1 (GCF_011100685.1); coincide con ROS_Cfam_1.0
 ACTL9,Felis_catus,416,RefSeq XP_023100183.2 (GCF_018350175.1)
 ACTL9,Manis_javanica,411,RefSeq XP_017523428.1 (GCF_040802235.1)
 ACTL9,Myotis_myotis,378,RefSeq XP_036168622.1 (GCF_014108235.1)
-ACTL9,Equus_caballus,0,"AUSENTE: el modelo usado (LOC100064595, XP_005614791.2) es la copia degradada; Equus tiene copias intactas (LOC100064420 XP_014597106.3, LOC111774307 XP_023501301.2): eleccion de copia pendiente (a27)"
+ACTL9,Equus_caballus,416,"RefSeq XP_014597106.3 (LOC100064420, copia B1; GCF_041296265.1), elegida por el usuario: ORF intacto y expresada en testiculo (a27, a28); CDS encadenado sin diferencias sobre NC_091690.1 (a30c)"
 ATP2A2,Homo_sapiens,1042,base (OE1 / ampliacion de bovidos)
 ATP2A2,Mus_musculus,1044,base (OE1 / ampliacion de bovidos)
 ATP2A2,Sus_scrofa,1042,OE1 con las bases de GCF_054392235.1
@@ -268,7 +268,7 @@ CDK1,Mus_musculus,297,base (OE1 / ampliacion de bovidos)
 CDK1,Sus_scrofa,297,base (OE1 / ampliacion de bovidos)
 CDK1,Bos_taurus,297,base (OE1 / ampliacion de bovidos)
 CDK1,Capra_hircus,297,base (OE1 / ampliacion de bovidos)
-CDK1,Ovis_aries,297,base (OE1 / ampliacion de bovidos)
+CDK1,Ovis_aries,297,"base (OE1 / ampliacion de bovidos); contraste con el genoma (a31): bases del genoma: C385T, A477G"
 CDK1,Tursiops_truncatus,297,base (OE1 / ampliacion de bovidos)
 CDK1,Camelus_ferus,297,base (OE1 / ampliacion de bovidos)
 CDK1,Camelus_bactrianus,297,base (OE1 / ampliacion de bovidos)
@@ -300,7 +300,7 @@ FBXO43,Homo_sapiens,708,base (OE1 / ampliacion de bovidos)
 FBXO43,Mus_musculus,641,base (OE1 / ampliacion de bovidos)
 FBXO43,Sus_scrofa,670,base (OE1 / ampliacion de bovidos)
 FBXO43,Bos_taurus,690,base (OE1 / ampliacion de bovidos)
-FBXO43,Capra_hircus,880,base (OE1 / ampliacion de bovidos)
+FBXO43,Capra_hircus,880,base (OE1 / ampliacion de bovidos); contraste con el genoma (a31): codones 198 199 200 201 enmascarados (NNN / X)
 FBXO43,Ovis_aries,674,base (OE1 / ampliacion de bovidos)
 FBXO43,Tursiops_truncatus,681,base (OE1 / ampliacion de bovidos)
 FBXO43,Camelus_ferus,681,base (OE1 / ampliacion de bovidos)

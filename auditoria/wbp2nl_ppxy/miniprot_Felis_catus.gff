@@ -1,0 +1,50 @@
+##gff-version 3
+##PAF	Puma_X1	311	0	311	+	Felis_catus	38897	10092	29060	930	954	0	AS:i:1483	ms:i:1646	np:i:310	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M10316V36M244N47M194U30M4951U36M2321U26M7D112M	cs:Z::20*agS~gt10313ag-t:36~gt244ag:47*gG~gt191ag-gt:30*gA~gt4948ag-ct:36*gA~gt2318ag-ca:26-tatggacccccacaggctgga:8*ggaR:103
+##STA	MAVNQSHTENRRGAFIPSSDSVLMQSQDVDLSFPQQPERSSLFSGTKRGTLFLTSYRVIFVTSHLVSDPMFSFMMPFDLMSNCTVEQPVFAANYIKGTIQAAPDGGWEGQATFKLAFRKGGAIEFAQLMVKAASAAARGVPLGSASYWFSPPGLLVVTGQGNMMCTQQMPCPAYPFVVYGSPQAGYGPPQAGYGPPQAGYGPPQAGYGPPQVEYGHLPWGYGPPPAGYGPPPVGSGAPPGAYRALPVGYGALPAGNETLPTGSENPGAGNQAPPPGYEVSPAGIRAGSGKSVAIQPPGYEASLPPASSSQSHSPSSRN*
+Felis_catus	miniprot	mRNA	10093	29063	1646	+	.	ID=MP000001;Rank=1;Identity=0.9748;Positive=0.9748;Target=Puma_X1 1 311
+Felis_catus	miniprot	CDS	10093	10154	107	+	0	Parent=MP000001;Rank=1;Identity=1.0000;Target=Puma_X1 1 20
+Felis_catus	miniprot	CDS	20468	20576	180	+	1	Parent=MP000001;Rank=1;Identity=1.0000;Target=Puma_X1 21 57
+Felis_catus	miniprot	CDS	20821	20962	251	+	0	Parent=MP000001;Rank=1;Identity=1.0000;Target=Puma_X1 58 104
+Felis_catus	miniprot	CDS	21154	21246	155	+	2	Parent=MP000001;Rank=1;Identity=1.0000;Target=Puma_X1 105 135
+Felis_catus	miniprot	CDS	26195	26305	206	+	2	Parent=MP000001;Rank=1;Identity=1.0000;Target=Puma_X1 136 172
+Felis_catus	miniprot	CDS	28624	29063	747	+	2	Parent=MP000001;Rank=1;Identity=0.9448;Target=Puma_X1 173 311
+Felis_catus	miniprot	stop_codon	29061	29063	0	+	0	Parent=MP000001;Rank=1
+##PAF	Panthera_tigris_X1	318	0	318	+	Felis_catus	38897	10092	29060	942	954	0	AS:i:1532	ms:i:1695	np:i:315	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M10316V36M244N47M194U30M4951U36M2321U145M	cs:Z::20*agS~gt10313ag-t:36~gt244ag:47*gG~gt191ag-gt:30*gA~gt4948ag-ct:6*ggaK:1*gcaT:27*gA~gt2318ag-ca:63*gccV:50*tctT:30
+##STA	MAVNQSHTENRRGAFIPSSDSVLMQSQDVDLSFPQQPERSSLFSGTKRGTLFLTSYRVIFVTSHLVSDPMFSFMMPFDLMSNCTVEQPVFAANYIKGTIQAAPDGGWEGQATFKLAFRKGGAIEFAQLMVKAASAAARGVPLGSASYWFSPPGLLVVTGQGNMMCTQQMPCPAYPFVVYGSPQAGYGPPQAGYGPPQAGYGPPQAGYGPPQVEYGHLPWGYGPPPAGYGPPPVGSGAPPGAYRALPVGYGALPAGNETLPTGSENPGAGNQAPPPGYEVSPAGIRAGSGKSVAIQPPGYEASLPPASSSQSHSPSSRN*
+Felis_catus	miniprot	mRNA	10093	29063	1695	+	.	ID=MP000002;Rank=1;Identity=0.9874;Positive=0.9906;Target=Panthera_tigris_X1 1 318
+Felis_catus	miniprot	CDS	10093	10154	107	+	0	Parent=MP000002;Rank=1;Identity=1.0000;Target=Panthera_tigris_X1 1 20
+Felis_catus	miniprot	CDS	20468	20576	180	+	1	Parent=MP000002;Rank=1;Identity=1.0000;Target=Panthera_tigris_X1 21 57
+Felis_catus	miniprot	CDS	20821	20962	251	+	0	Parent=MP000002;Rank=1;Identity=1.0000;Target=Panthera_tigris_X1 58 104
+Felis_catus	miniprot	CDS	21154	21246	155	+	2	Parent=MP000002;Rank=1;Identity=1.0000;Target=Panthera_tigris_X1 105 135
+Felis_catus	miniprot	CDS	26195	26305	194	+	2	Parent=MP000002;Rank=1;Identity=0.9459;Target=Panthera_tigris_X1 136 172
+Felis_catus	miniprot	CDS	28624	29063	808	+	2	Parent=MP000002;Rank=1;Identity=0.9862;Target=Panthera_tigris_X1 173 318
+Felis_catus	miniprot	stop_codon	29061	29063	0	+	0	Parent=MP000002;Rank=1
+##PAF	Felis_catus_matriz	252	0	252	+	Felis_catus	38897	10092	28894	756	756	0	AS:i:1206	ms:i:1371	np:i:252	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M10316V36M244N47M194U30M4951U36M2353U79M	cs:Z::20*agS~gt10313ag-t:36~gt244ag:47*gG~gt191ag-gt:30*gA~gt4948ag-ct:36*gG~gt2350ag-gc:79
+##STA	MAVNQSHTENRRGAFIPSSDSVLMQSQDVDLSFPQQPERSSLFSGTKRGTLFLTSYRVIFVTSHLVSDPMFSFMMPFDLMSNCTVEQPVFAANYIKGTIQAAPDGGWEGQATFKLAFRKGGAIEFAQLMVKAASAAARGVPLGSASYWFSPPGLLVVTGQGNMMCTQQMPCPGRIWTPTGRIWTPTGRIWTPTGWIWTPTGGIWTPAMGIRTPTSRIRTPTCGIWSPTRSIQSPACGIRSPPSWKRNLTDWK*
+Felis_catus	miniprot	mRNA	10093	28897	1371	+	.	ID=MP000003;Rank=1;Identity=1.0000;Positive=1.0000;Target=Felis_catus_matriz 1 252
+Felis_catus	miniprot	CDS	10093	10154	107	+	0	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 1 20
+Felis_catus	miniprot	CDS	20468	20576	180	+	1	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 21 57
+Felis_catus	miniprot	CDS	20821	20962	251	+	0	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 58 104
+Felis_catus	miniprot	CDS	21154	21246	155	+	2	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 105 135
+Felis_catus	miniprot	CDS	26195	26305	208	+	2	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 136 172
+Felis_catus	miniprot	CDS	28656	28897	470	+	2	Parent=MP000003;Rank=1;Identity=1.0000;Target=Felis_catus_matriz 173 252
+Felis_catus	miniprot	stop_codon	28895	28897	0	+	0	Parent=MP000003;Rank=1
+##PAF	Sus_scrofa_matriz	354	0	354	+	Felis_catus	38897	10092	29060	654	1073	0	AS:i:843	ms:i:1009	np:i:238	fs:i:1	st:i:0	da:i:0	do:i:0	cg:Z:20M10316V36M244N47M194U30M4951U40M2F6M1I14M2247U21M7I28M7I74M3D19M	cs:Z::14*ttcV:2*tccF*agcG*gacE*agS~gt10313ag-t:2*atgK:1*tctC:7*ccaL:3*gagA*agaG:1*agtD:2*agtR:3*aggK:9~gt244ag:7*ttaS:1*agtD:17*gttI:6*gccP:6*attV:5*gG~gt191ag-gt:6*actV:3*gccS:13*gtgM:5*gA~gt4948ag-ct:3*gttI:4*gcaV*agtN:2*ttcY*agcG*cctT*ccaS:2*cttF:1*gttI:1*gggT*cagP:1*aacG*atgT*atgT:3*cagR*atgT:3*ggtV*aagV:1*tggY-ca:1*aacP*ttcL*ttgP*ttgV:1+Y:2*aaaQ*gtaP*tgcA*cagE*gggY*ctcR*aaaA*gatP:1*ttcP*actG*gctY*aR~gt2244ag-ca*tacA:1*tttP*gttP*gtcG:1*ggaR*tccA:1*cagP*gcaP:3*cccA:1*cagP*gcaP:3+APPERLE*cccA:1*cagP:4*cccV:1*cagS:3*ggaE*cccA:1*cagP*gtgA*gaaR:1*ggaD*cacA:2*tggP:3+APPERLE*cccA:6*cccV:1*cctS*gtgA:1*tctY*ggaE:3*ggaA*gcaR:1*agaD:1*ctgP:1*gtgP:4*ctcS:1*gctE*ggaR*aacY*gaaG*accA*ttaP*ccgS*actA:1*agtY*gaaG*aatH*ccaT*gggT:1*ggaE:1*caaE:3*ccaL*ggaA:2*gttA*tcaP*cctS:2*attN:2*gggA:1*ggcH:4*atcA:2-cctgggtat:5*cctS*gccT:4*agcA:1*tcaL:1*tctP:1*aggK*aatK
+##STA	MAVNQSHTENRRGAFIPSSDSVLMQSQDVDLSFPQQPERSSLFSGTKRGTLFLTSYRVIFVTSHLVSDPMFSFMMPFDLMSNCTVEQPVFAANYIKGTIQAAPDGGWEGQATFKLAFRKGGAIEFAQLMVKAASAAARGVPLGSASYWFSPPGLLVVTGQGNMMCTQQMPCPGKVWGNFLLGGGKVCQGLKDPFTATYPFVVYGSPQAGYGPPQAGYGPPQAGYGPPQAGYGPPQVEYGHLPWGYGPPPAGYGPPPVGSGAPPGAYRALPVGYGALPAGNETLPTGSENPGAGNQAPPPGYEVSPAGIRAGSGKSVAIQPPGYEASLPPASSSQSHSPSSRN*
+Felis_catus	miniprot	mRNA	10093	29063	1009	+	.	ID=MP000004;Rank=1;Identity=0.6095;Positive=0.6654;Frameshift=1;Target=Sus_scrofa_matriz 1 354
+Felis_catus	miniprot	CDS	10093	10154	86	+	0	Parent=MP000004;Rank=1;Identity=0.8095;Target=Sus_scrofa_matriz 1 20
+Felis_catus	miniprot	CDS	20468	20576	134	+	1	Parent=MP000004;Rank=1;Identity=0.7778;Target=Sus_scrofa_matriz 21 57
+Felis_catus	miniprot	CDS	20821	20962	234	+	0	Parent=MP000004;Rank=1;Identity=0.8958;Target=Sus_scrofa_matriz 58 104
+Felis_catus	miniprot	CDS	21154	21246	144	+	2	Parent=MP000004;Rank=1;Identity=0.9032;Target=Sus_scrofa_matriz 105 135
+Felis_catus	miniprot	CDS	26195	26379	102	+	2	Parent=MP000004;Rank=1;Identity=0.4149;Frameshift=1;Target=Sus_scrofa_matriz 136 197
+Felis_catus	miniprot	CDS	28624	29063	309	+	2	Parent=MP000004;Rank=1;Identity=0.4780;Target=Sus_scrofa_matriz 198 354
+Felis_catus	miniprot	stop_codon	29061	29063	0	+	0	Parent=MP000004;Rank=1
+##PAF	Phacochoerus_africanus_matriz	298	0	298	+	Felis_catus	38897	10092	28929	546	897	0	AS:i:748	ms:i:896	np:i:210	fs:i:0	st:i:0	da:i:0	do:i:138	cg:Z:20M10316V36M244N47M194U30M4951U47M2286N1D44M7I43M6I4M1I10M	cs:Z::14*ttcV:2*tccF*agcG*gacE*agS~gt10313ag-t:2*atgK:1*tctC:7*ccaL:3*gagA*agaG:1*agtD:2*agtR:3*aggK:1*acaA:7~gt244ag:7*ttaS*gtcI*agtD:17*gttI:6*gccP:6*attV:5*gG~gt191ag-gt:6*actV:3*gccS:13*gtgM:5*gA~gt4948ag-ct:3*gttI:4*gcaV*agtN:2*ttcY*agcG*cctT*ccaS:2*cttF:1*gttI:1*gggT*cagP:1*aacG:1*atgT*tgcV*acgH*caaI*cagC*atgL*cctL*tgtD:1*ggtQ*aagN*gtaI*tggE*cagP*ggaH*actL*tctQ*tgtD*tggT:1~gt2286ag-cat*accP:2*ttgQ*tctD*atgT*gatE:2*aggL:2*atgT*gacE:2*aggL*cagK:1*atgS*gacK:2*aggQ:3*gacE:2*aggL*ctgR:2*gacK:2*aggL*tggR*aatD:1*gacT*accP:1+LQDMEPH*catL*gggK:2*gacK:5*acgM*gacE:3*tggQ:1*ctgM*gagK:2*cagL*gagQ*catD*acaM*gagM:3*tggQ:1*acgM:2*tccH*cagL*ctgK*gaaD*acgM:2*tacH*cgaQ+QDMEPP:1*gaaQ*gtgD*aaaM+D*atcP:1*gggQ:2*atcM:4
+##STA	MAVNQSHTENRRGAFIPSSDSVLMQSQDVDLSFPQQPERSSLFSGTKRGTLFLTSYRVIFVTSHLVSDPMFSFMMPFDLMSNCTVEQPVFAANYIKGTIQAAPDGGWEGQATFKLAFRKGGAIEFAQLMVKAASAAARGVPLGSASYWFSPPGLLVVTGQGNMMCTQQMPCPGKVWQGTSCWEHTHLLSMDPHRQDMDPHRQDMDPHRQDMDPHRLDMDPHRWNMDTCHGDTDPHQQDTDPHLWDLEPHQEHTEPCLWDTEPSQLETKPYRLEVKIQGLEIKPHLQ
+Felis_catus	miniprot	mRNA	10093	28929	896	+	.	ID=MP000005;Rank=1;Identity=0.6087;Positive=0.7023;Target=Phacochoerus_africanus_matriz 1 298
+Felis_catus	miniprot	CDS	10093	10154	86	+	0	Parent=MP000005;Rank=1;Identity=0.8095;Target=Phacochoerus_africanus_matriz 1 20
+Felis_catus	miniprot	CDS	20468	20576	129	+	1	Parent=MP000005;Rank=1;Identity=0.7500;Target=Phacochoerus_africanus_matriz 21 57
+Felis_catus	miniprot	CDS	20821	20962	233	+	0	Parent=MP000005;Rank=1;Identity=0.8750;Target=Phacochoerus_africanus_matriz 58 104
+Felis_catus	miniprot	CDS	21154	21246	144	+	2	Parent=MP000005;Rank=1;Identity=0.9032;Target=Phacochoerus_africanus_matriz 105 135
+Felis_catus	miniprot	CDS	26195	26337	76	+	2	Parent=MP000005;Rank=1;Identity=0.3617;Target=Phacochoerus_africanus_matriz 136 183
+Felis_catus	miniprot	CDS	28624	28929	228	+	0	Parent=MP000005;Rank=1;Identity=0.4397;Target=Phacochoerus_africanus_matriz 184 298

@@ -52,13 +52,13 @@ WAG+I+R2          -7026.342   14184.685 - 6.85e-73   14202.479 - 7.23e-73   1447
 WAG+I+G4          -7032.071   14194.141 - 6.05e-75   14211.370 - 8.48e-75   14475.920 - 6.04e-75
 WAG+F+I+R2        -7013.388   14196.775 - 1.62e-75   14227.361 - 2.86e-78   14565.255 - 2.41e-94
 WAG+F+G4          -7020.357   14206.714 - 1.13e-77   14235.764 - 4.28e-80   14566.524 - 1.28e-94
-WAG+F+I+G4        -7019.877   14207.754 -  6.7e-78   14237.566 - 1.74e-80   14571.899 - 8.69e-96
+WAG+F+I+G4        -7019.877   14207.754 -  6.7e-78   14237.567 - 1.74e-80   14571.899 - 8.69e-96
 LG+G4             -7103.599   14335.197 - 1.42e-105   14351.871 - 2.63e-105   14612.641 - 1.24e-104
 LG+I+R2           -7098.842   14329.684 - 2.23e-104   14347.479 - 2.36e-104   14615.798 - 2.55e-105
 LG+I+G4           -7103.589   14337.178 - 5.27e-106   14354.407 - 7.39e-106   14618.956 - 5.26e-106
-LG+R3             -7100.240   14334.479 - 2.03e-105   14352.850 - 1.61e-105   14624.928 - 2.65e-107
+LG+R3             -7100.239   14334.478 - 2.03e-105   14352.849 - 1.61e-105   14624.927 - 2.66e-107
 LG+I+R3           -7098.108   14332.217 - 6.3e-105   14351.174 - 3.72e-105   14627.001 - 9.42e-108
-LG+R4             -7099.590   14337.179 - 5.27e-106   14356.734 - 2.31e-106   14636.298 - 9.02e-110
+LG+R4             -7099.588   14337.176 - 5.28e-106   14356.731 - 2.31e-106   14636.295 - 9.03e-110
 LG+R2             -7114.392   14358.784 - 1.07e-110   14376.013 - 1.5e-110   14640.563 - 1.07e-110
 LG+F+G4           -7059.444   14284.888 - 1.19e-94   14313.938 - 4.53e-97   14644.697 - 1.35e-111
 LG+F+I+R2         -7053.513   14277.027 - 6.08e-93   14307.613 - 1.07e-95   14645.506 - 9.03e-112
@@ -176,7 +176,7 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 Tree in newick format:
 
-(Homo_sapiens:0.1321869260,Mus_musculus:0.4350223710,(((((Sus_scrofa:0.0091449160,Phacochoerus_africanus:0.0099440161)Node6:0.1411150535,((((((((Bos_taurus:0.0018918933,Bos_indicus:0.0056840916)Node14:0.0000016555,(Bos_grunniens:0.0057064935,(Bison_bison:0.0018900929,Bison_bonasus:0.0000020223)Node16:0.0018914641)Node15:0.0000020528)Node13:0.0344068499,Bubalus_bubalis:0.0268366476)Node12:0.0139782740,(Capra_hircus:0.0056289786,Ovis_aries:0.0173524811)Node17:0.0295656358)Node11:0.0128933341,Moschus_berezovskii:0.0271261615)Node10:0.0023834944,(Cervus_elaphus:0.0238122004,Odocoileus_virginianus:0.0101978968)Node18:0.0271103568)Node9:0.0000017614,Giraffa_tippelskirchi:0.0226521341)Node8:0.0791956983,(((Tursiops_truncatus:0.0037834447,Delphinapterus_leucas:0.0000020024)Node21:0.0176724354,Balaenoptera_musculus:0.0199963348)Node20:0.0124867599,Hippopotamus_amphibius:0.0591190919)Node19:0.0131578148)Node7:0.0199686956)Node5:0.0082950979,(((Camelus_ferus:0.0037308981,Camelus_bactrianus:0.0000019777)Node24:0.0000018039,Camelus_dromedarius:0.0037189153)Node23:0.0077461475,((Vicugna_pacos:0.0000015970,(Lama_guanicoe:0.0018728452,Lama_glama:0.0000019954)Node27:0.0000015414)Node26:0.0000020115,Vicugna_vicugna:0.0000019405)Node25:0.0035101937)Node22:0.0551492419)Node4:0.0648601040,Myotis_myotis:0.2190552041)Node3:0.0090698100,((Equus_caballus:0.0305086313,Ceratotherium_simum:0.0300265637)Node29:0.0369950275,((Canis_lupus_familiaris:0.0869277643,Felis_catus:0.0982033680)Node31:0.0259434810,Manis_javanica:0.1118125890)Node30:0.0095158286)Node28:0.0000023714)Node2:0.0424755079)Node1;
+(Homo_sapiens:0.1321869264,Mus_musculus:0.4350223726,(((((Sus_scrofa:0.0091449160,Phacochoerus_africanus:0.0099440162)Node6:0.1411150547,((((((((Bos_taurus:0.0018918933,Bos_indicus:0.0056840917)Node14:0.0000016566,(Bos_grunniens:0.0057064935,(Bison_bison:0.0018900929,Bison_bonasus:0.0000020244)Node16:0.0018914641)Node15:0.0000020521)Node13:0.0344068500,Bubalus_bubalis:0.0268366477)Node12:0.0139782741,(Capra_hircus:0.0056289786,Ovis_aries:0.0173524811)Node17:0.0295656359)Node11:0.0128933341,Moschus_berezovskii:0.0271261617)Node10:0.0023834944,(Cervus_elaphus:0.0238122005,Odocoileus_virginianus:0.0101978968)Node18:0.0271103567)Node9:0.0000017628,Giraffa_tippelskirchi:0.0226521339)Node8:0.0791956986,(((Tursiops_truncatus:0.0037834447,Delphinapterus_leucas:0.0000020034)Node21:0.0176724355,Balaenoptera_musculus:0.0199963349)Node20:0.0124867599,Hippopotamus_amphibius:0.0591190921)Node19:0.0131578148)Node7:0.0199686953)Node5:0.0082950982,(((Camelus_ferus:0.0037309191,Camelus_bactrianus:0.0000019239)Node24:0.0000018335,Camelus_dromedarius:0.0037188943)Node23:0.0077461697,((Vicugna_pacos:0.0000015973,(Lama_guanicoe:0.0018728452,Lama_glama:0.0000019958)Node27:0.0000015418)Node26:0.0000020122,Vicugna_vicugna:0.0000019410)Node25:0.0035101927)Node22:0.0551492426)Node4:0.0648601040,Myotis_myotis:0.2190552042)Node3:0.0090698101,((Equus_caballus:0.0305086314,Ceratotherium_simum:0.0300265637)Node29:0.0369950272,((Canis_lupus_familiaris:0.0869277642,Felis_catus:0.0982033687)Node31:0.0259434810,Manis_javanica:0.1118125897)Node30:0.0095158287)Node28:0.0000023714)Node2:0.0424755081)Node1;
 
 ALISIM COMMAND
 --------------
@@ -197,7 +197,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Sun Dec 13 16:31:59 2026
-Total CPU time used: 3.79467 seconds (0h:0m:3s)
-Total wall-clock time used: 16.7926 seconds (0h:0m:16s)
+Date and time: Sun Dec 13 19:17:44 2026
+Total CPU time used: 4.39725 seconds (0h:0m:4s)
+Total wall-clock time used: 20.2551 seconds (0h:0m:20s)
 

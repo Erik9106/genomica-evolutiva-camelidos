@@ -1,0 +1,106 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
+Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ACTL9.prot.filt.fasta -st AA -te /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.T1.nwk -m MFP -mset LG,WAG,JTT --ancestral -T 1 -seed 12345 --prefix /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9 -quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 16:31:24 2026
+Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ACTL9.prot.filt.fasta ... Fasta format detected
+Reading fasta file: done in 0.00227809 secs using 1.185% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000315905 secs using 9.813% CPU
+Alignment has 32 sequences with 415 columns, 234 distinct patterns
+132 parsimony-informative, 82 singleton sites, 201 constant sites
+                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.5974e-05 secs using 12.52% CPU
+   1  Homo_sapiens              0.00%    passed     99.90%
+   2  Mus_musculus              0.24%    passed     89.06%
+   3  Sus_scrofa                0.00%    passed    100.00%
+   4  Bos_taurus                0.00%    passed    100.00%
+   5  Capra_hircus              0.00%    passed    100.00%
+   6  Ovis_aries                0.00%    passed    100.00%
+   7  Tursiops_truncatus        0.00%    passed     99.97%
+   8  Camelus_ferus             0.00%    passed    100.00%
+   9  Camelus_bactrianus        0.00%    passed    100.00%
+  10  Camelus_dromedarius       0.00%    passed    100.00%
+  11  Vicugna_pacos             0.00%    passed    100.00%
+  12  Vicugna_vicugna           0.00%    passed    100.00%
+  13  Lama_guanicoe             0.00%    passed    100.00%
+  14  Lama_glama                0.00%    passed    100.00%
+  15  Bos_indicus               0.00%    passed    100.00%
+  16  Bos_grunniens             0.00%    passed    100.00%
+  17  Bubalus_bubalis           0.00%    passed    100.00%
+  18  Bison_bison               0.00%    passed    100.00%
+  19  Bison_bonasus             0.00%    passed    100.00%
+  20  Phacochoerus_africanus    0.00%    passed    100.00%
+  21  Hippopotamus_amphibius    1.20%    passed    100.00%
+  22  Delphinapterus_leucas     0.00%    passed    100.00%
+  23  Balaenoptera_musculus     0.00%    passed     99.58%
+  24  Cervus_elaphus            0.00%    passed    100.00%
+  25  Odocoileus_virginianus    0.00%    passed    100.00%
+  26  Giraffa_tippelskirchi     0.00%    passed     99.98%
+  27  Moschus_berezovskii       0.00%    passed    100.00%
+  28  Ceratotherium_simum       0.48%    passed     99.16%
+  29  Canis_lupus_familiaris    0.00%    passed    100.00%
+  30  Felis_catus               0.00%    passed     42.60%
+  31  Manis_javanica            1.20%    passed     81.87%
+  32  Myotis_myotis             9.16%    passed     99.72%
+****  TOTAL                     0.38%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Reading input tree file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.T1.nwk ...
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.216 seconds
+
+NOTE: ModelFinder requires 12 MB RAM!
+ModelFinder will test up to 132 protein models (sample size: 415 epsilon: 0.100) ...
+Akaike Information Criterion:           JTT+F+R3
+Corrected Akaike Information Criterion: JTT+F+I+R2
+Bayesian Information Criterion:         JTT+I+G4
+Best-fit model: JTT+I+G4 chosen according to BIC
+
+All model information printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.model.gz
+CPU time for ModelFinder: 3.756 seconds (0h:0m:3s)
+Wall-clock time for ModelFinder: 3.921 seconds (0h:0m:3s)
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 0.961 / Estimate: 0.000, 0.513 / LogL: -4509.618
+Init pinv, alpha: 0.054, 0.961 / Estimate: 0.235, 0.929 / LogL: -4506.620
+Init pinv, alpha: 0.108, 0.961 / Estimate: 0.234, 0.929 / LogL: -4506.621
+Init pinv, alpha: 0.161, 0.961 / Estimate: 0.234, 0.928 / LogL: -4506.623
+Init pinv, alpha: 0.215, 0.961 / Estimate: 0.233, 0.925 / LogL: -4506.628
+Init pinv, alpha: 0.269, 0.961 / Estimate: 0.266, 1.040 / LogL: -4506.553
+Init pinv, alpha: 0.323, 0.961 / Estimate: 0.281, 1.104 / LogL: -4506.589
+Init pinv, alpha: 0.377, 0.961 / Estimate: 0.281, 1.103 / LogL: -4506.590
+Init pinv, alpha: 0.431, 0.961 / Estimate: 0.282, 1.106 / LogL: -4506.594
+Init pinv, alpha: 0.484, 0.961 / Estimate: 0.281, 1.104 / LogL: -4506.593
+Optimal pinv,alpha: 0.266, 1.040 / LogL: -4506.553
+
+Parameters optimization took 4.769 sec
+Wrote distance file to... 
+BEST SCORE FOUND : -4506.553
+Ancestral state probabilities printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.state
+Total tree length: 1.820
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 8.692 sec (0h:0m:8s)
+Total wall-clock time used: 23.516 sec (0h:0m:23s)
+
+Analysis results written to: 
+  IQ-TREE report:                /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.iqtree
+  Maximum-likelihood tree:       /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.treefile
+  Ancestral state:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.state
+  Screen log file:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ACTL9.log
+
+Date and Time: Sun Dec 13 16:31:48 2026

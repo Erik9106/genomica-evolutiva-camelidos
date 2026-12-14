@@ -26,30 +26,30 @@ Lamini,ACTL7A,57,141,E,K,conservativa,no,si,1.000,0.900,si,si,0,,4/4,53,E,53,Q9Y
 Bovidae,ACTL7A,22,22,I,V,conservativa,no,si,0.963,0.988,si,no,13,Camelus_bactrianus Camelus_dromedarius Camelus_ferus Ceratotherium_simum Equus_caballus Felis_catus Hippopotamus_amphibius Homo_sapiens Lama_glama Lama_guanicoe Manis_javanica Vicugna_pacos Vicugna_vicugna,8/8,17,V,17,Q9Y615,Region: Disordered
 Bovidae,ACTL7A,393,393,N,S,conservativa,si,si,0.999,1.000,si,si,0,,8/8,390,N,390,Q9Y615,
 Bovini,ACTL7A,258,258,G,C,radical,no,si,0.999,0.990,si,si,1,Hippopotamus_amphibius,6/6,255,G,255,Q9Y615,
-Camelidae,ACTL9,3,40,P,T,radical,no,si,0.998,0.485,no,si,0,,7/7,3,A,3,Q8TC94,Region: Disordered
-Camelidae,ACTL9,6,43,S,R,radical,no,si,0.641,0.953,no,no,0,,7/7,6,P,6,Q8TC94,Region: Disordered
-Camelidae,ACTL9,7,44,N,D,conservativa,no,si,0.995,0.991,si,si,0,,7/7,7,K,7,Q8TC94,Region: Disordered
+Camelidae,ACTL9,3,40,P,T,radical,no,si,0.998,0.480,no,si,0,,7/7,3,A,3,Q8TC94,Region: Disordered
+Camelidae,ACTL9,6,43,S,R,radical,no,si,0.641,0.958,no,no,0,,7/7,6,P,6,Q8TC94,Region: Disordered
+Camelidae,ACTL9,7,44,N,D,conservativa,no,si,0.995,0.997,si,si,0,,7/7,7,K,7,Q8TC94,Region: Disordered
 Camelidae,ACTL9,17,54,A,D,radical,no,si,0.999,0.999,si,si,0,,7/7,17,A,17,Q8TC94,Region: Disordered
 Camelidae,ACTL9,34,71,Q,L,radical,no,si,0.999,1.000,si,si,0,,7/7,35,R,35,Q8TC94,Region: Disordered
-Camelidae,ACTL9,111,148,Q,R,conservativa,no,si,0.998,0.999,si,si,1,Capra_hircus,7/7,112,Q,112,Q8TC94,
-Camelidae,ACTL9,155,192,T,I,radical,no,si,0.997,0.981,si,si,0,,7/7,156,A,156,Q8TC94,
-Camelidae,ACTL9,264,301,F,L,conservativa,no,si,0.997,0.999,si,si,1,Ceratotherium_simum,7/7,265,F,265,Q8TC94,
-Camelidae,ACTL9,314,351,V,I,conservativa,no,si,0.995,0.727,no,si,2,Phacochoerus_africanus Sus_scrofa,7/7,315,L,315,Q8TC94,
-Camelidae,ACTL9,320,357,Q,L,radical,no,si,0.999,0.903,si,si,0,,7/7,321,Q,321,Q8TC94,
-Camelidae,ACTL9,347,384,T,S,conservativa,no,si,0.994,0.965,si,si,0,,7/7,348,T,348,Q8TC94,
-Camelidae,ACTL9,374,411,T,S,conservativa,no,si,0.994,0.893,no,si,6,Capra_hircus Ceratotherium_simum Hippopotamus_amphibius Manis_javanica Myotis_myotis Ovis_aries,7/7,375,T,375,Q8TC94,
+Camelidae,ACTL9,111,148,Q,R,conservativa,no,si,0.997,0.999,si,si,1,Capra_hircus,7/7,112,Q,112,Q8TC94,
+Camelidae,ACTL9,155,192,T,I,radical,no,si,0.997,0.977,si,si,0,,7/7,156,A,156,Q8TC94,
+Camelidae,ACTL9,264,301,F,L,conservativa,no,si,0.996,0.999,si,si,1,Equus_caballus,7/7,265,F,265,Q8TC94,
+Camelidae,ACTL9,314,351,V,I,conservativa,no,si,0.995,0.775,no,si,2,Phacochoerus_africanus Sus_scrofa,7/7,315,L,315,Q8TC94,
+Camelidae,ACTL9,320,357,Q,L,radical,no,si,0.999,0.998,si,si,0,,7/7,321,Q,321,Q8TC94,
+Camelidae,ACTL9,347,384,T,S,conservativa,no,si,0.995,0.879,no,si,0,,7/7,348,T,348,Q8TC94,
+Camelidae,ACTL9,374,411,T,S,conservativa,no,si,0.995,0.888,no,si,6,Capra_hircus Equus_caballus Hippopotamus_amphibius Manis_javanica Myotis_myotis Ovis_aries,7/7,375,T,375,Q8TC94,
 Lamini,ACTL9,6,43,R,H,conservativa,no,si,1.000,0.641,no,si,1,Mus_musculus,4/4,6,P,6,Q8TC94,Region: Disordered
-Lamini,ACTL9,13,50,P,A,radical,no,si,1.000,0.991,si,si,6,Capra_hircus Cervus_elaphus Giraffa_tippelskirchi Moschus_berezovskii Odocoileus_virginianus Ovis_aries,4/4,13,S,13,Q8TC94,Region: Disordered
-Lamini,ACTL9,38,75,S,N,conservativa,no,si,1.000,0.990,si,si,0,,4/4,39,G,39,Q8TC94,Region: Disordered
-Lamini,ACTL9,103,140,T,M,radical,no,si,1.000,0.990,si,si,0,,4/4,104,V,104,Q8TC94,
-Lamini,ACTL9,212,249,N,D,conservativa,no,si,1.000,0.991,si,si,1,Giraffa_tippelskirchi,4/4,213,N,213,Q8TC94,
-Lamini,ACTL9,249,286,T,A,conservativa,no,si,1.000,0.967,si,si,3,Hippopotamus_amphibius Phacochoerus_africanus Sus_scrofa,4/4,250,L,250,Q8TC94,
-Lamini,ACTL9,377,414,F,L,conservativa,no,si,1.000,0.995,si,si,2,Ceratotherium_simum Mus_musculus,4/4,378,F,378,Q8TC94,
-Bovidae,ACTL9,323,324,C,S,radical,no,si,0.990,1.000,si,si,1,Myotis_myotis,8/8,324,R,324,Q8TC94,
-Bovidae,ACTL9,408,409,H,Y,conservativa,no,si,0.995,1.000,si,si,1,Homo_sapiens,8/8,409,Y,409,Q8TC94,
+Lamini,ACTL9,13,50,P,A,radical,no,si,1.000,0.992,si,si,6,Capra_hircus Cervus_elaphus Giraffa_tippelskirchi Moschus_berezovskii Odocoileus_virginianus Ovis_aries,4/4,13,S,13,Q8TC94,Region: Disordered
+Lamini,ACTL9,38,75,S,N,conservativa,no,si,1.000,0.984,si,si,1,Equus_caballus,4/4,39,G,39,Q8TC94,Region: Disordered
+Lamini,ACTL9,103,140,T,M,radical,no,si,1.000,0.992,si,si,1,Equus_caballus,4/4,104,V,104,Q8TC94,
+Lamini,ACTL9,212,249,N,D,conservativa,no,si,1.000,0.993,si,si,1,Giraffa_tippelskirchi,4/4,213,N,213,Q8TC94,
+Lamini,ACTL9,249,286,T,A,conservativa,no,si,1.000,0.971,si,si,3,Hippopotamus_amphibius Phacochoerus_africanus Sus_scrofa,4/4,250,L,250,Q8TC94,
+Lamini,ACTL9,377,414,F,L,conservativa,no,si,1.000,0.996,si,si,1,Mus_musculus,4/4,378,F,378,Q8TC94,
+Bovidae,ACTL9,323,324,C,S,radical,no,si,0.991,1.000,si,si,1,Myotis_myotis,8/8,324,R,324,Q8TC94,
+Bovidae,ACTL9,408,409,H,Y,conservativa,no,si,0.994,1.000,si,si,1,Homo_sapiens,8/8,409,Y,409,Q8TC94,
 Bovini,ACTL9,13,13,A,D,radical,no,si,1.000,0.998,si,si,0,,6/6,13,S,13,Q8TC94,Region: Disordered
-Bovini,ACTL9,29,30,N,K,conservativa,no,si,1.000,0.999,si,si,0,,6/6,30,N,30,Q8TC94,Region: Disordered
-Bovini,ACTL9,218,219,E,Q,conservativa,no,si,1.000,0.988,si,si,4,Balaenoptera_musculus Cervus_elaphus Mus_musculus Odocoileus_virginianus,6/6,219,E,219,Q8TC94,
+Bovini,ACTL9,29,30,N,K,conservativa,no,si,1.000,0.998,si,si,0,,6/6,30,N,30,Q8TC94,Region: Disordered
+Bovini,ACTL9,218,219,E,Q,conservativa,no,si,1.000,0.986,si,si,5,Balaenoptera_musculus Cervus_elaphus Equus_caballus Mus_musculus Odocoileus_virginianus,6/6,219,E,219,Q8TC94,
 Camelidae,ATP2A2,35,35,R,K,conservativa,si,si,1.000,0.999,si,si,0,,7/7,35,R,35,P16615,Topological domain: Cytoplasmic
 Camelidae,ATP2A2,401,401,P,L,radical,no,si,1.000,1.000,si,si,1,Balaenoptera_musculus,7/7,401,P,401,P16615,Topological domain: Cytoplasmic
 Camelidae,ATP2A2,534,534,V,I,conservativa,no,si,1.000,0.988,si,si,2,Hippopotamus_amphibius Manis_javanica,7/7,534,V,534,P16615,Topological domain: Cytoplasmic

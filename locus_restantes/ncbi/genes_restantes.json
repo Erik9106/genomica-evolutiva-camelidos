@@ -1,0 +1,842 @@
+{
+ "NP_001777.1": {
+  "gene_id": "983",
+  "simbolo": "CDK1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_003147.2": {
+  "gene_id": "6786",
+  "simbolo": "STIM1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_002213.5": {
+  "gene_id": "3708",
+  "simbolo": "ITPR1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_005021.2": {
+  "gene_id": "5347",
+  "simbolo": "PLK1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001246.2": {
+  "gene_id": "991",
+  "simbolo": "CDC20",
+  "taxon": "Homo sapiens"
+ },
+ "NP_008819.1": {
+  "gene_id": "801",
+  "simbolo": "CALM1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001103610.1": {
+  "gene_id": "11938",
+  "simbolo": "Atp2a2",
+  "taxon": "Mus musculus"
+ },
+ "NP_002347.5": {
+  "gene_id": "4082",
+  "simbolo": "MARCKS",
+  "taxon": "Homo sapiens"
+ },
+ "NP_031685.2": {
+  "gene_id": "12534",
+  "simbolo": "Cdk1",
+  "taxon": "Mus musculus"
+ },
+ "NP_032564.1": {
+  "gene_id": "17118",
+  "simbolo": "Marcks",
+  "taxon": "Mus musculus"
+ },
+ "NP_001353450.1": {
+  "gene_id": "490",
+  "simbolo": "ATP2B1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001354446.1": {
+  "gene_id": "818",
+  "simbolo": "CAMK2G",
+  "taxon": "Homo sapiens"
+ },
+ "NP_002215.2": {
+  "gene_id": "3710",
+  "simbolo": "ITPR3",
+  "taxon": "Homo sapiens"
+ },
+ "NP_002214.2": {
+  "gene_id": "3709",
+  "simbolo": "ITPR2",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001034227.1": {
+  "gene_id": "12325",
+  "simbolo": "Camk2g",
+  "taxon": "Mus musculus"
+ },
+ "NP_001099028.1": {
+  "gene_id": "494551",
+  "simbolo": "WEE2",
+  "taxon": "Homo sapiens"
+ },
+ "NP_006678.1": {
+  "gene_id": "10881",
+  "simbolo": "ACTL7A",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001025031.2": {
+  "gene_id": "286151",
+  "simbolo": "FBXO43",
+  "taxon": "Homo sapiens"
+ },
+ "NP_001074722.1": {
+  "gene_id": "78803",
+  "simbolo": "Fbxo43",
+  "taxon": "Mus musculus"
+ },
+ "NP_001135980.1": {
+  "gene_id": "100216432",
+  "simbolo": "CDK1",
+  "taxon": "Ovis aries"
+ },
+ "NP_114172.1": {
+  "gene_id": "891",
+  "simbolo": "CCNB1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_116179.2": {
+  "gene_id": "84876",
+  "simbolo": "ORAI1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_733765.1": {
+  "gene_id": "488",
+  "simbolo": "ATP2A2",
+  "taxon": "Homo sapiens"
+ },
+ "NP_033313.2": {
+  "gene_id": "20866",
+  "simbolo": "Stim1",
+  "taxon": "Mus musculus"
+ },
+ "NP_758505.2": {
+  "gene_id": "268697",
+  "simbolo": "Ccnb1",
+  "taxon": "Mus musculus"
+ },
+ "NP_064307.2": {
+  "gene_id": "16439",
+  "simbolo": "Itpr2",
+  "taxon": "Mus musculus"
+ },
+ "NP_542120.2": {
+  "gene_id": "16440",
+  "simbolo": "Itpr3",
+  "taxon": "Mus musculus"
+ },
+ "NP_780632.1": {
+  "gene_id": "109305",
+  "simbolo": "Orai1",
+  "taxon": "Mus musculus"
+ },
+ "NP_149114.2": {
+  "gene_id": "89869",
+  "simbolo": "PLCZ1",
+  "taxon": "Homo sapiens"
+ },
+ "NP_035251.3": {
+  "gene_id": "18817",
+  "simbolo": "Plk1",
+  "taxon": "Mus musculus"
+ },
+ "NP_033920.1": {
+  "gene_id": "12313",
+  "simbolo": "Calm1",
+  "taxon": "Mus musculus"
+ },
+ "NP_075712.2": {
+  "gene_id": "107995",
+  "simbolo": "Cdc20",
+  "taxon": "Mus musculus"
+ },
+ "NP_473407.2": {
+  "gene_id": "114875",
+  "simbolo": "Plcz1",
+  "taxon": "Mus musculus"
+ },
+ "NP_080758.1": {
+  "gene_id": "67972",
+  "simbolo": "Atp2b1",
+  "taxon": "Mus musculus"
+ },
+ "NP_689826.2": {
+  "gene_id": "164684",
+  "simbolo": "WBP2NL",
+  "taxon": "Homo sapiens"
+ },
+ "NP_033741.1": {
+  "gene_id": "11470",
+  "simbolo": "Actl7a",
+  "taxon": "Mus musculus"
+ },
+ "NP_083342.1": {
+  "gene_id": "74716",
+  "simbolo": "Wbp2nl",
+  "taxon": "Mus musculus"
+ },
+ "NP_848620.3": {
+  "gene_id": "284382",
+  "simbolo": "ACTL9",
+  "taxon": "Homo sapiens"
+ },
+ "NP_083115.3": {
+  "gene_id": "69179",
+  "simbolo": "Stimate",
+  "taxon": "Mus musculus"
+ },
+ "NP_899105.2": {
+  "gene_id": "69481",
+  "simbolo": "Actl9",
+  "taxon": "Mus musculus"
+ },
+ "NP_958758.2": {
+  "gene_id": "381759",
+  "simbolo": "Wee2",
+  "taxon": "Mus musculus"
+ },
+ "NP_940965.1": {
+  "gene_id": "375346",
+  "simbolo": "STIMATE",
+  "taxon": "Homo sapiens"
+ },
+ "XP_004020890.1": {
+  "gene_id": "101105713",
+  "simbolo": "PLK1",
+  "taxon": "Ovis aries"
+ },
+ "XP_004008165.2": {
+  "gene_id": "101108648",
+  "simbolo": "WEE2",
+  "taxon": "Ovis aries"
+ },
+ "XP_004023602.2": {
+  "gene_id": "101110548",
+  "simbolo": "CDC20",
+  "taxon": "Ovis aries"
+ },
+ "XP_004006296.2": {
+  "gene_id": "101111268",
+  "simbolo": "ATP2B1",
+  "taxon": "Ovis aries"
+ },
+ "XP_004016319.2": {
+  "gene_id": "101116424",
+  "simbolo": "STIM1",
+  "taxon": "Ovis aries"
+ },
+ "XP_004313181.1": {
+  "gene_id": "101316752",
+  "simbolo": "CALM1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_004323969.1": {
+  "gene_id": "101334663",
+  "simbolo": "CDK1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_005680862.2": {
+  "gene_id": "102170761",
+  "simbolo": "PLCZ1",
+  "taxon": "Capra hircus"
+ },
+ "XP_005678633.1": {
+  "gene_id": "102171483",
+  "simbolo": "CDC20",
+  "taxon": "Capra hircus"
+ },
+ "XP_005679592.2": {
+  "gene_id": "102176664",
+  "simbolo": "WEE2",
+  "taxon": "Capra hircus"
+ },
+ "XP_004023225.3": {
+  "gene_id": "101104573",
+  "simbolo": "ACTL9",
+  "taxon": "Ovis aries"
+ },
+ "XP_004018438.1": {
+  "gene_id": "101108428",
+  "simbolo": "STIMATE",
+  "taxon": "Ovis aries"
+ },
+ "XP_004006819.2": {
+  "gene_id": "101113317",
+  "simbolo": "ITPR2",
+  "taxon": "Ovis aries"
+ },
+ "XP_004321131.1": {
+  "gene_id": "101319016",
+  "simbolo": "CCNB1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_005680794.2": {
+  "gene_id": "102170858",
+  "simbolo": "ITPR2",
+  "taxon": "Capra hircus"
+ },
+ "XP_004319790.1": {
+  "gene_id": "101330226",
+  "simbolo": "ACTL9",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_004017397.2": {
+  "gene_id": "101102013",
+  "simbolo": "LOC101102013",
+  "taxon": "Ovis aries"
+ },
+ "XP_004332714.3": {
+  "gene_id": "101317509",
+  "simbolo": "LOC101317509",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_006505700.1": {
+  "gene_id": "16438",
+  "simbolo": "Itpr1",
+  "taxon": "Mus musculus"
+ },
+ "XP_006071225.1": {
+  "gene_id": "102407714",
+  "simbolo": "PLK1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006077782.3": {
+  "gene_id": "102404291",
+  "simbolo": "ACTL9",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006050311.3": {
+  "gene_id": "102406014",
+  "simbolo": "STIMATE",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_005699112.1": {
+  "gene_id": "100861361",
+  "simbolo": "CDK1",
+  "taxon": "Capra hircus"
+ },
+ "XP_014952824.2": {
+  "gene_id": "101106083",
+  "simbolo": "MARCKS",
+  "taxon": "Ovis aries"
+ },
+ "XP_005697665.1": {
+  "gene_id": "102171678",
+  "simbolo": "PLK1",
+  "taxon": "Capra hircus"
+ },
+ "XP_005691485.1": {
+  "gene_id": "102174960",
+  "simbolo": "ATP2A2",
+  "taxon": "Capra hircus"
+ },
+ "XP_005694663.1": {
+  "gene_id": "102188170",
+  "simbolo": "CCNB1",
+  "taxon": "Capra hircus"
+ },
+ "XP_006067087.1": {
+  "gene_id": "102394074",
+  "simbolo": "ATP2B1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006068340.1": {
+  "gene_id": "102409889",
+  "simbolo": "CDC20",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006059003.1": {
+  "gene_id": "102413044",
+  "simbolo": "CCNB1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006048359.1": {
+  "gene_id": "102415069",
+  "simbolo": "ATP2A2",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_014948405.1": {
+  "gene_id": "101115937",
+  "simbolo": "ACTL7A",
+  "taxon": "Ovis aries"
+ },
+ "XP_005691471.2": {
+  "gene_id": "102171809",
+  "simbolo": "ORAI1",
+  "taxon": "Capra hircus"
+ },
+ "XP_005682547.2": {
+  "gene_id": "102175669",
+  "simbolo": "ACTL9",
+  "taxon": "Capra hircus"
+ },
+ "XP_005684335.1": {
+  "gene_id": "102184342",
+  "simbolo": "ACTL7A",
+  "taxon": "Capra hircus"
+ },
+ "XP_013829011.1": {
+  "gene_id": "102188092",
+  "simbolo": "ITPR1",
+  "taxon": "Capra hircus"
+ },
+ "XP_006047218.2": {
+  "gene_id": "102398422",
+  "simbolo": "ORAI1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_006079468.1": {
+  "gene_id": "102407993",
+  "simbolo": "ACTL7A",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_017903105.1": {
+  "gene_id": "102174093",
+  "simbolo": "ATP2B1",
+  "taxon": "Capra hircus"
+ },
+ "XP_019792422.1": {
+  "gene_id": "101317587",
+  "simbolo": "PLCZ1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019795075.1": {
+  "gene_id": "101322760",
+  "simbolo": "STIM1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019808234.1": {
+  "gene_id": "101331102",
+  "simbolo": "ATP2B1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019789407.1": {
+  "gene_id": "101331383",
+  "simbolo": "WEE2",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_017909333.1": {
+  "gene_id": "102185007",
+  "simbolo": "CALM1",
+  "taxon": "Capra hircus"
+ },
+ "XP_017897865.1": {
+  "gene_id": "102185715",
+  "simbolo": "CAMK2G",
+  "taxon": "Capra hircus"
+ },
+ "XP_017914928.1": {
+  "gene_id": "102189695",
+  "simbolo": "STIM1",
+  "taxon": "Capra hircus"
+ },
+ "XP_017913572.1": {
+  "gene_id": "102190619",
+  "simbolo": "FBXO43",
+  "taxon": "Capra hircus"
+ },
+ "XP_017908536.1": {
+  "gene_id": "108636721",
+  "simbolo": "MARCKS",
+  "taxon": "Capra hircus"
+ },
+ "XP_019785160.1": {
+  "gene_id": "109549074",
+  "simbolo": "MARCKS",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019809793.1": {
+  "gene_id": "109553919",
+  "simbolo": "CDK1",
+  "taxon": "Bos indicus"
+ },
+ "XP_019813223.1": {
+  "gene_id": "109556404",
+  "simbolo": "CDC20",
+  "taxon": "Bos indicus"
+ },
+ "XP_019815149.2": {
+  "gene_id": "109558131",
+  "simbolo": "WEE2",
+  "taxon": "Bos indicus"
+ },
+ "XP_019791885.2": {
+  "gene_id": "101321751",
+  "simbolo": "ITPR2",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019805724.1": {
+  "gene_id": "101332744",
+  "simbolo": "ATP2A2",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_019803166.1": {
+  "gene_id": "101333185",
+  "simbolo": "STIMATE",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_017894386.1": {
+  "gene_id": "102184768",
+  "simbolo": "ITPR3",
+  "taxon": "Capra hircus"
+ },
+ "XP_017904563.1": {
+  "gene_id": "102189564",
+  "simbolo": "WBP2NL",
+  "taxon": "Capra hircus"
+ },
+ "XP_017922587.1": {
+  "gene_id": "102171745",
+  "simbolo": "LOC102171745",
+  "taxon": "Capra hircus"
+ },
+ "XP_027813943.1": {
+  "gene_id": "101108864",
+  "simbolo": "ITPR1",
+  "taxon": "Ovis aries"
+ },
+ "XP_025150879.1": {
+  "gene_id": "102396094",
+  "simbolo": "CALM1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_025122284.1": {
+  "gene_id": "102402078",
+  "simbolo": "STIM1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_019822741.2": {
+  "gene_id": "109563806",
+  "simbolo": "MARCKS",
+  "taxon": "Bos indicus"
+ },
+ "XP_019830421.1": {
+  "gene_id": "109569499",
+  "simbolo": "STIM1",
+  "taxon": "Bos indicus"
+ },
+ "XP_019832711.1": {
+  "gene_id": "109571032",
+  "simbolo": "ATP2A2",
+  "taxon": "Bos indicus"
+ },
+ "XP_025140567.1": {
+  "gene_id": "102389415",
+  "simbolo": "CAMK2G",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_025140367.1": {
+  "gene_id": "102405957",
+  "simbolo": "CDK1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_025147463.3": {
+  "gene_id": "102416611",
+  "simbolo": "WEE2",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_019829022.2": {
+  "gene_id": "109568259",
+  "simbolo": "FBXO43",
+  "taxon": "Bos indicus"
+ },
+ "XP_019838657.2": {
+  "gene_id": "109575025",
+  "simbolo": "CCNB1",
+  "taxon": "Bos indicus"
+ },
+ "XP_019843475.1": {
+  "gene_id": "109578571",
+  "simbolo": "PLK1",
+  "taxon": "Bos indicus"
+ },
+ "XP_025150520.2": {
+  "gene_id": "112587511",
+  "simbolo": "MARCKS",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_025140793.1": {
+  "gene_id": "102401062",
+  "simbolo": "ITPR2",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_025127354.2": {
+  "gene_id": "102409793",
+  "simbolo": "ITPR3",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_019815725.2": {
+  "gene_id": "109558850",
+  "simbolo": "WBP2NL",
+  "taxon": "Bos indicus"
+ },
+ "XP_019821295.1": {
+  "gene_id": "109562732",
+  "simbolo": "ACTL7A",
+  "taxon": "Bos indicus"
+ },
+ "XP_019839972.2": {
+  "gene_id": "109576078",
+  "simbolo": "STIMATE",
+  "taxon": "Bos indicus"
+ },
+ "XP_019840112.2": {
+  "gene_id": "109576135",
+  "simbolo": "ITPR1",
+  "taxon": "Bos indicus"
+ },
+ "XP_019819154.2": {
+  "gene_id": "109561206",
+  "simbolo": "ACTL9",
+  "taxon": "Bos indicus"
+ },
+ "XP_044797148.2": {
+  "gene_id": "102403754",
+  "simbolo": "PLCZ1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_044784503.2": {
+  "gene_id": "102406889",
+  "simbolo": "FBXO43",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_044798423.1": {
+  "gene_id": "102404369",
+  "simbolo": "WBP2NL",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_042090529.1": {
+  "gene_id": "101104344",
+  "simbolo": "ATP2A2",
+  "taxon": "Ovis aries"
+ },
+ "XP_027818147.1": {
+  "gene_id": "101108884",
+  "simbolo": "CAMK2G",
+  "taxon": "Ovis aries"
+ },
+ "XP_027827926.1": {
+  "gene_id": "101115216",
+  "simbolo": "CALM1",
+  "taxon": "Ovis aries"
+ },
+ "XP_027835835.1": {
+  "gene_id": "101120694",
+  "simbolo": "CCNB1",
+  "taxon": "Ovis aries"
+ },
+ "XP_027821643.1": {
+  "gene_id": "101122850",
+  "simbolo": "PLCZ1",
+  "taxon": "Ovis aries"
+ },
+ "XP_033723852.1": {
+  "gene_id": "101320018",
+  "simbolo": "CDC20",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_033695579.1": {
+  "gene_id": "101330038",
+  "simbolo": "PLK1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_042110513.1": {
+  "gene_id": "106991352",
+  "simbolo": "FBXO43",
+  "taxon": "Ovis aries"
+ },
+ "XP_042103750.1": {
+  "gene_id": "101105151",
+  "simbolo": "WBP2NL",
+  "taxon": "Ovis aries"
+ },
+ "XP_033698150.1": {
+  "gene_id": "101318783",
+  "simbolo": "CAMK2G",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_033721573.1": {
+  "gene_id": "101325472",
+  "simbolo": "WBP2NL",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_033720301.1": {
+  "gene_id": "101338496",
+  "simbolo": "ITPR3",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_044790243.1": {
+  "gene_id": "102412452",
+  "simbolo": "ITPR1",
+  "taxon": "Bubalus bubalis"
+ },
+ "XP_070633941.1": {
+  "gene_id": "109576552",
+  "simbolo": "ITPR3",
+  "taxon": "Bos indicus"
+ },
+ "XP_027814802.2": {
+  "gene_id": "114109674",
+  "simbolo": "ITPR3",
+  "taxon": "Ovis aries"
+ },
+ "XP_033715171.2": {
+  "gene_id": "117312784",
+  "simbolo": "ACTL7A",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_070625624.1": {
+  "gene_id": "109571127",
+  "simbolo": "LOC109571127",
+  "taxon": "Bos indicus"
+ },
+ "XP_070654122.1": {
+  "gene_id": "109565417",
+  "simbolo": "CALM1",
+  "taxon": "Bos indicus"
+ },
+ "XP_073650739.1": {
+  "gene_id": "101333406",
+  "simbolo": "FBXO43",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_070644730.1": {
+  "gene_id": "109558802",
+  "simbolo": "PLCZ1",
+  "taxon": "Bos indicus"
+ },
+ "XP_070645037.1": {
+  "gene_id": "109558967",
+  "simbolo": "ATP2B1",
+  "taxon": "Bos indicus"
+ },
+ "XP_086231430.1": {
+  "gene_id": "147345250",
+  "simbolo": "PLK1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086194580.1": {
+  "gene_id": "147358185",
+  "simbolo": "STIM1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086192257.1": {
+  "gene_id": "147359115",
+  "simbolo": "FBXO43",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086175272.1": {
+  "gene_id": "147363848",
+  "simbolo": "CALM1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086173347.1": {
+  "gene_id": "147365806",
+  "simbolo": "MARCKS",
+  "taxon": "Bos grunniens"
+ },
+ "XP_073643688.1": {
+  "gene_id": "101336714",
+  "simbolo": "ITPR1",
+  "taxon": "Tursiops truncatus"
+ },
+ "XP_070638136.1": {
+  "gene_id": "109553698",
+  "simbolo": "CAMK2G",
+  "taxon": "Bos indicus"
+ },
+ "XP_070644690.1": {
+  "gene_id": "109558547",
+  "simbolo": "ITPR2",
+  "taxon": "Bos indicus"
+ },
+ "XP_086238124.1": {
+  "gene_id": "147342897",
+  "simbolo": "CAMK2G",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086227327.1": {
+  "gene_id": "147346596",
+  "simbolo": "ITPR3",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086222746.1": {
+  "gene_id": "147348205",
+  "simbolo": "ITPR1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086223805.1": {
+  "gene_id": "147348399",
+  "simbolo": "STIMATE",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086218180.1": {
+  "gene_id": "147350483",
+  "simbolo": "CCNB1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086203784.1": {
+  "gene_id": "147355423",
+  "simbolo": "ATP2A2",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086171997.1": {
+  "gene_id": "147367761",
+  "simbolo": "ACTL7A",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086203775.1": {
+  "gene_id": "147355406",
+  "simbolo": "LOC147355406",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086238557.1": {
+  "gene_id": "147343070",
+  "simbolo": "CDK1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086259931.1": {
+  "gene_id": "147371382",
+  "simbolo": "ATP2B1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086260468.1": {
+  "gene_id": "147372611",
+  "simbolo": "PLCZ1",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086251297.1": {
+  "gene_id": "147373671",
+  "simbolo": "WEE2",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086239641.1": {
+  "gene_id": "147375162",
+  "simbolo": "CDC20",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086257778.1": {
+  "gene_id": "147372549",
+  "simbolo": "ITPR2",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086260487.1": {
+  "gene_id": "147373175",
+  "simbolo": "WBP2NL",
+  "taxon": "Bos grunniens"
+ },
+ "XP_086265863.1": {
+  "gene_id": "147368695",
+  "simbolo": "ACTL9",
+  "taxon": "Bos grunniens"
+ }
+}

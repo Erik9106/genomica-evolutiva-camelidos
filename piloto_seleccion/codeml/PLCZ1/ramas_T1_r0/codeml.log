@@ -18,7 +18,7 @@ TREE #  1
 
 ntime & nrate & np:    63     4    67
 Out..
-lnL  = -11609.328241
-14017 lfun, 42051 eigenQcodon, 883071 P(t)
+lnL  = -11609.360572
+19037 lfun, 57111 eigenQcodon, 1199331 P(t)
 
-Time used:  5:44
+Time used:  7:32

@@ -1,6 +1,6 @@
 CODONML in paml version 4.10.10, 27 Jan 2026
-1 ambiguous codons are seen in the data:
- ---
+2 ambiguous codons are seen in the data:
+ --- NNN
 
 
      4224 bytes for distance
@@ -18,7 +18,7 @@ TREE #  1
 
 ntime & nrate & np:    63     4    67
 Out..
-lnL  = -8026.986217
-11329 lfun, 33987 eigenQcodon, 713727 P(t)
+lnL  = -8027.027558
+10752 lfun, 32256 eigenQcodon, 677376 P(t)
 
-Time used:  3:56
+Time used:  3:42

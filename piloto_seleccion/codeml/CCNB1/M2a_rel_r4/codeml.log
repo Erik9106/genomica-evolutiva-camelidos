@@ -13,9 +13,9 @@ TREE #  1
   5294800 bytes for conP, adjusted
 
 ntime & nrate & np:    63     3    68
-Qfactor_NS = 4.613717
+Qfactor_NS = 3.943423
 Out..
-lnL  = -5836.859470
-11398 lfun, 45592 eigenQcodon, 2154222 P(t)
+lnL  = -5832.232722
+11062 lfun, 44248 eigenQcodon, 2090718 P(t)
 
-Time used:  8:59
+Time used:  8:47

@@ -42,19 +42,19 @@ List of models sorted by BIC scores:
 
 Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
 JTT+I             -4185.729    8499.458 +   0.0659    8506.661 +     0.16    8826.281 +    0.611
-LG+I              -4186.301    8500.603 -   0.0372    8507.806 +   0.0902    8827.426 +    0.345
+LG+I              -4186.301    8500.602 -   0.0372    8507.806 +   0.0902    8827.425 +    0.345
 JTT+R2            -4185.729    8501.458 -   0.0243    8508.893 +   0.0524    8833.387 -   0.0175
 JTT+I+G4          -4186.219    8502.439 -   0.0149    8509.874 -   0.0321    8834.368 -   0.0107
-LG+R2             -4186.328    8502.656 -   0.0133    8510.091 -   0.0288    8834.585 -  0.00961
-LG+I+G4           -4186.996    8503.992 -  0.00683    8511.427 -   0.0148    8835.921 -  0.00493
+LG+R2             -4186.328    8502.655 -   0.0133    8510.090 -   0.0288    8834.585 -  0.00961
+LG+I+G4           -4186.996    8503.991 -  0.00683    8511.426 -   0.0148    8835.920 -  0.00493
 LG+R3             -4181.382    8496.763 +    0.254    8504.673 +    0.432    8838.906 -  0.00111
-LG+I+R2           -4186.305    8504.609 -  0.00502    8512.280 -  0.00963    8841.646 - 0.000282
-LG+G4             -4195.634    8519.268 - 3.29e-06    8526.471 - 7.98e-06    8846.091 - 3.05e-05
+LG+I+R2           -4186.305    8504.609 -  0.00502    8512.280 -  0.00963    8841.645 - 0.000282
+LG+G4             -4195.634    8519.267 - 3.29e-06    8526.471 - 7.98e-06    8846.090 - 3.05e-05
 LG+I+R3           -4181.880    8499.760 +   0.0567    8507.912 +   0.0855    8847.009 - 1.93e-05
 WAG+I             -4205.193    8538.385 - 2.32e-10    8545.589 - 5.63e-10    8865.208 - 2.15e-09
 WAG+R2            -4205.207    8540.415 - 8.42e-11    8547.850 - 1.82e-10    8872.344 - 6.07e-11
 WAG+I+G4          -4205.813    8541.626 -  4.6e-11    8549.061 - 9.93e-11    8873.555 - 3.32e-11
-LG                -4225.832    8577.663 - 6.87e-19    8584.639 - 1.87e-18    8899.379 - 8.18e-17
+LG                -4225.831    8577.663 - 6.87e-19    8584.639 - 1.87e-18    8899.379 - 8.18e-17
 JTT+F+I           -4165.148    8496.297 +     0.32    8508.571 +   0.0615    8920.145 - 2.53e-21
 JTT+F+R2          -4165.149    8498.298 +    0.118    8510.879 -   0.0194    8927.253 - 7.25e-23
 JTT+F+I+G4        -4165.564    8499.128 +   0.0778    8511.709 -   0.0128    8928.083 - 4.79e-23
@@ -172,7 +172,7 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 Tree in newick format:
 
-(Homo_sapiens:0.0007735562,Mus_musculus:0.0040847209,(((((Sus_scrofa:0.0000010000,Phacochoerus_africanus:0.0008082422)Node6:0.0024976810,((((((((Bos_taurus:0.0000010000,Bos_indicus:0.0000010000)Node14:0.0008037065,(Bos_grunniens:0.0000010000,(Bison_bison:0.0000010000,Bison_bonasus:0.0000010000)Node16:0.0000010000)Node15:0.0000010000)Node13:0.0000010000,Bubalus_bubalis:0.0008030888)Node12:0.0016104429,(Capra_hircus:0.0016020117,Ovis_aries:0.0008020280)Node17:0.0016211195)Node11:0.0000010000,Moschus_berezovskii:0.0008026911)Node10:0.0000010000,(Cervus_elaphus:0.0000010000,Odocoileus_virginianus:0.0008030595)Node18:0.0008028740)Node9:0.0000010000,Giraffa_tippelskirchi:0.0008015474)Node8:0.0016102112,(((Tursiops_truncatus:0.0008071542,Delphinapterus_leucas:0.0000010000)Node21:0.0008039027,Balaenoptera_musculus:0.0000010000)Node20:0.0000010000,Hippopotamus_amphibius:0.0016059851)Node19:0.0000010000)Node7:0.0007947892)Node5:0.0014764321,(((Camelus_ferus:0.0000010000,Camelus_bactrianus:0.0000010000)Node24:0.0000010000,Camelus_dromedarius:0.0000010000)Node23:0.0000010000,((Vicugna_pacos:0.0000010000,(Lama_guanicoe:0.0007953918,Lama_glama:0.0000010000)Node27:0.0000010000)Node26:0.0000010000,Vicugna_vicugna:0.0000010000)Node25:0.0000010000)Node22:0.0058470871)Node4:0.0000010000,Myotis_myotis:0.0207433787)Node3:0.0009395122,((Equus_caballus:0.0040773130,Ceratotherium_simum:0.0007908314)Node29:0.0016141418,((Canis_lupus_familiaris:0.0016133342,Felis_catus:0.0015956952)Node31:0.0007940423,Manis_javanica:0.0056783322)Node30:0.0000010000)Node28:0.0000010000)Node2:0.0024461795)Node1;
+(Homo_sapiens:0.0007735562,Mus_musculus:0.0040847209,(((((Sus_scrofa:0.0000010000,Phacochoerus_africanus:0.0008082422)Node6:0.0024976810,((((((((Bos_taurus:0.0000010000,Bos_indicus:0.0000010000)Node14:0.0008037066,(Bos_grunniens:0.0000010000,(Bison_bison:0.0000010000,Bison_bonasus:0.0000010000)Node16:0.0000010000)Node15:0.0000010000)Node13:0.0000010000,Bubalus_bubalis:0.0008030888)Node12:0.0016104430,(Capra_hircus:0.0016020117,Ovis_aries:0.0008020280)Node17:0.0016211196)Node11:0.0000010000,Moschus_berezovskii:0.0008026912)Node10:0.0000010000,(Cervus_elaphus:0.0000010000,Odocoileus_virginianus:0.0008030595)Node18:0.0008028740)Node9:0.0000010000,Giraffa_tippelskirchi:0.0008015474)Node8:0.0016102112,(((Tursiops_truncatus:0.0008071542,Delphinapterus_leucas:0.0000010000)Node21:0.0008039027,Balaenoptera_musculus:0.0000010000)Node20:0.0000010000,Hippopotamus_amphibius:0.0016059851)Node19:0.0000010000)Node7:0.0007947892)Node5:0.0014764321,(((Camelus_ferus:0.0000010000,Camelus_bactrianus:0.0000010000)Node24:0.0000010000,Camelus_dromedarius:0.0000010000)Node23:0.0000010000,((Vicugna_pacos:0.0000010000,(Lama_guanicoe:0.0007953918,Lama_glama:0.0000010000)Node27:0.0000010000)Node26:0.0000010000,Vicugna_vicugna:0.0000010000)Node25:0.0000010000)Node22:0.0058470872)Node4:0.0000010000,Myotis_myotis:0.0207433789)Node3:0.0009395122,((Equus_caballus:0.0040773130,Ceratotherium_simum:0.0007908315)Node29:0.0016141419,((Canis_lupus_familiaris:0.0016133342,Felis_catus:0.0015956952)Node31:0.0007940423,Manis_javanica:0.0056783323)Node30:0.0000010000)Node28:0.0000010000)Node2:0.0024461795)Node1;
 
 ALISIM COMMAND
 --------------
@@ -193,7 +193,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Sun Dec 13 16:32:01 2026
-Total CPU time used: 1.79459 seconds (0h:0m:1s)
-Total wall-clock time used: 36.0146 seconds (0h:0m:36s)
+Date and time: Sun Dec 13 19:17:46 2026
+Total CPU time used: 2.10058 seconds (0h:0m:2s)
+Total wall-clock time used: 43.7498 seconds (0h:0m:43s)
 

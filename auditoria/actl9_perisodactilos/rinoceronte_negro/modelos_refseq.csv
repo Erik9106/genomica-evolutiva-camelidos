@@ -1,0 +1,7 @@
+especie,gene_id,simbolo,proteina,aa,low_quality,indels_corregidos
+Diceros bicornis minor,131403613,ACTL9,XP_058394021.1,417,True,corrected 2 indels
+Diceros bicornis minor,131394634,LOC131394634,XP_058382004.1,416,True,corrected 1 indel
+Ceratotherium simum simum,147912185,ACTL9,XP_087281418.1,469,True,corrected 1 indel
+Ceratotherium simum simum,147911387,LOC147911387,XP_087284151.1,541,True,corrected 3 indels
+Ceratotherium simum simum,147911405,LOC147911405,XP_087284154.1,544,True,corrected 3 indels
+Ceratotherium simum simum,147912160,LOC147912160,XP_087282180.1,416,True,corrected 1 indel

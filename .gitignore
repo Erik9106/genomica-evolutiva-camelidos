@@ -27,3 +27,8 @@ __pycache__/
 # <GEN>.<analisis>.log
 errors.log
 huecos/toga/
+huecos/rnaseq/*.bam
+huecos/rnaseq/*.bam.bai
+huecos/rnaseq/region.fa*
+# Paquete de NCBI de a31: unzip locus_restantes/ncbi/paquete.zip -d locus_restantes/ncbi
+locus_restantes/ncbi/ncbi_dataset/

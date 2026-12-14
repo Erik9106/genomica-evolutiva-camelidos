@@ -1,20 +1,20 @@
 CODONML in paml version 4.10.10, 27 Jan 2026
-2 ambiguous codons are seen in the data:
- --- NNN
+1 ambiguous codons are seen in the data:
+ ---
 
 
      3968 bytes for distance
-   368928 bytes for conP
+   367952 bytes for conP
         0 bytes for fhK
   5000000 bytes for space
 
 TREE #  1
 (1, 2, ((((((((((((4, 15), (16, (18, 19))), 17), (5, 6)), 27), (24, 25)), 26), (((7, 22), 23), 21)), (3, 20)), (((8, 9), 10), ((11, (13, 14)), 12))), 32), (28, ((29, 30), 31))));   MP score: -1
-  5533920 bytes for conP, adjusted
+  5519280 bytes for conP, adjusted
 
 ntime & nrate & np:    61     2    63
 Out..
-lnL  = -8680.157107
-9803 lfun, 9803 eigenQcodon, 597983 P(t)
+lnL  = -8723.367863
+9742 lfun, 9742 eigenQcodon, 594262 P(t)
 
-Time used:  2:45
+Time used:  2:31

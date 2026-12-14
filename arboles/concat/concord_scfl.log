@@ -6,20 +6,20 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -te concat.treefile -p concat.best_scheme.nex --scfl 100 -T 16 --seed 12345 --prefix concord_scfl -quiet
 Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sat Dec 12 22:26:58 2026
+Time:    Sun Dec 13 19:16:21 2026
 Kernel:  AVX+FMA - 16 threads (24 CPU cores detected)
 
 Reading partition model file concat.best_scheme.nex ...
 Partition file is in NEXUS format...
 Loading 21 partitions...
 Reading alignment file parts/ACTL7A.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00154686 secs
+Reading fasta file: done in 0.001508 secs
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.000993967 secs using 1935% CPU
+Constructing alignment: done in 0.00108886 secs
 Alignment has 33 sequences with 1314 columns, 457 distinct patterns
 334 parsimony-informative, 199 singleton sites, 781 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 0.0215571 secs using 1578% CPU
+Analyzing sequences: done in 3.00407e-05 secs using 1728% CPU
    1  Homo_sapiens              1.14%    passed     85.95%
    2  Mus_musculus              0.00%    passed     63.26%
    3  Bos_taurus                0.00%    passed     72.61%
@@ -55,96 +55,96 @@ Analyzing sequences: done in 0.0215571 secs using 1578% CPU
   33  Myotis_myotis             0.00%    passed     11.20%
 ****  TOTAL                     0.24%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ACTL9.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00137496 secs using 1238% CPU
+Reading fasta file: done in 0.00134301 secs using 1462% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00113702 secs using 51.63% CPU
-Alignment has 32 sequences with 1245 columns, 522 distinct patterns
-398 parsimony-informative, 249 singleton sites, 598 constant sites
+Constructing alignment: done in 0.00102496 secs using 1596% CPU
+Alignment has 32 sequences with 1245 columns, 528 distinct patterns
+403 parsimony-informative, 250 singleton sites, 592 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 0.0149632 secs using 1461% CPU
-   1  Homo_sapiens              0.00%    passed     87.89%
+Analyzing sequences: done in 3.00407e-05 secs using 1328% CPU
+   1  Homo_sapiens              0.00%    passed     89.13%
    2  Mus_musculus              0.24%    failed      0.00%
-   3  Sus_scrofa                0.00%    passed     89.48%
-   4  Bos_taurus                0.00%    passed     30.50%
-   5  Capra_hircus              0.00%    passed     56.01%
-   6  Ovis_aries                0.00%    passed     75.98%
-   7  Tursiops_truncatus        0.00%    passed     91.77%
-   8  Camelus_ferus             0.00%    passed     77.21%
-   9  Camelus_bactrianus        0.00%    passed     74.32%
-  10  Camelus_dromedarius       0.00%    passed     66.98%
-  11  Vicugna_pacos             0.00%    passed     88.93%
-  12  Vicugna_vicugna           0.00%    passed     79.83%
-  13  Lama_guanicoe             0.00%    passed     85.89%
-  14  Lama_glama                0.00%    passed     85.89%
-  15  Bos_indicus               0.00%    passed     30.50%
-  16  Bos_grunniens             0.00%    passed     30.50%
-  17  Bubalus_bubalis           0.00%    passed     38.33%
-  18  Bison_bison               0.00%    passed     34.61%
-  19  Bison_bonasus             0.00%    passed     34.61%
-  20  Phacochoerus_africanus    0.00%    passed     86.64%
-  21  Hippopotamus_amphibius    1.20%    passed     74.12%
-  22  Delphinapterus_leucas     0.00%    passed     86.35%
-  23  Balaenoptera_musculus     0.00%    passed     43.63%
-  24  Cervus_elaphus            0.00%    passed     72.68%
-  25  Odocoileus_virginianus    0.00%    passed     89.87%
-  26  Giraffa_tippelskirchi     0.00%    passed     73.07%
-  27  Moschus_berezovskii       0.00%    passed     63.56%
-  28  Ceratotherium_simum       0.48%    failed      0.83%
-  29  Canis_lupus_familiaris    0.00%    passed     81.70%
-  30  Felis_catus               0.00%    failed      0.05%
-  31  Manis_javanica            1.20%    failed      0.10%
-  32  Myotis_myotis             9.16%    passed     26.17%
-****  TOTAL                     0.38%  4 sequences failed composition chi2 test (p-value<5%; df=3)
+   3  Sus_scrofa                0.00%    passed     93.33%
+   4  Bos_taurus                0.00%    passed     35.47%
+   5  Capra_hircus              0.00%    passed     61.48%
+   6  Ovis_aries                0.00%    passed     80.71%
+   7  Tursiops_truncatus        0.00%    passed     89.18%
+   8  Camelus_ferus             0.00%    passed     70.60%
+   9  Camelus_bactrianus        0.00%    passed     67.47%
+  10  Camelus_dromedarius       0.00%    passed     59.81%
+  11  Vicugna_pacos             0.00%    passed     83.88%
+  12  Vicugna_vicugna           0.00%    passed     73.98%
+  13  Lama_guanicoe             0.00%    passed     80.40%
+  14  Lama_glama                0.00%    passed     80.40%
+  15  Bos_indicus               0.00%    passed     35.47%
+  16  Bos_grunniens             0.00%    passed     35.47%
+  17  Bubalus_bubalis           0.00%    passed     44.08%
+  18  Bison_bison               0.00%    passed     39.89%
+  19  Bison_bonasus             0.00%    passed     39.89%
+  20  Phacochoerus_africanus    0.00%    passed     91.04%
+  21  Hippopotamus_amphibius    1.20%    passed     67.83%
+  22  Delphinapterus_leucas     0.00%    passed     83.71%
+  23  Balaenoptera_musculus     0.00%    passed     37.46%
+  24  Cervus_elaphus            0.00%    passed     70.16%
+  25  Odocoileus_virginianus    0.00%    passed     87.41%
+  26  Giraffa_tippelskirchi     0.00%    passed     76.62%
+  27  Moschus_berezovskii       0.00%    passed     68.37%
+  28  Equus_caballus            0.00%    passed     50.43%
+  29  Canis_lupus_familiaris    0.00%    passed     76.51%
+  30  Felis_catus               0.00%    failed      0.03%
+  31  Manis_javanica            1.20%    failed      0.07%
+  32  Myotis_myotis             9.16%    passed     24.44%
+****  TOTAL                     0.37%  3 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ATP2A2.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00362492 secs using 1556% CPU
+Reading fasta file: done in 0.00261593 secs using 1417% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00258613 secs using 715.2% CPU
-Alignment has 33 sequences with 2991 columns, 544 distinct patterns
+Constructing alignment: done in 0.0021019 secs using 1468% CPU
+Alignment has 33 sequences with 2991 columns, 548 distinct patterns
 466 parsimony-informative, 273 singleton sites, 2252 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 0.00867891 secs using 1626% CPU
-   1  Homo_sapiens              0.00%    passed     98.16%
-   2  Mus_musculus              0.00%    passed     49.95%
-   3  Sus_scrofa                0.00%    passed     93.63%
-   4  Bos_taurus                0.00%    passed     92.63%
+Analyzing sequences: done in 1.28746e-05 secs using 201.9% CPU
+   1  Homo_sapiens              0.00%    passed     98.15%
+   2  Mus_musculus              0.00%    passed     49.76%
+   3  Sus_scrofa                0.00%    passed     93.66%
+   4  Bos_taurus                0.00%    passed     92.73%
    5  Capra_hircus              0.00%    passed     99.67%
-   6  Ovis_aries                0.00%    passed     99.57%
-   7  Tursiops_truncatus        0.00%    passed     98.34%
-   8  Camelus_ferus             0.00%    passed     53.27%
-   9  Camelus_bactrianus        0.00%    passed     52.04%
-  10  Camelus_dromedarius       0.00%    passed     44.06%
-  11  Vicugna_pacos             0.00%    passed     48.90%
-  12  Vicugna_vicugna           0.00%    passed     53.50%
-  13  Lama_guanicoe             0.00%    passed     48.90%
-  14  Lama_glama                0.00%    passed     48.90%
-  15  Bos_indicus               0.00%    passed     93.18%
-  16  Bos_grunniens             0.00%    passed     93.26%
-  17  Bubalus_bubalis           0.00%    passed     96.09%
-  18  Bison_bison               0.00%    passed     93.05%
-  19  Bison_bonasus             0.00%    passed     93.05%
-  20  Phacochoerus_africanus    0.00%    passed     98.30%
-  21  Hippopotamus_amphibius    0.00%    passed     98.89%
-  22  Delphinapterus_leucas     0.00%    passed     97.48%
-  23  Balaenoptera_musculus     0.00%    passed     94.56%
-  24  Cervus_elaphus            0.00%    passed     99.40%
-  25  Odocoileus_virginianus    0.00%    passed     85.29%
-  26  Giraffa_tippelskirchi     0.00%    passed     82.30%
-  27  Moschus_berezovskii       0.00%    passed     82.73%
-  28  Equus_caballus            0.00%    passed     94.61%
-  29  Ceratotherium_simum       0.00%    passed     75.05%
-  30  Canis_lupus_familiaris    0.00%    passed     95.78%
-  31  Felis_catus               0.00%    passed     76.44%
-  32  Manis_javanica            0.00%    passed     86.41%
-  33  Myotis_myotis             0.00%    passed     89.67%
-****  TOTAL                     0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+   6  Ovis_aries                0.00%    passed     99.59%
+   7  Tursiops_truncatus        0.00%    passed     98.35%
+   8  Camelus_ferus             0.60%    passed     56.69%
+   9  Camelus_bactrianus        0.00%    passed     51.91%
+  10  Camelus_dromedarius       0.00%    passed     43.94%
+  11  Vicugna_pacos             0.00%    passed     48.76%
+  12  Vicugna_vicugna           0.00%    passed     53.35%
+  13  Lama_guanicoe             0.00%    passed     48.76%
+  14  Lama_glama                0.00%    passed     48.76%
+  15  Bos_indicus               0.00%    passed     93.27%
+  16  Bos_grunniens             0.00%    passed     93.33%
+  17  Bubalus_bubalis           0.00%    passed     96.14%
+  18  Bison_bison               0.00%    passed     93.14%
+  19  Bison_bonasus             0.00%    passed     93.14%
+  20  Phacochoerus_africanus    0.00%    passed     98.32%
+  21  Hippopotamus_amphibius    0.00%    passed     98.90%
+  22  Delphinapterus_leucas     0.00%    passed     97.50%
+  23  Balaenoptera_musculus     0.00%    passed     94.63%
+  24  Cervus_elaphus            0.00%    passed     99.42%
+  25  Odocoileus_virginianus    0.00%    passed     85.42%
+  26  Giraffa_tippelskirchi     0.00%    passed     82.44%
+  27  Moschus_berezovskii       0.00%    passed     82.85%
+  28  Equus_caballus            0.00%    passed     94.64%
+  29  Ceratotherium_simum       0.00%    passed     75.19%
+  30  Canis_lupus_familiaris    0.00%    passed     95.77%
+  31  Felis_catus               0.00%    passed     76.34%
+  32  Manis_javanica            0.00%    passed     86.52%
+  33  Myotis_myotis             0.00%    passed     89.73%
+****  TOTAL                     0.02%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ATP2B1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00320411 secs using 1508% CPU
+Reading fasta file: done in 0.00272799 secs using 1452% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00342298 secs using 1232% CPU
+Constructing alignment: done in 0.00315309 secs using 1381% CPU
 Alignment has 33 sequences with 3660 columns, 534 distinct patterns
 471 parsimony-informative, 348 singleton sites, 2841 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 0.00402904 secs using 1447% CPU
+Analyzing sequences: done in 1.38283e-05 secs using 195.3% CPU
    1  Homo_sapiens              0.00%    passed     51.09%
    2  Mus_musculus              0.00%    failed      0.00%
    3  Sus_scrofa                0.00%    failed      3.03%
@@ -180,13 +180,13 @@ Analyzing sequences: done in 0.00402904 secs using 1447% CPU
   33  Myotis_myotis             0.00%    passed     93.17%
 ****  TOTAL                     0.00%  2 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/CALM1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00120521 secs using 1204% CPU
+Reading fasta file: done in 0.000906944 secs using 1401% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.0014801 secs using 1501% CPU
+Constructing alignment: done in 0.00037694 secs using 1460% CPU
 Alignment has 33 sequences with 447 columns, 102 distinct patterns
 80 parsimony-informative, 22 singleton sites, 345 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 3.19481e-05 secs using 2441% CPU
+Analyzing sequences: done in 1.21593e-05 secs using 82.24% CPU
    1  Homo_sapiens              0.00%    passed     43.67%
    2  Mus_musculus              0.00%    passed     96.78%
    3  Sus_scrofa                0.00%    passed     95.88%
@@ -222,13 +222,13 @@ Analyzing sequences: done in 3.19481e-05 secs using 2441% CPU
   33  Myotis_myotis             0.00%    passed     73.14%
 ****  TOTAL                     0.04%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/CAMK2G.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00163198 secs using 1419% CPU
+Reading fasta file: done in 0.00135207 secs using 1466% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00138307 secs using 882.7% CPU
+Constructing alignment: done in 0.00131798 secs using 1598% CPU
 Alignment has 33 sequences with 1554 columns, 240 distinct patterns
 163 parsimony-informative, 130 singleton sites, 1261 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.19209e-05 secs using 92.27% CPU
+Analyzing sequences: done in 1.50204e-05 secs using 159.8% CPU
    1  Homo_sapiens              0.00%    passed     99.35%
    2  Mus_musculus              0.00%    passed     77.11%
    3  Sus_scrofa                0.00%    passed     94.92%
@@ -264,55 +264,55 @@ Analyzing sequences: done in 1.19209e-05 secs using 92.27% CPU
   33  Myotis_myotis             0.00%    passed     60.86%
 ****  TOTAL                     0.58%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/CCNB1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00160098 secs using 1426% CPU
+Reading fasta file: done in 0.00163388 secs using 1394% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00115299 secs using 580% CPU
-Alignment has 33 sequences with 1281 columns, 348 distinct patterns
+Constructing alignment: done in 0.00114417 secs using 1515% CPU
+Alignment has 33 sequences with 1281 columns, 351 distinct patterns
 241 parsimony-informative, 203 singleton sites, 836 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.09673e-05 secs using 82.06% CPU
-   1  Homo_sapiens              0.00%    passed     67.40%
-   2  Mus_musculus              0.00%    passed     50.46%
-   3  Sus_scrofa                0.00%    passed     81.79%
-   4  Bos_taurus                0.00%    passed     98.02%
-   5  Capra_hircus              0.00%    passed     98.39%
-   6  Ovis_aries                0.00%    passed     93.95%
-   7  Tursiops_truncatus        0.00%    passed     99.20%
-   8  Camelus_ferus             0.00%    passed     99.59%
-   9  Camelus_bactrianus        0.00%    passed     99.58%
-  10  Camelus_dromedarius       0.00%    passed     99.58%
-  11  Vicugna_pacos             0.00%    passed     99.90%
-  12  Vicugna_vicugna           0.00%    passed     99.90%
-  13  Lama_guanicoe             0.00%    passed     99.71%
-  14  Lama_glama                0.00%    passed     99.71%
-  15  Bos_indicus               0.00%    passed     98.96%
-  16  Bos_grunniens             0.00%    passed     98.02%
-  17  Bubalus_bubalis           0.00%    passed     93.56%
-  18  Bison_bison               0.00%    passed     98.08%
-  19  Bison_bonasus             0.00%    passed     98.02%
-  20  Phacochoerus_africanus    1.64%    passed     92.55%
-  21  Hippopotamus_amphibius    0.00%    passed     91.63%
-  22  Delphinapterus_leucas     0.00%    passed     99.16%
+Analyzing sequences: done in 1.3113e-05 secs using 76.26% CPU
+   1  Homo_sapiens              0.00%    passed     67.64%
+   2  Mus_musculus              0.00%    passed     50.30%
+   3  Sus_scrofa                0.00%    passed     81.80%
+   4  Bos_taurus                0.00%    passed     98.01%
+   5  Capra_hircus              0.00%    passed     98.35%
+   6  Ovis_aries                0.00%    passed     93.90%
+   7  Tursiops_truncatus        0.00%    passed     99.17%
+   8  Camelus_ferus             0.70%    passed     99.37%
+   9  Camelus_bactrianus        0.00%    passed     99.57%
+  10  Camelus_dromedarius       0.00%    passed     99.57%
+  11  Vicugna_pacos             0.00%    passed     99.89%
+  12  Vicugna_vicugna           0.00%    passed     99.89%
+  13  Lama_guanicoe             0.00%    passed     99.70%
+  14  Lama_glama                0.00%    passed     99.70%
+  15  Bos_indicus               0.00%    passed     98.95%
+  16  Bos_grunniens             0.00%    passed     98.01%
+  17  Bubalus_bubalis           0.00%    passed     93.58%
+  18  Bison_bison               0.00%    passed     98.07%
+  19  Bison_bonasus             0.00%    passed     98.01%
+  20  Phacochoerus_africanus    1.64%    passed     92.53%
+  21  Hippopotamus_amphibius    0.00%    passed     91.59%
+  22  Delphinapterus_leucas     0.00%    passed     99.18%
   23  Balaenoptera_musculus     0.00%    passed     99.57%
-  24  Cervus_elaphus            0.00%    passed     96.86%
-  25  Odocoileus_virginianus    0.00%    passed     99.10%
-  26  Giraffa_tippelskirchi     0.00%    passed     96.49%
-  27  Moschus_berezovskii       0.00%    passed     95.18%
-  28  Equus_caballus            1.41%    passed     99.45%
-  29  Ceratotherium_simum       0.00%    passed     98.94%
-  30  Canis_lupus_familiaris    0.47%    passed     98.22%
-  31  Felis_catus               0.00%    passed     75.55%
-  32  Manis_javanica            0.70%    passed     79.99%
-  33  Myotis_myotis             0.00%    passed     98.98%
-****  TOTAL                     0.13%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+  24  Cervus_elaphus            0.00%    passed     96.83%
+  25  Odocoileus_virginianus    0.00%    passed     99.08%
+  26  Giraffa_tippelskirchi     0.00%    passed     96.44%
+  27  Moschus_berezovskii       0.00%    passed     95.19%
+  28  Equus_caballus            1.41%    passed     99.48%
+  29  Ceratotherium_simum       0.00%    passed     98.98%
+  30  Canis_lupus_familiaris    0.47%    passed     98.25%
+  31  Felis_catus               0.00%    passed     75.77%
+  32  Manis_javanica            0.70%    passed     80.08%
+  33  Myotis_myotis             0.00%    passed     98.95%
+****  TOTAL                     0.15%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/CDC20.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00170088 secs using 1462% CPU
+Reading fasta file: done in 0.00169802 secs using 1409% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00131607 secs using 1497% CPU
+Constructing alignment: done in 0.00132799 secs using 1599% CPU
 Alignment has 33 sequences with 1497 columns, 338 distinct patterns
 273 parsimony-informative, 173 singleton sites, 1051 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.19209e-05 secs using 92.27% CPU
+Analyzing sequences: done in 1.3113e-05 secs using 175.4% CPU
    1  Homo_sapiens              0.00%    passed     88.43%
    2  Mus_musculus              0.00%    passed     12.18%
    3  Sus_scrofa                0.00%    passed     18.76%
@@ -348,55 +348,55 @@ Analyzing sequences: done in 1.19209e-05 secs using 92.27% CPU
   33  Myotis_myotis             0.00%    passed     88.86%
 ****  TOTAL                     0.02%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/CDK1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00131011 secs using 1410% CPU
+Reading fasta file: done in 0.00118303 secs using 1410% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.000802994 secs using 1517% CPU
-Alignment has 33 sequences with 891 columns, 160 distinct patterns
-120 parsimony-informative, 111 singleton sites, 660 constant sites
+Constructing alignment: done in 0.000770807 secs using 1470% CPU
+Alignment has 33 sequences with 891 columns, 159 distinct patterns
+120 parsimony-informative, 110 singleton sites, 661 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.09673e-05 secs using 82.06% CPU
+Analyzing sequences: done in 1.19209e-05 secs using 92.27% CPU
    1  Homo_sapiens              0.00%    passed     98.97%
    2  Mus_musculus              0.00%    failed      0.00%
    3  Sus_scrofa                0.00%    passed     99.81%
-   4  Bos_taurus                0.00%    passed     97.53%
-   5  Capra_hircus              0.00%    passed     95.91%
-   6  Ovis_aries                0.00%    passed     94.33%
-   7  Tursiops_truncatus        0.00%    passed     96.15%
-   8  Camelus_ferus             0.00%    passed     91.77%
-   9  Camelus_bactrianus        0.00%    passed     91.77%
-  10  Camelus_dromedarius       0.00%    passed     91.77%
-  11  Vicugna_pacos             0.00%    passed     91.77%
-  12  Vicugna_vicugna           0.00%    passed     91.77%
-  13  Lama_guanicoe             0.00%    passed     91.77%
-  14  Lama_glama                0.00%    passed     91.77%
-  15  Bos_indicus               0.00%    passed     97.53%
-  16  Bos_grunniens             0.00%    passed     94.63%
-  17  Bubalus_bubalis           0.00%    passed     98.41%
-  18  Bison_bison               0.00%    passed     92.44%
-  19  Bison_bonasus             0.00%    passed     92.44%
-  20  Phacochoerus_africanus    0.00%    passed     99.24%
+   4  Bos_taurus                0.00%    passed     97.59%
+   5  Capra_hircus              0.00%    passed     95.99%
+   6  Ovis_aries                0.00%    passed     90.43%
+   7  Tursiops_truncatus        0.00%    passed     96.11%
+   8  Camelus_ferus             0.00%    passed     91.68%
+   9  Camelus_bactrianus        0.00%    passed     91.68%
+  10  Camelus_dromedarius       0.00%    passed     91.68%
+  11  Vicugna_pacos             0.00%    passed     91.68%
+  12  Vicugna_vicugna           0.00%    passed     91.68%
+  13  Lama_guanicoe             0.00%    passed     91.68%
+  14  Lama_glama                0.00%    passed     91.68%
+  15  Bos_indicus               0.00%    passed     97.59%
+  16  Bos_grunniens             0.00%    passed     94.73%
+  17  Bubalus_bubalis           0.00%    passed     98.46%
+  18  Bison_bison               0.00%    passed     92.56%
+  19  Bison_bonasus             0.00%    passed     92.56%
+  20  Phacochoerus_africanus    0.00%    passed     99.26%
   21  Hippopotamus_amphibius    0.00%    passed     99.68%
-  22  Delphinapterus_leucas     0.00%    passed     95.46%
-  23  Balaenoptera_musculus     0.00%    passed     97.11%
-  24  Cervus_elaphus            0.00%    passed     99.76%
+  22  Delphinapterus_leucas     0.00%    passed     95.43%
+  23  Balaenoptera_musculus     0.00%    passed     97.09%
+  24  Cervus_elaphus            0.00%    passed     99.77%
   25  Odocoileus_virginianus    0.00%    passed     99.96%
-  26  Giraffa_tippelskirchi     0.00%    passed     99.45%
-  27  Moschus_berezovskii       0.00%    passed     95.32%
-  28  Equus_caballus            0.00%    passed     99.11%
-  29  Ceratotherium_simum       0.00%    passed     97.10%
+  26  Giraffa_tippelskirchi     0.00%    passed     99.44%
+  27  Moschus_berezovskii       0.00%    passed     95.41%
+  28  Equus_caballus            0.00%    passed     99.15%
+  29  Ceratotherium_simum       0.00%    passed     97.04%
   30  Canis_lupus_familiaris    0.00%    passed     99.46%
-  31  Felis_catus               0.00%    passed     99.88%
-  32  Manis_javanica            0.00%    passed     98.97%
-  33  Myotis_myotis             0.00%    passed     97.56%
+  31  Felis_catus               0.00%    passed     99.87%
+  32  Manis_javanica            0.00%    passed     98.99%
+  33  Myotis_myotis             0.00%    passed     97.60%
 ****  TOTAL                     0.00%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/FBXO43.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00204277 secs using 1419% CPU
+Reading fasta file: done in 0.00197101 secs using 1250% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00189114 secs using 1597% CPU
+Constructing alignment: done in 0.00201702 secs using 1129% CPU
 Alignment has 33 sequences with 2019 columns, 824 distinct patterns
 576 parsimony-informative, 500 singleton sites, 943 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.5974e-05 secs using 87.64% CPU
+Analyzing sequences: done in 1.50204e-05 secs using 126.5% CPU
    1  Homo_sapiens              0.30%    passed     88.29%
    2  Mus_musculus              5.20%    failed      0.00%
    3  Sus_scrofa                0.74%    passed     77.53%
@@ -432,13 +432,13 @@ Analyzing sequences: done in 1.5974e-05 secs using 87.64% CPU
   33  Myotis_myotis             1.63%    passed     96.14%
 ****  TOTAL                     1.36%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ITPR1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00554085 secs using 1439% CPU
+Reading fasta file: done in 0.00636911 secs using 1402% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00732517 secs using 1434% CPU
+Constructing alignment: done in 0.00697899 secs using 1505% CPU
 Alignment has 33 sequences with 8082 columns, 1519 distinct patterns
 1630 parsimony-informative, 681 singleton sites, 5771 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.78814e-05 secs using 212.5% CPU
+Analyzing sequences: done in 2.09808e-05 secs using 185.9% CPU
    1  Homo_sapiens              0.00%    failed      0.00%
    2  Mus_musculus              0.00%    failed      4.93%
    3  Sus_scrofa                0.00%    failed      1.81%
@@ -474,13 +474,13 @@ Analyzing sequences: done in 1.78814e-05 secs using 212.5% CPU
   33  Myotis_myotis             0.04%    failed      0.00%
 ****  TOTAL                     0.00%  9 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ITPR2.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.0061841 secs using 1261% CPU
+Reading fasta file: done in 0.00638199 secs using 1368% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00708199 secs using 1399% CPU
+Constructing alignment: done in 0.00798106 secs using 1540% CPU
 Alignment has 33 sequences with 8103 columns, 1388 distinct patterns
 1479 parsimony-informative, 916 singleton sites, 5708 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 2.09808e-05 secs using 85.79% CPU
+Analyzing sequences: done in 2.00272e-05 secs using 539.3% CPU
    1  Homo_sapiens              0.00%    failed      0.70%
    2  Mus_musculus              0.00%    failed      0.00%
    3  Sus_scrofa                0.00%    passed     36.99%
@@ -516,13 +516,13 @@ Analyzing sequences: done in 2.09808e-05 secs using 85.79% CPU
   33  Myotis_myotis             0.00%    passed     95.21%
 ****  TOTAL                     0.00%  10 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ITPR3.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00584388 secs using 1504% CPU
+Reading fasta file: done in 0.00612283 secs using 1318% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00701308 secs using 1390% CPU
+Constructing alignment: done in 0.00695395 secs using 1278% CPU
 Alignment has 33 sequences with 7992 columns, 1286 distinct patterns
 1242 parsimony-informative, 889 singleton sites, 5861 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.5974e-05 secs using 262.9% CPU
+Analyzing sequences: done in 1.90735e-05 secs using 235.9% CPU
    1  Homo_sapiens              0.00%    passed     13.13%
    2  Mus_musculus              0.04%    failed      0.00%
    3  Sus_scrofa                0.00%    passed     70.79%
@@ -558,13 +558,13 @@ Analyzing sequences: done in 1.5974e-05 secs using 262.9% CPU
   33  Myotis_myotis             0.00%    failed      0.00%
 ****  TOTAL                     0.00%  4 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/MARCKS.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00116611 secs using 1095% CPU
+Reading fasta file: done in 0.00136495 secs using 1408% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.000795126 secs using 1469% CPU
+Constructing alignment: done in 0.00100493 secs using 1597% CPU
 Alignment has 33 sequences with 999 columns, 358 distinct patterns
 250 parsimony-informative, 197 singleton sites, 552 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.28746e-05 secs using 178.6% CPU
+Analyzing sequences: done in 1.78814e-05 secs using 984.3% CPU
    1  Homo_sapiens              0.90%    passed     95.14%
    2  Mus_musculus              8.11%    passed     80.23%
    3  Sus_scrofa                0.30%    passed     51.11%
@@ -600,13 +600,13 @@ Analyzing sequences: done in 1.28746e-05 secs using 178.6% CPU
   33  Myotis_myotis             0.90%    passed      8.02%
 ****  TOTAL                     0.59%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/ORAI1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00127316 secs using 1406% CPU
+Reading fasta file: done in 0.00116897 secs using 1406% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00062108 secs using 1597% CPU
+Constructing alignment: done in 0.000791073 secs using 1457% CPU
 Alignment has 33 sequences with 903 columns, 227 distinct patterns
 171 parsimony-informative, 103 singleton sites, 629 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.50204e-05 secs using 93.21% CPU
+Analyzing sequences: done in 1.28746e-05 secs using 85.44% CPU
    1  Homo_sapiens              0.33%    passed     99.20%
    2  Mus_musculus              0.00%    passed     33.26%
    3  Sus_scrofa                0.00%    passed     99.92%
@@ -642,97 +642,97 @@ Analyzing sequences: done in 1.50204e-05 secs using 93.21% CPU
   33  Myotis_myotis             0.00%    passed     81.65%
 ****  TOTAL                     0.05%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/PLCZ1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00177288 secs using 1227% CPU
+Reading fasta file: done in 0.00214005 secs using 1412% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00189018 secs using 1476% CPU
-Alignment has 33 sequences with 1869 columns, 696 distinct patterns
+Constructing alignment: done in 0.00162196 secs using 1464% CPU
+Alignment has 33 sequences with 1869 columns, 695 distinct patterns
 536 parsimony-informative, 339 singleton sites, 993 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.69277e-05 secs using 389.9% CPU
+Analyzing sequences: done in 5.19753e-05 secs using 1249% CPU
    1  Homo_sapiens              4.82%    passed     71.53%
    2  Mus_musculus              0.64%    failed      0.43%
-   3  Sus_scrofa                0.16%    passed     43.58%
-   4  Bos_taurus                0.00%    passed     93.62%
-   5  Capra_hircus              0.00%    passed     94.41%
-   6  Ovis_aries                0.00%    passed     95.04%
-   7  Tursiops_truncatus        0.16%    passed     97.91%
-   8  Camelus_ferus             0.16%    passed     91.74%
-   9  Camelus_bactrianus        0.00%    passed     91.67%
-  10  Camelus_dromedarius       0.16%    passed     93.03%
-  11  Vicugna_pacos             0.00%    passed     83.26%
-  12  Vicugna_vicugna           0.00%    passed     83.26%
+   3  Sus_scrofa                0.16%    passed     43.64%
+   4  Bos_taurus                0.00%    passed     93.63%
+   5  Capra_hircus              0.00%    passed     94.38%
+   6  Ovis_aries                0.00%    passed     95.03%
+   7  Tursiops_truncatus        0.16%    passed     97.93%
+   8  Camelus_ferus             0.00%    passed     91.68%
+   9  Camelus_bactrianus        0.00%    passed     91.68%
+  10  Camelus_dromedarius       0.00%    passed     92.89%
+  11  Vicugna_pacos             0.00%    passed     83.24%
+  12  Vicugna_vicugna           0.00%    passed     83.24%
   13  Lama_guanicoe             0.00%    passed     87.84%
-  14  Lama_glama                0.00%    passed     84.25%
-  15  Bos_indicus               0.00%    passed     93.62%
-  16  Bos_grunniens             0.00%    passed     93.59%
-  17  Bubalus_bubalis           0.00%    passed     94.34%
-  18  Bison_bison               0.00%    passed     94.21%
+  14  Lama_glama                0.00%    passed     84.23%
+  15  Bos_indicus               0.00%    passed     93.63%
+  16  Bos_grunniens             0.00%    passed     93.60%
+  17  Bubalus_bubalis           0.00%    passed     94.36%
+  18  Bison_bison               0.00%    passed     94.22%
   19  Bison_bonasus             0.00%    passed     95.68%
-  20  Phacochoerus_africanus    0.16%    passed     48.71%
-  21  Hippopotamus_amphibius    0.00%    passed     99.00%
-  22  Delphinapterus_leucas     0.16%    passed     98.56%
+  20  Phacochoerus_africanus    0.16%    passed     48.78%
+  21  Hippopotamus_amphibius    0.00%    passed     99.02%
+  22  Delphinapterus_leucas     0.16%    passed     98.57%
   23  Balaenoptera_musculus     0.00%    passed     99.04%
   24  Cervus_elaphus            0.00%    passed     99.00%
-  25  Odocoileus_virginianus    0.00%    passed     98.43%
-  26  Giraffa_tippelskirchi     0.32%    passed     79.09%
-  27  Moschus_berezovskii       0.00%    passed     95.81%
-  28  Equus_caballus            0.00%    passed     84.68%
-  29  Ceratotherium_simum      15.41%    passed     87.99%
-  30  Canis_lupus_familiaris    0.48%    passed     84.91%
+  25  Odocoileus_virginianus    0.00%    passed     98.44%
+  26  Giraffa_tippelskirchi     0.32%    passed     79.11%
+  27  Moschus_berezovskii       0.00%    passed     95.77%
+  28  Equus_caballus            0.00%    passed     84.71%
+  29  Ceratotherium_simum      15.41%    passed     87.97%
+  30  Canis_lupus_familiaris    0.48%    passed     84.86%
   31  Felis_catus               0.96%    passed     97.59%
-  32  Manis_javanica            0.00%    passed     82.78%
-  33  Myotis_myotis            15.09%    passed     35.17%
-****  TOTAL                     1.17%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+  32  Manis_javanica            0.00%    passed     82.83%
+  33  Myotis_myotis            15.09%    passed     35.12%
+****  TOTAL                     1.16%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/PLK1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00181794 secs using 1466% CPU
+Reading fasta file: done in 0.00208807 secs using 1456% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00152302 secs using 1599% CPU
-Alignment has 33 sequences with 1806 columns, 404 distinct patterns
+Constructing alignment: done in 0.00160599 secs using 1052% CPU
+Alignment has 33 sequences with 1806 columns, 409 distinct patterns
 334 parsimony-informative, 202 singleton sites, 1270 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.40667e-05 secs using 184.8% CPU
-   1  Homo_sapiens              0.17%    passed     58.60%
-   2  Mus_musculus              0.17%    passed     17.65%
-   3  Sus_scrofa                0.00%    passed     58.96%
-   4  Bos_taurus                0.00%    passed     96.97%
-   5  Capra_hircus              0.00%    passed     96.48%
-   6  Ovis_aries                0.00%    passed     99.69%
-   7  Tursiops_truncatus        0.00%    passed     99.37%
-   8  Camelus_ferus             0.00%    passed     96.85%
-   9  Camelus_bactrianus        0.00%    passed     96.85%
-  10  Camelus_dromedarius       0.00%    passed     95.72%
-  11  Vicugna_pacos             0.00%    passed     94.48%
-  12  Vicugna_vicugna           0.00%    passed     97.08%
-  13  Lama_guanicoe             0.00%    passed     97.34%
-  14  Lama_glama                0.00%    passed     96.30%
-  15  Bos_indicus               0.00%    passed     96.97%
-  16  Bos_grunniens             0.00%    passed     99.16%
-  17  Bubalus_bubalis           0.00%    passed     97.32%
-  18  Bison_bison               0.00%    passed     98.60%
-  19  Bison_bonasus             0.00%    passed     97.72%
-  20  Phacochoerus_africanus    0.00%    passed     77.55%
-  21  Hippopotamus_amphibius    0.00%    passed     76.62%
-  22  Delphinapterus_leucas     0.00%    passed     97.32%
-  23  Balaenoptera_musculus     0.00%    passed     99.38%
-  24  Cervus_elaphus            0.00%    passed     87.10%
-  25  Odocoileus_virginianus    0.00%    passed     96.62%
-  26  Giraffa_tippelskirchi     0.00%    passed     99.72%
-  27  Moschus_berezovskii       0.00%    passed     98.41%
-  28  Equus_caballus            0.00%    passed     97.35%
-  29  Ceratotherium_simum       0.00%    passed     99.82%
-  30  Canis_lupus_familiaris    0.00%    passed     62.91%
-  31  Felis_catus               0.00%    passed     96.87%
-  32  Manis_javanica            0.00%    passed     78.94%
-  33  Myotis_myotis             0.00%    passed     56.34%
-****  TOTAL                     0.01%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Analyzing sequences: done in 6.81877e-05 secs using 1368% CPU
+   1  Homo_sapiens              0.17%    passed     58.78%
+   2  Mus_musculus              0.17%    passed     17.73%
+   3  Sus_scrofa                0.00%    passed     58.73%
+   4  Bos_taurus                0.00%    passed     96.89%
+   5  Capra_hircus              0.00%    passed     96.50%
+   6  Ovis_aries                0.00%    passed     99.70%
+   7  Tursiops_truncatus        0.00%    passed     99.38%
+   8  Camelus_ferus             0.50%    passed     93.56%
+   9  Camelus_bactrianus        0.00%    passed     96.93%
+  10  Camelus_dromedarius       0.00%    passed     95.81%
+  11  Vicugna_pacos             0.00%    passed     94.58%
+  12  Vicugna_vicugna           0.00%    passed     97.15%
+  13  Lama_guanicoe             0.00%    passed     97.40%
+  14  Lama_glama                0.00%    passed     96.39%
+  15  Bos_indicus               0.00%    passed     96.89%
+  16  Bos_grunniens             0.00%    passed     99.12%
+  17  Bubalus_bubalis           0.00%    passed     97.26%
+  18  Bison_bison               0.00%    passed     98.55%
+  19  Bison_bonasus             0.00%    passed     97.65%
+  20  Phacochoerus_africanus    0.00%    passed     77.35%
+  21  Hippopotamus_amphibius    0.00%    passed     76.44%
+  22  Delphinapterus_leucas     0.00%    passed     97.36%
+  23  Balaenoptera_musculus     0.00%    passed     99.35%
+  24  Cervus_elaphus            0.00%    passed     86.97%
+  25  Odocoileus_virginianus    0.00%    passed     96.56%
+  26  Giraffa_tippelskirchi     0.00%    passed     99.70%
+  27  Moschus_berezovskii       0.00%    passed     98.46%
+  28  Equus_caballus            0.00%    passed     97.30%
+  29  Ceratotherium_simum       0.00%    passed     99.81%
+  30  Canis_lupus_familiaris    0.00%    passed     62.98%
+  31  Felis_catus               0.00%    passed     96.89%
+  32  Manis_javanica            0.00%    passed     79.13%
+  33  Myotis_myotis             0.00%    passed     56.20%
+****  TOTAL                     0.03%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/STIM1.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00191998 secs using 1474% CPU
+Reading fasta file: done in 0.00222397 secs using 1411% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.0018909 secs using 1600% CPU
+Constructing alignment: done in 0.00199604 secs using 1464% CPU
 Alignment has 33 sequences with 2049 columns, 401 distinct patterns
 342 parsimony-informative, 203 singleton sites, 1504 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.21593e-05 secs using 222.1% CPU
+Analyzing sequences: done in 1.97887e-05 secs using 1208% CPU
    1  Homo_sapiens              0.00%    passed     74.38%
    2  Mus_musculus              0.00%    passed      6.70%
    3  Sus_scrofa                0.00%    failed      0.02%
@@ -768,13 +768,13 @@ Analyzing sequences: done in 1.21593e-05 secs using 222.1% CPU
   33  Myotis_myotis             0.15%    passed     81.15%
 ****  TOTAL                     0.01%  2 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/STIMATE.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00128698 secs using 1415% CPU
+Reading fasta file: done in 0.00122809 secs using 1401% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.000756979 secs using 1472% CPU
+Constructing alignment: done in 0.000669003 secs using 1449% CPU
 Alignment has 33 sequences with 882 columns, 197 distinct patterns
 144 parsimony-informative, 90 singleton sites, 648 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.19209e-05 secs using 201.3% CPU
+Analyzing sequences: done in 3.00407e-05 secs using 2051% CPU
    1  Homo_sapiens              0.00%    passed     96.63%
    2  Mus_musculus              2.04%    passed     90.85%
    3  Sus_scrofa                0.00%    passed     94.56%
@@ -810,54 +810,55 @@ Analyzing sequences: done in 1.19209e-05 secs using 201.3% CPU
   33  Myotis_myotis             0.34%    passed     45.69%
 ****  TOTAL                     0.07%  1 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/WBP2NL.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00128698 secs using 1500% CPU
+Reading fasta file: done in 0.00135088 secs using 1405% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.000855923 secs using 1474% CPU
-Alignment has 32 sequences with 864 columns, 535 distinct patterns
+Constructing alignment: done in 0.00109696 secs using 1596% CPU
+Alignment has 33 sequences with 864 columns, 536 distinct patterns
 346 parsimony-informative, 217 singleton sites, 301 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 2.69413e-05 secs using 657% CPU
-   1  Homo_sapiens              0.35%    passed     95.77%
-   2  Mus_musculus              1.04%    passed     53.19%
-   3  Sus_scrofa                0.00%    passed     43.90%
-   4  Bos_taurus                0.00%    passed     98.92%
-   5  Capra_hircus              0.00%    passed     98.07%
-   6  Ovis_aries                0.35%    passed     99.58%
-   7  Tursiops_truncatus        9.72%    passed     87.34%
-   8  Camelus_ferus             0.00%    passed     83.27%
-   9  Camelus_dromedarius       0.00%    passed     86.36%
-  10  Vicugna_pacos             0.00%    passed     92.07%
-  11  Vicugna_vicugna           0.00%    passed     86.94%
-  12  Lama_guanicoe             0.00%    passed     89.82%
-  13  Lama_glama                0.00%    passed     89.82%
-  14  Camelus_bactrianus        0.00%    passed     86.13%
-  15  Bos_indicus               0.00%    passed     98.84%
-  16  Bubalus_bubalis           0.00%    passed     86.63%
-  17  Bison_bison               0.00%    passed     98.83%
-  18  Bison_bonasus             0.00%    passed     98.57%
-  19  Phacochoerus_africanus   42.71%    passed     63.59%
-  20  Hippopotamus_amphibius    0.00%    passed     93.00%
-  21  Delphinapterus_leucas     0.00%    passed     94.50%
-  22  Balaenoptera_musculus     0.00%    passed     89.52%
-  23  Cervus_elaphus            0.00%    passed     87.24%
-  24  Odocoileus_virginianus    1.39%    passed     82.81%
-  25  Giraffa_tippelskirchi     0.00%    passed     85.25%
-  26  Moschus_berezovskii       0.00%    passed     91.40%
-  27  Equus_caballus            4.86%    passed     53.07%
-  28  Ceratotherium_simum       2.43%    passed     81.52%
-  29  Canis_lupus_familiaris    0.00%    passed     57.72%
-  30  Felis_catus              32.99%    passed     74.88%
-  31  Manis_javanica            0.00%    passed     56.17%
-  32  Myotis_myotis             4.86%    passed     23.11%
-****  TOTAL                     3.15%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Analyzing sequences: done in 0.000152111 secs using 1418% CPU
+   1  Homo_sapiens              0.35%    passed     95.49%
+   2  Mus_musculus              1.04%    passed     52.88%
+   3  Sus_scrofa                0.00%    passed     42.99%
+   4  Bos_taurus                0.00%    passed     99.07%
+   5  Capra_hircus              0.00%    passed     98.15%
+   6  Ovis_aries                0.35%    passed     99.66%
+   7  Tursiops_truncatus        9.72%    passed     86.75%
+   8  Camelus_ferus             1.04%    passed     88.05%
+   9  Camelus_dromedarius       0.00%    passed     85.62%
+  10  Vicugna_pacos             0.00%    passed     91.56%
+  11  Vicugna_vicugna           0.00%    passed     86.25%
+  12  Lama_guanicoe             0.00%    passed     89.20%
+  13  Lama_glama                0.00%    passed     89.20%
+  14  Camelus_bactrianus        0.00%    passed     85.46%
+  15  Bos_indicus               0.00%    passed     99.02%
+  16  Bos_grunniens             0.00%    passed     98.07%
+  17  Bubalus_bubalis           0.00%    passed     87.36%
+  18  Bison_bison               0.00%    passed     99.00%
+  19  Bison_bonasus             0.00%    passed     98.77%
+  20  Phacochoerus_africanus   42.71%    passed     63.87%
+  21  Hippopotamus_amphibius    0.00%    passed     92.89%
+  22  Delphinapterus_leucas     0.00%    passed     94.17%
+  23  Balaenoptera_musculus     0.00%    passed     89.20%
+  24  Cervus_elaphus            0.00%    passed     87.94%
+  25  Odocoileus_virginianus    1.39%    passed     83.54%
+  26  Giraffa_tippelskirchi     0.00%    passed     85.97%
+  27  Moschus_berezovskii       0.00%    passed     91.84%
+  28  Equus_caballus            4.86%    passed     53.96%
+  29  Ceratotherium_simum       2.43%    passed     82.35%
+  30  Canis_lupus_familiaris    0.00%    passed     58.34%
+  31  Felis_catus              32.99%    passed     75.69%
+  32  Manis_javanica            0.00%    passed     56.95%
+  33  Myotis_myotis             4.86%    passed     22.45%
+****  TOTAL                     3.08%  0 sequences failed composition chi2 test (p-value<5%; df=3)
 Reading alignment file parts/WEE2.codon.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00178194 secs using 1422% CPU
+Reading fasta file: done in 0.00180793 secs using 1269% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.00149202 secs using 1597% CPU
+Constructing alignment: done in 0.001652 secs using 1460% CPU
 Alignment has 33 sequences with 1692 columns, 760 distinct patterns
 598 parsimony-informative, 311 singleton sites, 783 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 6.41346e-05 secs using 1523% CPU
+Analyzing sequences: done in 3.19481e-05 secs using 1164% CPU
    1  Homo_sapiens              0.53%    failed      1.63%
    2  Mus_musculus              2.30%    failed      1.27%
    3  Sus_scrofa                0.18%    passed     68.26%
@@ -894,14 +895,14 @@ Analyzing sequences: done in 6.41346e-05 secs using 1523% CPU
 ****  TOTAL                     0.87%  2 sequences failed composition chi2 test (p-value<5%; df=3)
 Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
 1		33	1314	334	781	K3Pu+F+I+R2	ACTL7A.codon.filt.fasta
-2	DNA	32	1245	398	598	HKY+F+I+R2	ACTL9.codon.filt.fasta
+2	DNA	32	1245	403	592	HKY+F+I+R2	ACTL9.codon.filt.fasta
 3	DNA	33	2991	466	2252	TPM3u+I+R2	ATP2A2.codon.filt.fasta
 4	DNA	33	3660	471	2841	GTR+F+I+R2	ATP2B1.codon.filt.fasta
 5	DNA	33	447	80	345	TIM3+F+I+G4	CALM1.codon.filt.fasta
 6	DNA	33	1554	163	1261	TN+F+I+R2	CAMK2G.codon.filt.fasta
 7	DNA	33	1281	241	837	HKY+G4	CCNB1.codon.filt.fasta
 8	DNA	33	1497	273	1051	TN+F+G4	CDC20.codon.filt.fasta
-9	DNA	33	891	120	660	HKY+G4	CDK1.codon.filt.fasta
+9	DNA	33	891	120	661	HKY+G4	CDK1.codon.filt.fasta
 10	DNA	33	2019	576	943	TPM3u+F+G4	FBXO43.codon.filt.fasta
 11	DNA	33	8082	1630	5771	GTR+F+R3	ITPR1.codon.filt.fasta
 12	DNA	33	8103	1479	5708	GTR+F+I+R3	ITPR2.codon.filt.fasta
@@ -912,7 +913,7 @@ Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
 17	DNA	33	1806	334	1270	TN+F+R3	PLK1.codon.filt.fasta
 18	DNA	33	2049	342	1504	TN+F+I+R2	STIM1.codon.filt.fasta
 19	DNA	33	882	144	648	TPM2u+I+R2	STIMATE.codon.filt.fasta
-20		32	864	346	301	K3P+G4	WBP2NL.codon.filt.fasta
+20		33	864	346	301	K3P+G4	WBP2NL.codon.filt.fasta
 21	DNA	33	1692	598	783	TIM+F+G4	WEE2.codon.filt.fasta
 Degree of missing data: 0.001
 Info: multi-threading strategy over partitions
@@ -920,122 +921,122 @@ Reading input tree file concat.treefile ...
 
 NOTE: 39 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.010)
-Initial log-likelihood: -267384.481
-Current log-likelihood at step 1: -253040.596
-Current log-likelihood at step 2: -251410.311
-Current log-likelihood at step 3: -250932.601
-Current log-likelihood at step 4: -250789.910
-Current log-likelihood at step 5: -250673.879
-Current log-likelihood at step 6: -250567.944
-Current log-likelihood at step 7: -250518.578
-Current log-likelihood at step 8: -250470.601
-Current log-likelihood at step 9: -250424.524
-Current log-likelihood at step 10: -250379.493
-Current log-likelihood at step 11: -250310.403
-Current log-likelihood at step 12: -250283.488
-Current log-likelihood at step 13: -250257.331
-Current log-likelihood at step 14: -250231.242
-Current log-likelihood at step 15: -250205.433
-Current log-likelihood at step 16: -250180.191
-Current log-likelihood at step 17: -250156.109
-Current log-likelihood at step 18: -250133.110
-Current log-likelihood at step 19: -250111.110
-Current log-likelihood at step 20: -250089.604
-Current log-likelihood at step 21: -250068.215
-Current log-likelihood at step 22: -250046.513
-Current log-likelihood at step 23: -250024.157
-Current log-likelihood at step 24: -250000.962
-Current log-likelihood at step 25: -249976.792
-Current log-likelihood at step 26: -249951.645
-Current log-likelihood at step 27: -249789.846
-Current log-likelihood at step 28: -249731.865
-Current log-likelihood at step 29: -249526.554
-Current log-likelihood at step 30: -249522.942
-Current log-likelihood at step 31: -249519.685
-Current log-likelihood at step 32: -249516.487
-Current log-likelihood at step 33: -249513.335
-Current log-likelihood at step 34: -249510.203
-Current log-likelihood at step 35: -249507.094
-Current log-likelihood at step 36: -249504.062
-Current log-likelihood at step 37: -249501.072
-Current log-likelihood at step 38: -249498.178
-Current log-likelihood at step 39: -249495.348
-Current log-likelihood at step 40: -249492.601
-Current log-likelihood at step 41: -249489.923
-Current log-likelihood at step 42: -249487.325
-Current log-likelihood at step 43: -249484.752
-Current log-likelihood at step 44: -249482.228
-Current log-likelihood at step 45: -249479.746
-Current log-likelihood at step 46: -249477.287
-Current log-likelihood at step 47: -249474.840
-Current log-likelihood at step 48: -249472.388
-Current log-likelihood at step 49: -249469.923
-Current log-likelihood at step 50: -249467.429
-Current log-likelihood at step 51: -249464.893
-Current log-likelihood at step 52: -249462.301
-Current log-likelihood at step 53: -249459.648
-Current log-likelihood at step 54: -249456.908
-Current log-likelihood at step 55: -249454.091
-Current log-likelihood at step 56: -249451.177
-Current log-likelihood at step 57: -249448.155
-Current log-likelihood at step 58: -249445.012
-Current log-likelihood at step 59: -249441.736
-Current log-likelihood at step 60: -249438.310
-Current log-likelihood at step 61: -249434.719
-Current log-likelihood at step 62: -249430.947
-Current log-likelihood at step 63: -249426.973
-Current log-likelihood at step 64: -249422.776
-Current log-likelihood at step 65: -249418.335
-Current log-likelihood at step 66: -249413.627
-Current log-likelihood at step 67: -249408.637
-Current log-likelihood at step 68: -249403.356
-Current log-likelihood at step 69: -249397.809
-Current log-likelihood at step 70: -249392.074
-Current log-likelihood at step 71: -249375.887
-Current log-likelihood at step 72: -249375.118
-Current log-likelihood at step 73: -249374.349
-Current log-likelihood at step 74: -249373.572
-Current log-likelihood at step 75: -249372.788
-Current log-likelihood at step 76: -249371.990
-Current log-likelihood at step 77: -249371.188
-Current log-likelihood at step 78: -249370.372
-Current log-likelihood at step 79: -249369.544
-Current log-likelihood at step 80: -249368.705
-Current log-likelihood at step 81: -249367.864
-Current log-likelihood at step 82: -249367.013
-Current log-likelihood at step 83: -249366.153
-Current log-likelihood at step 84: -249365.282
-Current log-likelihood at step 85: -249364.400
-Current log-likelihood at step 86: -249363.507
-Current log-likelihood at step 87: -249362.606
-Current log-likelihood at step 88: -249361.696
-Current log-likelihood at step 89: -249360.774
-Current log-likelihood at step 90: -249359.841
-Current log-likelihood at step 91: -249358.904
-Current log-likelihood at step 92: -249357.950
-Current log-likelihood at step 93: -249356.988
-Current log-likelihood at step 94: -249356.021
-Current log-likelihood at step 95: -249355.044
-Current log-likelihood at step 96: -249354.058
-Current log-likelihood at step 97: -249353.066
-Current log-likelihood at step 98: -249352.065
-Current log-likelihood at step 99: -249351.056
-Partition-specific rates:  1.322 1.784 0.774 0.585 0.887 0.515 0.829 0.766 0.536 1.232 1.109 0.900 0.998 1.209 1.166 1.434 1.000 0.671 0.822 1.955 1.526
-Parameters optimization took 99 rounds (4.683 sec)
+Initial log-likelihood: -267460.798
+Current log-likelihood at step 1: -253087.771
+Current log-likelihood at step 2: -251232.249
+Current log-likelihood at step 3: -250902.422
+Current log-likelihood at step 4: -250804.011
+Current log-likelihood at step 5: -250720.859
+Current log-likelihood at step 6: -250614.397
+Current log-likelihood at step 7: -250564.624
+Current log-likelihood at step 8: -250516.377
+Current log-likelihood at step 9: -250469.749
+Current log-likelihood at step 10: -250424.132
+Current log-likelihood at step 11: -250354.510
+Current log-likelihood at step 12: -250327.018
+Current log-likelihood at step 13: -250300.554
+Current log-likelihood at step 14: -250274.269
+Current log-likelihood at step 15: -250248.429
+Current log-likelihood at step 16: -250223.138
+Current log-likelihood at step 17: -250199.106
+Current log-likelihood at step 18: -250176.091
+Current log-likelihood at step 19: -250154.110
+Current log-likelihood at step 20: -250132.615
+Current log-likelihood at step 21: -250111.278
+Current log-likelihood at step 22: -250089.575
+Current log-likelihood at step 23: -250067.254
+Current log-likelihood at step 24: -250044.038
+Current log-likelihood at step 25: -250019.874
+Current log-likelihood at step 26: -249994.725
+Current log-likelihood at step 27: -249788.813
+Current log-likelihood at step 28: -249775.049
+Current log-likelihood at step 29: -249569.763
+Current log-likelihood at step 30: -249566.164
+Current log-likelihood at step 31: -249562.900
+Current log-likelihood at step 32: -249559.703
+Current log-likelihood at step 33: -249556.508
+Current log-likelihood at step 34: -249553.361
+Current log-likelihood at step 35: -249550.256
+Current log-likelihood at step 36: -249547.201
+Current log-likelihood at step 37: -249544.220
+Current log-likelihood at step 38: -249541.327
+Current log-likelihood at step 39: -249538.478
+Current log-likelihood at step 40: -249535.728
+Current log-likelihood at step 41: -249533.053
+Current log-likelihood at step 42: -249530.448
+Current log-likelihood at step 43: -249527.902
+Current log-likelihood at step 44: -249525.392
+Current log-likelihood at step 45: -249522.917
+Current log-likelihood at step 46: -249520.473
+Current log-likelihood at step 47: -249518.025
+Current log-likelihood at step 48: -249515.575
+Current log-likelihood at step 49: -249513.095
+Current log-likelihood at step 50: -249510.589
+Current log-likelihood at step 51: -249508.044
+Current log-likelihood at step 52: -249505.448
+Current log-likelihood at step 53: -249502.787
+Current log-likelihood at step 54: -249500.050
+Current log-likelihood at step 55: -249497.225
+Current log-likelihood at step 56: -249494.300
+Current log-likelihood at step 57: -249491.269
+Current log-likelihood at step 58: -249488.116
+Current log-likelihood at step 59: -249484.828
+Current log-likelihood at step 60: -249481.389
+Current log-likelihood at step 61: -249477.784
+Current log-likelihood at step 62: -249473.995
+Current log-likelihood at step 63: -249470.003
+Current log-likelihood at step 64: -249465.786
+Current log-likelihood at step 65: -249461.321
+Current log-likelihood at step 66: -249456.587
+Current log-likelihood at step 67: -249451.568
+Current log-likelihood at step 68: -249446.252
+Current log-likelihood at step 69: -249440.666
+Current log-likelihood at step 70: -249434.894
+Current log-likelihood at step 71: -249418.836
+Current log-likelihood at step 72: -249418.058
+Current log-likelihood at step 73: -249417.287
+Current log-likelihood at step 74: -249416.509
+Current log-likelihood at step 75: -249415.720
+Current log-likelihood at step 76: -249414.924
+Current log-likelihood at step 77: -249414.119
+Current log-likelihood at step 78: -249413.303
+Current log-likelihood at step 79: -249412.478
+Current log-likelihood at step 80: -249411.644
+Current log-likelihood at step 81: -249410.800
+Current log-likelihood at step 82: -249409.946
+Current log-likelihood at step 83: -249409.084
+Current log-likelihood at step 84: -249408.212
+Current log-likelihood at step 85: -249407.330
+Current log-likelihood at step 86: -249406.437
+Current log-likelihood at step 87: -249405.535
+Current log-likelihood at step 88: -249404.624
+Current log-likelihood at step 89: -249403.702
+Current log-likelihood at step 90: -249402.770
+Current log-likelihood at step 91: -249401.827
+Current log-likelihood at step 92: -249400.875
+Current log-likelihood at step 93: -249399.913
+Current log-likelihood at step 94: -249398.947
+Current log-likelihood at step 95: -249397.969
+Current log-likelihood at step 96: -249396.985
+Current log-likelihood at step 97: -249395.993
+Current log-likelihood at step 98: -249394.993
+Current log-likelihood at step 99: -249393.989
+Partition-specific rates:  1.321 1.816 0.774 0.584 0.886 0.514 0.827 0.765 0.534 1.231 1.108 0.900 0.998 1.209 1.166 1.432 0.999 0.670 0.822 1.950 1.525
+Parameters optimization took 99 rounds (4.678 sec)
 
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
 Wrote distance file to... 
 Partition information was printed to concord_scfl.best_model.nex
-BEST SCORE FOUND : -249351.056
-Total tree length: 0.925
+BEST SCORE FOUND : -249393.989
+Total tree length: 0.926
 
 Total number of iterations: 0
 CPU time used for tree search: 0.000 sec (0h:0m:0s)
 Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
-Total CPU time used: 73.472 sec (0h:1m:13s)
-Total wall-clock time used: 4.807 sec (0h:0m:4s)
+Total CPU time used: 72.946 sec (0h:1m:12s)
+Total wall-clock time used: 4.794 sec (0h:0m:4s)
 Computing site concordance factor using likelihood...
 0.733 sec
 Tree with site concordance factors written to concord_scfl.cf.tree
@@ -1048,4 +1049,4 @@ Analysis results written to:
   Maximum-likelihood tree:       concord_scfl.treefile
   Screen log file:               concord_scfl.log
 
-Date and Time: Sat Dec 12 22:27:05 2026
+Date and Time: Sun Dec 13 19:16:27 2026

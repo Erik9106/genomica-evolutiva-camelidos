@@ -1,0 +1,213 @@
+{
+ "genes": {
+  "ACTL7A": {
+   "simbolo": "ACTL7A",
+   "nombres": [
+    "actin like 7a",
+    "actin-like protein 7a",
+    "actin-like-7-alpha"
+   ]
+  },
+  "ACTL9": {
+   "simbolo": "ACTL9",
+   "nombres": [
+    "actin like 9",
+    "actin-like protein 9"
+   ]
+  },
+  "ATP2A2": {
+   "simbolo": "ATP2A2",
+   "nombres": [
+    "atpase sarcoplasmic/endoplasmic reticulum ca2+ transporting 2",
+    "calcium pump 2",
+    "calcium-transporting atpase sarcoplasmic reticulum type, slow twitch skeletal muscle isoform",
+    "endoplasmic reticulum class 1/2 ca(2+) atpase",
+    "sarcoplasmic/endoplasmic reticulum calcium atpase 2"
+   ]
+  },
+  "ATP2B1": {
+   "simbolo": "ATP2B1",
+   "nombres": [
+    "atpase plasma membrane ca2+ transporting 1",
+    "plasma membrane calcium atpase isoform 1",
+    "plasma membrane calcium pump isoform 1",
+    "plasma membrane calcium-transporting atpase 1"
+   ]
+  },
+  "CALM1": {
+   "simbolo": "CALM1",
+   "nombres": [
+    "calmodulin 1",
+    "calmodulin-1"
+   ]
+  },
+  "CAMK2G": {
+   "simbolo": "CAMK2G",
+   "nombres": [
+    "calcium/calmodulin dependent protein kinase ii gamma",
+    "calcium/calmodulin-dependent protein kinase type ii subunit gamma"
+   ]
+  },
+  "CCNB1": {
+   "simbolo": "CCNB1",
+   "nombres": [
+    "cyclin b1",
+    "g2/mitotic-specific cyclin-b1"
+   ]
+  },
+  "CDC20": {
+   "simbolo": "CDC20",
+   "nombres": [
+    "cell division cycle 20",
+    "cell division cycle protein 20 homolog",
+    "p55cdc"
+   ]
+  },
+  "CDK1": {
+   "simbolo": "CDK1",
+   "nombres": [
+    "cell division control protein 2 homolog",
+    "cell division protein kinase 1",
+    "cyclin dependent kinase 1",
+    "cyclin-dependent kinase 1",
+    "p34 protein kinase"
+   ]
+  },
+  "FBXO43": {
+   "simbolo": "FBXO43",
+   "nombres": [
+    "endogenous meiotic inhibitor 2",
+    "f-box only protein 43",
+    "f-box protein 43"
+   ]
+  },
+  "ITPR1": {
+   "simbolo": "ITPR1",
+   "nombres": [
+    "inositol 1,4,5 trisphosphate receptor",
+    "inositol 1,4,5-trisphosphate receptor type 1",
+    "inositol 1,4,5-trisphosphate-gated calcium channel itpr1",
+    "ip3 receptor isoform 1",
+    "type 1 inositol 1,4,5-trisphosphate receptor"
+   ]
+  },
+  "ITPR2": {
+   "simbolo": "ITPR2",
+   "nombres": [
+    "inositol 1,4,5-trisphosphate receptor type 2",
+    "inositol 1,4,5-trisphosphate-gated calcium channel itpr2",
+    "ip3 receptor isoform 2",
+    "type 2 inositol 1,4,5-trisphosphate receptor"
+   ]
+  },
+  "ITPR3": {
+   "simbolo": "ITPR3",
+   "nombres": [
+    "inositol 1,4,5-trisphosphate receptor type 3",
+    "inositol 1,4,5-trisphosphate-gated calcium channel itpr3",
+    "ip3 receptor isoform 3",
+    "type 3 inositol 1,4,5-trisphosphate receptor"
+   ]
+  },
+  "MARCKS": {
+   "simbolo": "MARCKS",
+   "nombres": [
+    "myristoylated alanine rich protein kinase c substrate",
+    "myristoylated alanine-rich c-kinase substrate",
+    "protein kinase c substrate, 80 kda protein, light chain"
+   ]
+  },
+  "ORAI1": {
+   "simbolo": "ORAI1",
+   "nombres": [
+    "calcium release-activated calcium channel protein 1",
+    "orai calcium release-activated calcium modulator 1",
+    "protein orai-1",
+    "transmembrane protein 142a"
+   ]
+  },
+  "PLCZ1": {
+   "simbolo": "PLCZ1",
+   "nombres": [
+    "1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase zeta-1",
+    "phosphoinositide phospholipase c-zeta-1",
+    "phospholipase c zeta 1",
+    "phospholipase c-zeta-1",
+    "testis-development protein nyd-sp27"
+   ]
+  },
+  "PLK1": {
+   "simbolo": "PLK1",
+   "nombres": [
+    "polo like kinase 1",
+    "polo-like kinase 1",
+    "serine/threonine-protein kinase 13",
+    "serine/threonine-protein kinase plk1"
+   ]
+  },
+  "STIM1": {
+   "simbolo": "STIM1",
+   "nombres": [
+    "stromal interaction molecule 1"
+   ]
+  },
+  "STIMATE": {
+   "simbolo": "STIMATE",
+   "nombres": [
+    "stim activating enhancer",
+    "stim-activating enhancer encoded by tmem110",
+    "store-operated calcium entry regulator stimate",
+    "transmembrane protein 110"
+   ]
+  },
+  "WBP2NL": {
+   "simbolo": "WBP2NL",
+   "nombres": [
+    "postacrosomal sheath ww domain-binding protein",
+    "wbp2 n-terminal like",
+    "ww domain-binding protein 2-like"
+   ]
+  },
+  "WEE2": {
+   "simbolo": "WEE2",
+   "nombres": [
+    "wee1-like protein kinase 1b",
+    "wee1-like protein kinase 2",
+    "wee1b kinase",
+    "wee2 oocyte meiosis inhibiting kinase"
+   ]
+  }
+ },
+ "taxid": {
+  "Homo_sapiens": 9606,
+  "Mus_musculus": 10090,
+  "Bos_taurus": 9913,
+  "Capra_hircus": 9925,
+  "Ovis_aries": 9940,
+  "Tursiops_truncatus": 9739,
+  "Camelus_ferus": 419612,
+  "Camelus_bactrianus": 9837,
+  "Camelus_dromedarius": 9838,
+  "Vicugna_pacos": 30538,
+  "Sus_scrofa": 9823,
+  "Bos_indicus": 9915,
+  "Bos_grunniens": 30521,
+  "Bubalus_bubalis": 89462,
+  "Bison_bison": 9901,
+  "Bison_bonasus": 9902,
+  "Phacochoerus_africanus": 41426,
+  "Hippopotamus_amphibius": 9833,
+  "Delphinapterus_leucas": 9749,
+  "Balaenoptera_musculus": 9771,
+  "Cervus_elaphus": 9860,
+  "Odocoileus_virginianus": 9874,
+  "Giraffa_tippelskirchi": 439328,
+  "Moschus_berezovskii": 68408,
+  "Equus_caballus": 9796,
+  "Ceratotherium_simum": 9807,
+  "Canis_lupus_familiaris": 9615,
+  "Felis_catus": 9685,
+  "Manis_javanica": 9974,
+  "Myotis_myotis": 51298
+ }
+}

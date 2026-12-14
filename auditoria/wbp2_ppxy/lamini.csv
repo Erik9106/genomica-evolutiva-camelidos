@@ -1,0 +1,5 @@
+ensamblaje,taxon,region,cubierto,identidad_nt,cambios_marco,paradas,aa,ppxy,posiciones,difiere_de_alpaca_X1
+V.vicugna,Vicugna_vicugna,V.vicugna MU060807.1:2258941-2296863 plus,0-261/261,0.9962,0,0,261,4,167 197 249 250,P177T
+L.guanicoe,Lama_guanicoe,L.guanicoe MU054466.1:4330464-4368051 plus,0-261/261,0.9758,1,1,261,3,197 249 250,K36R Y170C Y172S P176A P177Q E178*
+L.glama_Fan2020,Lama_glama,L.glama_Fan2020 MU048646.1:2349157-2387672 plus,0-261/261,0.9962,0,0,261,4,167 197 249 250,K36R
+L.glama_chrom,Lama_glama,L.glama_chrom CM052839.1:41985097-42018429 minus,0-261/261,0.9962,0,0,261,4,167 197 249 250,K36R

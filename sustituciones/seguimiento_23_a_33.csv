@@ -5,9 +5,9 @@ Camelidae,ACTL7A,162,247,K,Q,conservativa,162,estricta con 33 (firme),K>Q; sin h
 Camelidae,ACTL7A,367,452,S,T,conservativa,367,estricta con 33 (firme),S>T; sin homoplasia
 Bovidae,ACTL7A,270,270,D,G,radical,270,no es de linaje con 33,fuera: Dx20 Gx4 Ax1
 Bovidae,ACTL7A,393,393,N,S,conservativa,393,estricta con 33 (firme),N>S; sin homoplasia
-Camelidae,ACTL9,264,301,F,L,conservativa,264,solo ASR (firme),F>L; homoplasia en 1: Ceratotherium_simum
+Camelidae,ACTL9,264,301,F,L,conservativa,264,solo ASR (firme),F>L; homoplasia en 1: Equus_caballus
 Camelidae,ACTL9,320,357,Q,L,radical,320,solo ASR (firme),Q>L; sin homoplasia
-Camelidae,ACTL9,347,384,T,S,conservativa,347,solo ASR (firme),T>S; sin homoplasia
+Camelidae,ACTL9,347,384,T,S,conservativa,347,solo ASR (PP < 0.9),T>S; sin homoplasia
 Lamini (sudamericanos),ACTL9,212,249,N,D,conservativa,212,solo ASR (firme),N>D; homoplasia en 1: Giraffa_tippelskirchi
 Bovidae,ACTL9,83,84,K,Q,conservativa,83,no es de linaje con 33,fuera: Kx18 Qx5 Lx1
 Bovidae,ACTL9,93,94,L,M,conservativa,93,no es de linaje con 33,fuera: Lx20 Mx3 Tx1

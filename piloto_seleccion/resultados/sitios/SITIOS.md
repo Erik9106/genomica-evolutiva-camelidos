@@ -10,6 +10,7 @@ Abreviaturas: Cfer, Cbac y Cdro = *Camelus ferus*, *C. bactrianus* y *C. dromeda
 - **RELAX.** k = 0.452, LRT = 13.32. Sitios con 2 ln ER > 0.1: 15; los 15 primeros suman 65.73 de 65.73.
 - **Coinciden** 12 de los 15 sitios principales de cada prueba.
 - **Cambios de aminoácido exclusivos** (residuo que solo tiene el grupo): Camelidae 9 sitios, Bovidae 3. **Sitios variables dentro del grupo:** Camelidae 6, Bovidae 4.
+- **Entrada de codeml frente a la matriz actual:** idénticas.
 - **Correcciones desde el genoma en este gen:** Sus_scrofa (sin72 sin81 sin387 P400S sin452 sin662).
 
 ### Los 15 sitios que más aportan al LRT de CmC
@@ -67,6 +68,7 @@ Abreviaturas: Cfer, Cbac y Cdro = *Camelus ferus*, *C. bactrianus* y *C. dromeda
 - **RELAX.** k = 3.119, LRT = 18.73. Sitios con 2 ln ER > 0.1: 511; los 15 primeros suman 11.85 de 137.64.
 - **Coinciden** 0 de los 15 sitios principales de cada prueba.
 - **Cambios de aminoácido exclusivos** (residuo que solo tiene el grupo): Camelidae 13 sitios, Bovidae 45. **Sitios variables dentro del grupo:** Camelidae 9, Bovidae 65.
+- **Entrada de codeml frente a la matriz actual:** idénticas.
 - **Correcciones desde el genoma en este gen:** Sus_scrofa (sin118).
 
 ### Los 15 sitios que más aportan al LRT de CmC

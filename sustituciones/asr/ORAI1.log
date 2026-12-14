@@ -6,20 +6,20 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ORAI1.prot.filt.fasta -st AA -te /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.T1.nwk -m MFP -mset LG,WAG,JTT --ancestral -T 1 -seed 12345 --prefix /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1 -quiet
 Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sun Dec 13 16:31:24 2026
+Time:    Sun Dec 13 19:17:02 2026
 Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/ORAI1.prot.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00506496 secs
+Reading fasta file: done in 0.00609279 secs
 Alignment most likely contains protein sequences
-Constructing alignment: done in 0.00114202 secs
+Constructing alignment: done in 0.00120211 secs
 Alignment has 33 sequences with 301 columns, 81 distinct patterns
 38 parsimony-informative, 24 singleton sites, 239 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.09673e-05 secs
+Analyzing sequences: done in 1.40667e-05 secs
    1  Homo_sapiens              0.33%    passed    100.00%
    2  Mus_musculus              0.00%    passed    100.00%
    3  Sus_scrofa                0.00%    passed    100.00%
@@ -58,7 +58,7 @@ Analyzing sequences: done in 1.09673e-05 secs
 Reading input tree file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.T1.nwk ...
 Perform fast likelihood tree search using LG+I+G model...
 Estimate model parameters (epsilon = 5.000)
-Time for fast ML tree search: 0.206 seconds
+Time for fast ML tree search: 0.209 seconds
 
 NOTE: ModelFinder requires 5 MB RAM!
 ModelFinder will test up to 132 protein models (sample size: 301 epsilon: 0.100) ...
@@ -68,8 +68,8 @@ Bayesian Information Criterion:         JTT+R2
 Best-fit model: JTT+R2 chosen according to BIC
 
 All model information printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.model.gz
-CPU time for ModelFinder: 1.593 seconds (0h:0m:1s)
-Wall-clock time for ModelFinder: 1.781 seconds (0h:0m:1s)
+CPU time for ModelFinder: 1.845 seconds (0h:0m:1s)
+Wall-clock time for ModelFinder: 2.018 seconds (0h:0m:2s)
 
 NOTE: 1 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.010)
@@ -77,7 +77,7 @@ Estimate model parameters (epsilon = 0.010)
 2. Current log-likelihood: -1756.158
 Optimal log-likelihood: -1756.151
 Site proportion and rates:  (0.837,0.132) (0.163,5.462)
-Parameters optimization took 2 rounds (0.030 sec)
+Parameters optimization took 2 rounds (0.032 sec)
 Wrote distance file to... 
 BEST SCORE FOUND : -1756.151
 Ancestral state probabilities printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.state
@@ -86,8 +86,8 @@ Total tree length: 0.526
 Total number of iterations: 0
 CPU time used for tree search: 0.000 sec (0h:0m:0s)
 Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
-Total CPU time used: 1.781 sec (0h:0m:1s)
-Total wall-clock time used: 12.195 sec (0h:0m:12s)
+Total CPU time used: 2.116 sec (0h:0m:2s)
+Total wall-clock time used: 15.170 sec (0h:0m:15s)
 
 Analysis results written to: 
   IQ-TREE report:                /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.iqtree
@@ -95,4 +95,4 @@ Analysis results written to:
   Ancestral state:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.state
   Screen log file:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ORAI1.log
 
-Date and Time: Sun Dec 13 16:31:37 2026
+Date and Time: Sun Dec 13 19:17:17 2026

@@ -1,0 +1,6748 @@
+{
+ "ACTL7A": {
+  "10881": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_006678.1",
+   "n_prot": 1
+  },
+  "11470": {
+   "taxon": "Mus musculus",
+   "simbolo": "Actl7a",
+   "descripcion": "actin-like 7a",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_033741.1",
+   "n_prot": 1
+  },
+  "540296": {
+   "taxon": "Bos taurus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001033659.1",
+   "n_prot": 1
+  },
+  "474795": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005626958.1",
+   "n_prot": 5
+  },
+  "100059317": {
+   "taxon": "Equus caballus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_001916331.2",
+   "n_prot": 1
+  },
+  "102523914": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006180847.2",
+   "n_prot": 1
+  },
+  "101087109": {
+   "taxon": "Felis catus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003995784.4",
+   "n_prot": 1
+  },
+  "101115937": {
+   "taxon": "Ovis aries",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014948405.1",
+   "n_prot": 1
+  },
+  "102184342": {
+   "taxon": "Capra hircus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005684335.1",
+   "n_prot": 1
+  },
+  "102407993": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006079468.1",
+   "n_prot": 1
+  },
+  "104991158": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010841842.1",
+   "n_prot": 1
+  },
+  "105087926": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010977009.2",
+   "n_prot": 1
+  },
+  "109562732": {
+   "taxon": "Bos indicus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019821295.1",
+   "n_prot": 1
+  },
+  "110136604": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020748060.1",
+   "n_prot": 1
+  },
+  "111176928": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022433680.1",
+   "n_prot": 1
+  },
+  "118667211": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036185992.1",
+   "n_prot": 1
+  },
+  "118897367": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036712403.1",
+   "n_prot": 1
+  },
+  "122672983": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043726427.1",
+   "n_prot": 1
+  },
+  "125121334": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047625537.1",
+   "n_prot": 1
+  },
+  "130846458": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057580709.1",
+   "n_prot": 1
+  },
+  "100155616": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102534129": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006213441.2",
+   "n_prot": 1
+  },
+  "105080975": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010968402.1",
+   "n_prot": 1
+  },
+  "108394163": {
+   "taxon": "Manis javanica",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017511020.2",
+   "n_prot": 1
+  },
+  "117312784": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033715171.2",
+   "n_prot": 1
+  },
+  "129557027": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055283508.1",
+   "n_prot": 1
+  },
+  "145520180": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081382160.1",
+   "n_prot": 1
+  },
+  "147367761": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ACTL7A",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086171997.1",
+   "n_prot": 1
+  },
+  "111171178": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111171178",
+   "descripcion": "actin-like protein 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022422513.2",
+   "n_prot": 1
+  },
+  "101407935": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC101407935",
+   "descripcion": "actin like 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "117310192": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC117310192",
+   "descripcion": "actin-like protein 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033705185.1",
+   "n_prot": 1
+  },
+  "149744312": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC149744312",
+   "descripcion": "actin-like protein 7A",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089760593.1",
+   "n_prot": 1
+  }
+ },
+ "ACTL9": {
+  "284382": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_848620.3",
+   "n_prot": 1
+  },
+  "69481": {
+   "taxon": "Mus musculus",
+   "simbolo": "Actl9",
+   "descripcion": "actin-like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_899105.2",
+   "n_prot": 1
+  },
+  "540051": {
+   "taxon": "Bos taurus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001033658.1",
+   "n_prot": 1
+  },
+  "485013": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038284772.1",
+   "n_prot": 5
+  },
+  "102404291": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006077782.3",
+   "n_prot": 1
+  },
+  "101089585": {
+   "taxon": "Felis catus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023100183.2",
+   "n_prot": 1
+  },
+  "101104573": {
+   "taxon": "Ovis aries",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004023225.3",
+   "n_prot": 1
+  },
+  "102175669": {
+   "taxon": "Capra hircus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005682547.2",
+   "n_prot": 1
+  },
+  "102523414": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032322201.1",
+   "n_prot": 1
+  },
+  "104979926": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010826775.1",
+   "n_prot": 1
+  },
+  "111166113": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022413139.2",
+   "n_prot": 1
+  },
+  "118657959": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036168622.1",
+   "n_prot": 1
+  },
+  "118893541": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036705106.1",
+   "n_prot": 1
+  },
+  "122699107": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043766586.1",
+   "n_prot": 1
+  },
+  "125125759": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047633196.1",
+   "n_prot": 1
+  },
+  "130837400": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057566288.1",
+   "n_prot": 1
+  },
+  "100736573": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003480848.1",
+   "n_prot": 1
+  },
+  "101330226": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004319790.1",
+   "n_prot": 1
+  },
+  "102538355": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006220222.3",
+   "n_prot": 1
+  },
+  "105078308": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010965147.2",
+   "n_prot": 1
+  },
+  "105087589": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010976578.1",
+   "n_prot": 1
+  },
+  "108401786": {
+   "taxon": "Manis javanica",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017523428.1",
+   "n_prot": 1
+  },
+  "109561206": {
+   "taxon": "Bos indicus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019819154.2",
+   "n_prot": 1
+  },
+  "110140286": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020754325.1",
+   "n_prot": 1
+  },
+  "129558022": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055284748.1",
+   "n_prot": 1
+  },
+  "145509854": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081355432.1",
+   "n_prot": 1
+  },
+  "147368695": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086265863.1",
+   "n_prot": 1
+  },
+  "147912185": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ACTL9",
+   "descripcion": "actin like 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087281418.1",
+   "n_prot": 1
+  },
+  "100064595": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC100064595",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005614791.2",
+   "n_prot": 1
+  },
+  "111774307": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC111774307",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023501301.2",
+   "n_prot": 1
+  },
+  "100064420": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC100064420",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014597106.3",
+   "n_prot": 1
+  },
+  "118650472": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118650472",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147911387": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC147911387",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087284151.1",
+   "n_prot": 1
+  },
+  "147911405": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC147911405",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087284154.1",
+   "n_prot": 1
+  },
+  "147912160": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC147912160",
+   "descripcion": "actin-like protein 9",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087282180.1",
+   "n_prot": 1
+  }
+ },
+ "ATP2A2": {
+  "488": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_733765.1",
+   "n_prot": 7
+  },
+  "11938": {
+   "taxon": "Mus musculus",
+   "simbolo": "Atp2a2",
+   "descripcion": "ATPase, Ca++ transporting, cardiac muscle, slow twitch 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001103610.1",
+   "n_prot": 2
+  },
+  "403878": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001003214.1",
+   "n_prot": 1
+  },
+  "396875": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_999030.1",
+   "n_prot": 4
+  },
+  "791242": {
+   "taxon": "Equus caballus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001075234.1",
+   "n_prot": 2
+  },
+  "540568": {
+   "taxon": "Bos taurus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_024833179.1",
+   "n_prot": 3
+  },
+  "493691": {
+   "taxon": "Felis catus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001009216.1",
+   "n_prot": 1
+  },
+  "109571032": {
+   "taxon": "Bos indicus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019832711.1",
+   "n_prot": 1
+  },
+  "101104344": {
+   "taxon": "Ovis aries",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042090529.1",
+   "n_prot": 3
+  },
+  "102174960": {
+   "taxon": "Capra hircus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005691485.1",
+   "n_prot": 1
+  },
+  "102415069": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006048359.1",
+   "n_prot": 1
+  },
+  "102506121": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032327499.1",
+   "n_prot": 1
+  },
+  "104989626": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010839657.1",
+   "n_prot": 3
+  },
+  "105102497": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_064337304.1",
+   "n_prot": 2
+  },
+  "110130497": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020738210.1",
+   "n_prot": 1
+  },
+  "111186914": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022453708.1",
+   "n_prot": 3
+  },
+  "118678179": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036209351.1",
+   "n_prot": 1
+  },
+  "118906808": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036730389.1",
+   "n_prot": 2
+  },
+  "122693911": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043757812.1",
+   "n_prot": 2
+  },
+  "125116491": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047617712.1",
+   "n_prot": 2
+  },
+  "130858261": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057600432.1",
+   "n_prot": 2
+  },
+  "101332744": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019805724.1",
+   "n_prot": 3
+  },
+  "101401145": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004430049.1",
+   "n_prot": 1
+  },
+  "102537306": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006204921.1",
+   "n_prot": 2
+  },
+  "105080703": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074212041.1",
+   "n_prot": 2
+  },
+  "108400537": {
+   "taxon": "Manis javanica",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036870141.1",
+   "n_prot": 1
+  },
+  "129542629": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055261208.1",
+   "n_prot": 2
+  },
+  "145525917": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081396117.1",
+   "n_prot": 6
+  },
+  "147355423": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ATP2A2",
+   "descripcion": "ATPase sarcoplasmic/endoplasmic reticulum Ca2+ transporting 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086203784.1",
+   "n_prot": 2
+  }
+ },
+ "ATP2B1": {
+  "490": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001353453.1",
+   "n_prot": 47
+  },
+  "67972": {
+   "taxon": "Mus musculus",
+   "simbolo": "Atp2b1",
+   "descripcion": "ATPase, Ca++ transporting, plasma membrane 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001346435.1",
+   "n_prot": 8
+  },
+  "397636": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_084880916.1",
+   "n_prot": 3
+  },
+  "403480": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038543088.1",
+   "n_prot": 6
+  },
+  "282641": {
+   "taxon": "Bos taurus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005206101.1",
+   "n_prot": 6
+  },
+  "102174093": {
+   "taxon": "Capra hircus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017903102.1",
+   "n_prot": 4
+  },
+  "100051636": {
+   "taxon": "Equus caballus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070110052.1",
+   "n_prot": 4
+  },
+  "101098392": {
+   "taxon": "Felis catus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006933982.1",
+   "n_prot": 5
+  },
+  "101111268": {
+   "taxon": "Ovis aries",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_012029462.2",
+   "n_prot": 9
+  },
+  "101331102": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019808234.1",
+   "n_prot": 3
+  },
+  "101403866": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004417995.1",
+   "n_prot": 6
+  },
+  "102394074": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006067086.1",
+   "n_prot": 7
+  },
+  "102514915": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032349532.1",
+   "n_prot": 4
+  },
+  "102525650": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072829355.1",
+   "n_prot": 6
+  },
+  "104982625": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010830363.1",
+   "n_prot": 5
+  },
+  "105067005": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074231409.1",
+   "n_prot": 4
+  },
+  "105094859": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031318897.1",
+   "n_prot": 6
+  },
+  "108398426": {
+   "taxon": "Manis javanica",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017517908.3",
+   "n_prot": 17
+  },
+  "109558967": {
+   "taxon": "Bos indicus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019815893.1",
+   "n_prot": 5
+  },
+  "110130445": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020738121.1",
+   "n_prot": 4
+  },
+  "111163607": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089777241.1",
+   "n_prot": 4
+  },
+  "118650773": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036154972.1",
+   "n_prot": 6
+  },
+  "118901613": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036720782.1",
+   "n_prot": 6
+  },
+  "122680062": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043736856.1",
+   "n_prot": 6
+  },
+  "125131556": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047644264.1",
+   "n_prot": 7
+  },
+  "129536950": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055252139.1",
+   "n_prot": 3
+  },
+  "130857273": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057598776.1",
+   "n_prot": 1
+  },
+  "145546652": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081450262.1",
+   "n_prot": 14
+  },
+  "147371382": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ATP2B1",
+   "descripcion": "ATPase plasma membrane Ca2+ transporting 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086259927.1",
+   "n_prot": 9
+  }
+ },
+ "CALM1": {
+  "801": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001350599.1",
+   "n_prot": 3
+  },
+  "12313": {
+   "taxon": "Mus musculus",
+   "simbolo": "Calm1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001300863.1",
+   "n_prot": 2
+  },
+  "617095": {
+   "taxon": "Bos taurus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_059746644.1",
+   "n_prot": 4
+  },
+  "802": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CALM1P1",
+   "descripcion": "calmodulin 1 pseudogene 1",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "480416": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038339980.1",
+   "n_prot": 5
+  },
+  "100154056": {
+   "taxon": "Sus scrofa",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001231139.1",
+   "n_prot": 1
+  },
+  "804": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CALM1P2",
+   "descripcion": "calmodulin 1 pseudogene 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102396094": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044780554.1",
+   "n_prot": 2
+  },
+  "109565417": {
+   "taxon": "Bos indicus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070654120.1",
+   "n_prot": 3
+  },
+  "100062752": {
+   "taxon": "Equus caballus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023484032.1",
+   "n_prot": 1
+  },
+  "101094679": {
+   "taxon": "Felis catus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023111716.1",
+   "n_prot": 1
+  },
+  "101115216": {
+   "taxon": "Ovis aries",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060274471.1",
+   "n_prot": 2
+  },
+  "101316752": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004313181.1",
+   "n_prot": 1
+  },
+  "101397085": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004434257.1",
+   "n_prot": 2
+  },
+  "102185007": {
+   "taxon": "Capra hircus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017909333.1",
+   "n_prot": 1
+  },
+  "102512690": {
+   "taxon": "Camelus ferus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032338392.1",
+   "n_prot": 1
+  },
+  "102539425": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006208256.1",
+   "n_prot": 1
+  },
+  "104992321": {
+   "taxon": "Bison bison bison",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010843485.1",
+   "n_prot": 1
+  },
+  "105079857": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010966987.1",
+   "n_prot": 1
+  },
+  "105096001": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010986526.2",
+   "n_prot": 1
+  },
+  "108389026": {
+   "taxon": "Manis javanica",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036847457.1",
+   "n_prot": 1
+  },
+  "110141780": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020756439.1",
+   "n_prot": 2
+  },
+  "111176162": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022431998.1",
+   "n_prot": 3
+  },
+  "118659208": {
+   "taxon": "Myotis myotis",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036171291.1",
+   "n_prot": 1
+  },
+  "118889669": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036697558.1",
+   "n_prot": 1
+  },
+  "122704376": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043774911.1",
+   "n_prot": 2
+  },
+  "125135133": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047650824.1",
+   "n_prot": 1
+  },
+  "129562550": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055291778.1",
+   "n_prot": 2
+  },
+  "130851308": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057587416.1",
+   "n_prot": 1
+  },
+  "145513890": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081367004.1",
+   "n_prot": 3
+  },
+  "147363848": {
+   "taxon": "Bos grunniens",
+   "simbolo": "CALM1",
+   "descripcion": "calmodulin 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086175271.1",
+   "n_prot": 2
+  },
+  "102393421": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC102393421",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006043080.2",
+   "n_prot": 1
+  },
+  "102403292": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC102403292",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006048328.3",
+   "n_prot": 1
+  },
+  "109554623": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109554623",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070639359.1",
+   "n_prot": 1
+  },
+  "109572398": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109572398",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070628244.1",
+   "n_prot": 1
+  },
+  "109575003": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109575003",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019838629.1",
+   "n_prot": 1
+  },
+  "110129475": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110129475",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070307816.1",
+   "n_prot": 1
+  },
+  "110150280": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110150280",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070319817.1",
+   "n_prot": 1
+  },
+  "118883503": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118883503",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036686321.1",
+   "n_prot": 1
+  },
+  "121820456": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC121820456",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042110915.1",
+   "n_prot": 1
+  },
+  "122689191": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122689191",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043751332.1",
+   "n_prot": 1
+  },
+  "122694071": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122694071",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043758284.1",
+   "n_prot": 1
+  },
+  "122700458": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122700458",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043769298.1",
+   "n_prot": 1
+  },
+  "123466194": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC123466194",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_045022703.1",
+   "n_prot": 1
+  },
+  "125133671": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "LOC125133671",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047648031.1",
+   "n_prot": 1
+  },
+  "130829335": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130829335",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057551714.1",
+   "n_prot": 1
+  },
+  "130829336": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130829336",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057551715.1",
+   "n_prot": 1
+  },
+  "130833026": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130833026",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057558178.1",
+   "n_prot": 1
+  },
+  "130833805": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130833805",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057559837.1",
+   "n_prot": 1
+  },
+  "130849427": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130849427",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057584295.1",
+   "n_prot": 1
+  },
+  "130853096": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130853096",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057590270.1",
+   "n_prot": 1
+  },
+  "130853524": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130853524",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057591536.1",
+   "n_prot": 1
+  },
+  "130853788": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130853788",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057592101.1",
+   "n_prot": 1
+  },
+  "130858020": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130858020",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057599752.1",
+   "n_prot": 1
+  },
+  "139033498": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC139033498",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070318808.1",
+   "n_prot": 1
+  },
+  "139039100": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC139039100",
+   "descripcion": "calmodulin-1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070335414.1",
+   "n_prot": 1
+  },
+  "101084999": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC101084999",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101408626": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC101408626",
+   "descripcion": "calmodulin-1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102150291": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC102150291",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "106729412": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC106729412",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "114112929": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC114112929",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "116154624": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC116154624",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118651721": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118651721",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118656940": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118656940",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118663417": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118663417",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118669049": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118669049",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118671558": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118671558",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118677600": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118677600",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "119868810": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119868810",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "119878213": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119878213",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "119879183": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119879183",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122677305": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122677305",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "123618785": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC123618785",
+   "descripcion": "uncharacterized LOC123618785",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "125110787": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "LOC125110787",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "125112904": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "LOC125112904",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129551800": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129551800",
+   "descripcion": "calmodulin-1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130831968": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130831968",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130832512": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130832512",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130834575": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130834575",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130838524": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130838524",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130853690": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130853690",
+   "descripcion": "calmodulin-1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147342091": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147342091",
+   "descripcion": "calmodulin-1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147375839": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147375839",
+   "descripcion": "calmodulin-1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "CAMK2G": {
+  "818": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001307827.1",
+   "n_prot": 71
+  },
+  "12325": {
+   "taxon": "Mus musculus",
+   "simbolo": "Camk2g",
+   "descripcion": "calcium/calmodulin-dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001411390.1",
+   "n_prot": 37
+  },
+  "282162": {
+   "taxon": "Bos taurus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_024842322.1",
+   "n_prot": 22
+  },
+  "489050": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005619105.1",
+   "n_prot": 125
+  },
+  "397394": {
+   "taxon": "Sus scrofa",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005671133.1",
+   "n_prot": 29
+  },
+  "100064138": {
+   "taxon": "Equus caballus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014588727.1",
+   "n_prot": 43
+  },
+  "101098090": {
+   "taxon": "Felis catus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023096339.1",
+   "n_prot": 22
+  },
+  "101108884": {
+   "taxon": "Ovis aries",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060262656.1",
+   "n_prot": 44
+  },
+  "102185715": {
+   "taxon": "Capra hircus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017897852.1",
+   "n_prot": 17
+  },
+  "102389415": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025140574.1",
+   "n_prot": 27
+  },
+  "102522167": {
+   "taxon": "Camelus ferus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032326056.1",
+   "n_prot": 35
+  },
+  "104997518": {
+   "taxon": "Bison bison bison",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010850645.1",
+   "n_prot": 13
+  },
+  "111183530": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089753827.1",
+   "n_prot": 20
+  },
+  "118670159": {
+   "taxon": "Myotis myotis",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036193035.1",
+   "n_prot": 22
+  },
+  "118882319": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036683760.1",
+   "n_prot": 17
+  },
+  "122709280": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043782450.1",
+   "n_prot": 18
+  },
+  "125117081": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047618799.1",
+   "n_prot": 20
+  },
+  "130854463": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057593284.1",
+   "n_prot": 18
+  },
+  "101318783": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033698165.1",
+   "n_prot": 32
+  },
+  "101409148": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014640322.1",
+   "n_prot": 13
+  },
+  "102541361": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072827376.1",
+   "n_prot": 15
+  },
+  "105075360": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074230359.1",
+   "n_prot": 34
+  },
+  "105092453": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_064344115.1",
+   "n_prot": 17
+  },
+  "108398760": {
+   "taxon": "Manis javanica",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036869191.2",
+   "n_prot": 19
+  },
+  "109553698": {
+   "taxon": "Bos indicus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070638120.1",
+   "n_prot": 21
+  },
+  "110151175": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070326950.1",
+   "n_prot": 18
+  },
+  "129555700": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_088698144.1",
+   "n_prot": 24
+  },
+  "145535539": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081420120.1",
+   "n_prot": 47
+  },
+  "147342897": {
+   "taxon": "Bos grunniens",
+   "simbolo": "CAMK2G",
+   "descripcion": "calcium/calmodulin dependent protein kinase II gamma",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086238098.1",
+   "n_prot": 37
+  }
+ },
+ "CCNB1": {
+  "891": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_114172.1",
+   "n_prot": 3
+  },
+  "268697": {
+   "taxon": "Mus musculus",
+   "simbolo": "Ccnb1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_758505.2",
+   "n_prot": 1
+  },
+  "327679": {
+   "taxon": "Bos taurus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001039337.1",
+   "n_prot": 1
+  },
+  "397662": {
+   "taxon": "Sus scrofa",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001164239.1",
+   "n_prot": 1
+  },
+  "608420": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038325892.1",
+   "n_prot": 5
+  },
+  "102522147": {
+   "taxon": "Camelus ferus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006185246.1",
+   "n_prot": 1
+  },
+  "100050093": {
+   "taxon": "Equus caballus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_001491330.1",
+   "n_prot": 1
+  },
+  "101086284": {
+   "taxon": "Felis catus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044917590.1",
+   "n_prot": 2
+  },
+  "101120694": {
+   "taxon": "Ovis aries",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060256319.1",
+   "n_prot": 2
+  },
+  "102188170": {
+   "taxon": "Capra hircus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005694663.1",
+   "n_prot": 1
+  },
+  "102413044": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006059003.1",
+   "n_prot": 1
+  },
+  "104998440": {
+   "taxon": "Bison bison bison",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010851900.1",
+   "n_prot": 1
+  },
+  "105084760": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010973245.3",
+   "n_prot": 1
+  },
+  "109575025": {
+   "taxon": "Bos indicus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019838657.2",
+   "n_prot": 1
+  },
+  "110135130": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020745675.2",
+   "n_prot": 1
+  },
+  "111163020": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089765074.1",
+   "n_prot": 2
+  },
+  "118656280": {
+   "taxon": "Myotis myotis",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036165270.1",
+   "n_prot": 2
+  },
+  "118891743": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036701323.1",
+   "n_prot": 1
+  },
+  "122683737": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043743491.1",
+   "n_prot": 1
+  },
+  "125136086": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047652713.1",
+   "n_prot": 1
+  },
+  "130856900": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057597903.1",
+   "n_prot": 1
+  },
+  "101319016": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004321131.1",
+   "n_prot": 2
+  },
+  "101396959": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004422951.2",
+   "n_prot": 2
+  },
+  "102533213": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006197606.1",
+   "n_prot": 1
+  },
+  "105064414": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010947653.2",
+   "n_prot": 1
+  },
+  "108406891": {
+   "taxon": "Manis javanica",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017531391.2",
+   "n_prot": 1
+  },
+  "129553034": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055277687.2",
+   "n_prot": 1
+  },
+  "145516786": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081374546.1",
+   "n_prot": 4
+  },
+  "147350483": {
+   "taxon": "Bos grunniens",
+   "simbolo": "CCNB1",
+   "descripcion": "cyclin B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086218178.1",
+   "n_prot": 2
+  },
+  "231869": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm4870",
+   "descripcion": "cyclin B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "631577": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm7067",
+   "descripcion": "cyclin B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "665085": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm7483",
+   "descripcion": "cyclin B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "667005": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm8416",
+   "descripcion": "cyclin B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100415963": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm12856",
+   "descripcion": "predicted gene 12856",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "115488531": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm49186",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "487020": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC487020",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038297406.1",
+   "n_prot": 5
+  },
+  "102187875": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102187875",
+   "descripcion": "G2/mitotic-specific cyclin-B1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017913975.1",
+   "n_prot": 1
+  },
+  "102900567": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC102900567",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044915337.1",
+   "n_prot": 1
+  },
+  "114117819": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC114117819",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042087307.1",
+   "n_prot": 1
+  },
+  "118894457": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118894457",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036706639.1",
+   "n_prot": 1
+  },
+  "121819207": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC121819207",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060270209.1",
+   "n_prot": 1
+  },
+  "122689579": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122689579",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043752094.1",
+   "n_prot": 1
+  },
+  "130854537": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130854537",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057593446.1",
+   "n_prot": 1
+  },
+  "130860022": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130860022",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057603717.1",
+   "n_prot": 1
+  },
+  "132345077": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC132345077",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_059741820.1",
+   "n_prot": 1
+  },
+  "481522": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC481522",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "485338": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC485338",
+   "descripcion": "cyclin B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "489180": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC489180",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100336061": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC100336061",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100683192": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC100683192",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100684020": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC100684020",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100688615": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC100688615",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101102473": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC101102473",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042103485.1",
+   "n_prot": 1
+  },
+  "101321616": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC101321616",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101327446": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC101327446",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102169115": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102169115",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102190914": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102190914",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102399418": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC102399418",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "104980608": {
+   "taxon": "Bison bison bison",
+   "simbolo": "LOC104980608",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105002096": {
+   "taxon": "Bison bison bison",
+   "simbolo": "LOC105002096",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "109568828": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109568828",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110144852": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110144852",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110151812": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110151812",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "111174680": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111174680",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "111187838": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111187838",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "114109115": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC114109115",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "114118477": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC114118477",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118892676": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118892676",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "119875895": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119875895",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038381397.1",
+   "n_prot": 1
+  },
+  "119877133": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119877133",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122691984": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122691984",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129550285": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129550285",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129551652": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129551652",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129553550": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129553550",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129553804": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129553804",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "145525252": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145525252",
+   "descripcion": "G2/mitotic-specific cyclin-B1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147357768": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147357768",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "149749573": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC149749573",
+   "descripcion": "G2/mitotic-specific cyclin-B1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "CDC20": {
+  "991": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001246.2",
+   "n_prot": 1
+  },
+  "107995": {
+   "taxon": "Mus musculus",
+   "simbolo": "Cdc20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_075712.2",
+   "n_prot": 1
+  },
+  "515376": {
+   "taxon": "Bos taurus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001075905.1",
+   "n_prot": 2
+  },
+  "100855774": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003639578.1",
+   "n_prot": 5
+  },
+  "397379": {
+   "taxon": "Sus scrofa",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020949208.1",
+   "n_prot": 2
+  },
+  "157956": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CDC20P1",
+   "descripcion": "cell division cycle 20 pseudogene 1",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100053348": {
+   "taxon": "Equus caballus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023487602.1",
+   "n_prot": 1
+  },
+  "101097259": {
+   "taxon": "Felis catus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006934717.3",
+   "n_prot": 2
+  },
+  "101110548": {
+   "taxon": "Ovis aries",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004023602.2",
+   "n_prot": 1
+  },
+  "101320018": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033723852.1",
+   "n_prot": 2
+  },
+  "101405467": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004442022.2",
+   "n_prot": 3
+  },
+  "102171483": {
+   "taxon": "Capra hircus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005678633.1",
+   "n_prot": 1
+  },
+  "102409889": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006068340.1",
+   "n_prot": 1
+  },
+  "102509070": {
+   "taxon": "Camelus ferus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032349945.1",
+   "n_prot": 2
+  },
+  "102539307": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_015091543.1",
+   "n_prot": 2
+  },
+  "105004861": {
+   "taxon": "Bison bison bison",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010860918.1",
+   "n_prot": 1
+  },
+  "105072716": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010958034.1",
+   "n_prot": 2
+  },
+  "105090909": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010980620.1",
+   "n_prot": 2
+  },
+  "108407024": {
+   "taxon": "Manis javanica",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017531598.1",
+   "n_prot": 3
+  },
+  "109556404": {
+   "taxon": "Bos indicus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019813223.1",
+   "n_prot": 2
+  },
+  "110151417": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020770458.1",
+   "n_prot": 1
+  },
+  "111175700": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022431178.1",
+   "n_prot": 3
+  },
+  "118676449": {
+   "taxon": "Myotis myotis",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036206295.1",
+   "n_prot": 4
+  },
+  "118891736": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036701312.1",
+   "n_prot": 4
+  },
+  "122678132": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043734596.1",
+   "n_prot": 3
+  },
+  "125132317": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047645370.1",
+   "n_prot": 1
+  },
+  "129540636": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055257827.1",
+   "n_prot": 1
+  },
+  "130835928": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057563808.1",
+   "n_prot": 4
+  },
+  "145506957": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081348777.1",
+   "n_prot": 2
+  },
+  "147375162": {
+   "taxon": "Bos grunniens",
+   "simbolo": "CDC20",
+   "descripcion": "cell division cycle 20",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086239641.1",
+   "n_prot": 1
+  },
+  "101055892": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm15039",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101055898": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm15042",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101055905": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm15045",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102520297": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102520297",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032323440.1",
+   "n_prot": 1
+  },
+  "105096471": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105096471",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_064332722.1",
+   "n_prot": 1
+  },
+  "122703447": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122703447",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043773672.1",
+   "n_prot": 1
+  },
+  "102170441": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102170441",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105082985": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC105082985",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105609549": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC105609549",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "111178518": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111178518",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "117311547": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC117311547",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118662832": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118662832",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118663763": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118663763",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118892020": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118892020",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130841456": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130841456",
+   "descripcion": "cell division cycle protein 20 homolog",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "139038033": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC139038033",
+   "descripcion": "cell division cycle protein 20 homolog pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "CDK1": {
+  "983": {
+   "taxon": "Homo sapiens",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001307847.1",
+   "n_prot": 7
+  },
+  "12534": {
+   "taxon": "Mus musculus",
+   "simbolo": "Cdk1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_031685.2",
+   "n_prot": 1
+  },
+  "100155762": {
+   "taxon": "Sus scrofa",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001152776.1",
+   "n_prot": 6
+  },
+  "100856079": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003639061.1",
+   "n_prot": 15
+  },
+  "281061": {
+   "taxon": "Bos taurus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_776441.1",
+   "n_prot": 7
+  },
+  "100216432": {
+   "taxon": "Ovis aries",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001135980.1",
+   "n_prot": 1
+  },
+  "102511381": {
+   "taxon": "Camelus ferus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006182415.1",
+   "n_prot": 1
+  },
+  "100072299": {
+   "taxon": "Equus caballus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_001502248.2",
+   "n_prot": 4
+  },
+  "100861361": {
+   "taxon": "Capra hircus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005699112.1",
+   "n_prot": 4
+  },
+  "101101592": {
+   "taxon": "Felis catus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006937864.1",
+   "n_prot": 3
+  },
+  "101334663": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004323969.1",
+   "n_prot": 4
+  },
+  "101398942": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004427159.1",
+   "n_prot": 2
+  },
+  "102405957": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025140367.1",
+   "n_prot": 6
+  },
+  "102525632": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006209161.1",
+   "n_prot": 1
+  },
+  "105001247": {
+   "taxon": "Bison bison bison",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010855736.1",
+   "n_prot": 3
+  },
+  "105071301": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010956239.1",
+   "n_prot": 1
+  },
+  "105093852": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010984076.1",
+   "n_prot": 1
+  },
+  "108387122": {
+   "taxon": "Manis javanica",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017500803.1",
+   "n_prot": 5
+  },
+  "109553919": {
+   "taxon": "Bos indicus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019809793.1",
+   "n_prot": 7
+  },
+  "110143044": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020758224.1",
+   "n_prot": 2
+  },
+  "111167618": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022416320.1",
+   "n_prot": 1
+  },
+  "118670038": {
+   "taxon": "Myotis myotis",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036192711.1",
+   "n_prot": 5
+  },
+  "118883049": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036685491.1",
+   "n_prot": 2
+  },
+  "122709273": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043782432.1",
+   "n_prot": 4
+  },
+  "125116649": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047618035.1",
+   "n_prot": 2
+  },
+  "129555810": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055281639.1",
+   "n_prot": 3
+  },
+  "130853932": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057592374.1",
+   "n_prot": 2
+  },
+  "145537971": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081425190.1",
+   "n_prot": 5
+  },
+  "147343070": {
+   "taxon": "Bos grunniens",
+   "simbolo": "CDK1",
+   "descripcion": "cyclin dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086238549.1",
+   "n_prot": 19
+  },
+  "112577580": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm49852",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "117312218": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC117312218",
+   "descripcion": "cyclin-dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033712237.1",
+   "n_prot": 1
+  },
+  "122675922": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122675922",
+   "descripcion": "cyclin-dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043731049.1",
+   "n_prot": 1
+  },
+  "122686155": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122686155",
+   "descripcion": "cyclin-dependent kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043747214.1",
+   "n_prot": 1
+  },
+  "100059614": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC100059614",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100138152": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC100138152",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100628164": {
+   "taxon": "Sus scrofa",
+   "simbolo": "LOC100628164",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100683540": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC100683540",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101082496": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC101082496",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101093007": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC101093007",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101111637": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC101111637",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101315475": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC101315475",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101393369": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC101393369",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102179290": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102179290",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102191448": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102191448",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102513483": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102513483",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102524017": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102524017",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102527396": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "LOC102527396",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102534546": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "LOC102534546",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "104986344": {
+   "taxon": "Bison bison bison",
+   "simbolo": "LOC104986344",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105063396": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC105063396",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105077667": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC105077667",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105086244": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105086244",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105099923": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105099923",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105616622": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC105616622",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "108391672": {
+   "taxon": "Manis javanica",
+   "simbolo": "LOC108391672",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "109570092": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109570092",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110136112": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110136112",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110137786": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110137786",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "111175909": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111175909",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118649050": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118649050",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118649356": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118649356",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118665419": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118665419",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118675543": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118675543",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118889934": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118889934",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122705069": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122705069",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122708025": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122708025",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "123333873": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC123333873",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "125136758": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "LOC125136758",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129550932": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129550932",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130841949": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130841949",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130841982": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130841982",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130851985": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130851985",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130860160": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130860160",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "145507384": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145507384",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "145513864": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145513864",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147356110": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147356110",
+   "descripcion": "cyclin-dependent kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "149750335": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC149750335",
+   "descripcion": "cyclin-dependent kinase 1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "FBXO43": {
+  "286151": {
+   "taxon": "Homo sapiens",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_011515289.1",
+   "n_prot": 13
+  },
+  "78803": {
+   "taxon": "Mus musculus",
+   "simbolo": "Fbxo43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001355587.1",
+   "n_prot": 6
+  },
+  "540145": {
+   "taxon": "Bos taurus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010810480.1",
+   "n_prot": 1
+  },
+  "481982": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038348852.1",
+   "n_prot": 14
+  },
+  "102406889": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044784503.2",
+   "n_prot": 2
+  },
+  "100153144": {
+   "taxon": "Sus scrofa",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_084878120.1",
+   "n_prot": 1
+  },
+  "101082209": {
+   "taxon": "Felis catus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044905709.1",
+   "n_prot": 1
+  },
+  "101333406": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073650739.1",
+   "n_prot": 1
+  },
+  "101407873": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004431265.3",
+   "n_prot": 1
+  },
+  "102190619": {
+   "taxon": "Capra hircus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017913572.1",
+   "n_prot": 1
+  },
+  "102515138": {
+   "taxon": "Camelus ferus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006192876.1",
+   "n_prot": 1
+  },
+  "102537327": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072805645.1",
+   "n_prot": 1
+  },
+  "105005535": {
+   "taxon": "Bison bison bison",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010861859.1",
+   "n_prot": 1
+  },
+  "105069614": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_045373162.2",
+   "n_prot": 1
+  },
+  "105090571": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031295146.1",
+   "n_prot": 1
+  },
+  "106991352": {
+   "taxon": "Ovis aries",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042110513.1",
+   "n_prot": 1
+  },
+  "108394019": {
+   "taxon": "Manis javanica",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017510751.3",
+   "n_prot": 1
+  },
+  "109568259": {
+   "taxon": "Bos indicus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070658951.1",
+   "n_prot": 3
+  },
+  "110151298": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020770293.2",
+   "n_prot": 5
+  },
+  "111180315": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022440265.2",
+   "n_prot": 1
+  },
+  "118670971": {
+   "taxon": "Myotis myotis",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036194521.1",
+   "n_prot": 4
+  },
+  "122679117": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043735284.1",
+   "n_prot": 1
+  },
+  "125128651": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047638806.1",
+   "n_prot": 1
+  },
+  "129559985": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_088700816.1",
+   "n_prot": 2
+  },
+  "130853060": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057590182.1",
+   "n_prot": 1
+  },
+  "145511020": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081359528.1",
+   "n_prot": 10
+  },
+  "147359115": {
+   "taxon": "Bos grunniens",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086192255.1",
+   "n_prot": 9
+  },
+  "100055861": {
+   "taxon": "Equus caballus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101105337": {
+   "taxon": "Ovis aries",
+   "simbolo": "RGS22",
+   "descripcion": "regulator of G protein signaling 22",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060249865.1",
+   "n_prot": 16
+  },
+  "118883334": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "FBXO43",
+   "descripcion": "F-box protein 43",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036685962.1",
+   "n_prot": 1
+  }
+ },
+ "ITPR1": {
+  "3708": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001365381.1",
+   "n_prot": 4
+  },
+  "16438": {
+   "taxon": "Mus musculus",
+   "simbolo": "Itpr1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006505686.1",
+   "n_prot": 20
+  },
+  "317697": {
+   "taxon": "Bos taurus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001422068.1",
+   "n_prot": 1
+  },
+  "397454": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020924936.2",
+   "n_prot": 8
+  },
+  "476548": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005632284.1",
+   "n_prot": 53
+  },
+  "101108864": {
+   "taxon": "Ovis aries",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060258163.1",
+   "n_prot": 13
+  },
+  "100052808": {
+   "taxon": "Equus caballus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023475817.2",
+   "n_prot": 10
+  },
+  "102521814": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032313936.1",
+   "n_prot": 3
+  },
+  "101100546": {
+   "taxon": "Felis catus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023105751.2",
+   "n_prot": 7
+  },
+  "101336714": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073643688.1",
+   "n_prot": 1
+  },
+  "101391893": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087287500.1",
+   "n_prot": 1
+  },
+  "102188092": {
+   "taxon": "Capra hircus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_013829007.1",
+   "n_prot": 6
+  },
+  "102412452": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025128875.1",
+   "n_prot": 10
+  },
+  "102535688": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072797852.1",
+   "n_prot": 1
+  },
+  "104991589": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010842431.1",
+   "n_prot": 1
+  },
+  "105074761": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074200534.1",
+   "n_prot": 2
+  },
+  "105093156": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031326629.1",
+   "n_prot": 9
+  },
+  "108395952": {
+   "taxon": "Manis javanica",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073087065.1",
+   "n_prot": 1
+  },
+  "109576135": {
+   "taxon": "Bos indicus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070633187.1",
+   "n_prot": 7
+  },
+  "110151444": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070311723.1",
+   "n_prot": 9
+  },
+  "111174169": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089775704.1",
+   "n_prot": 1
+  },
+  "118668410": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036189259.1",
+   "n_prot": 7
+  },
+  "118903530": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036724578.1",
+   "n_prot": 1
+  },
+  "122682596": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043741451.1",
+   "n_prot": 7
+  },
+  "125127030": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047635462.1",
+   "n_prot": 7
+  },
+  "129548039": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055270340.1",
+   "n_prot": 1
+  },
+  "130835130": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057562398.1",
+   "n_prot": 1
+  },
+  "145520775": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081384312.1",
+   "n_prot": 3
+  },
+  "147348205": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ITPR1",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086222753.1",
+   "n_prot": 8
+  }
+ },
+ "ITPR2": {
+  "16439": {
+   "taxon": "Mus musculus",
+   "simbolo": "Itpr2",
+   "descripcion": "inositol 1,4,5-triphosphate receptor 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_064307.2",
+   "n_prot": 3
+  },
+  "3709": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_016874755.1",
+   "n_prot": 9
+  },
+  "281878": {
+   "taxon": "Bos taurus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_059742090.1",
+   "n_prot": 3
+  },
+  "486628": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038294607.1",
+   "n_prot": 10
+  },
+  "100064557": {
+   "taxon": "Equus caballus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023499859.2",
+   "n_prot": 2
+  },
+  "100517279": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020948578.2",
+   "n_prot": 2
+  },
+  "101101230": {
+   "taxon": "Felis catus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019690290.2",
+   "n_prot": 7
+  },
+  "101113317": {
+   "taxon": "Ovis aries",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060269281.1",
+   "n_prot": 2
+  },
+  "101321751": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019791885.2",
+   "n_prot": 3
+  },
+  "101391855": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004435522.1",
+   "n_prot": 1
+  },
+  "102170858": {
+   "taxon": "Capra hircus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005680794.2",
+   "n_prot": 1
+  },
+  "102401062": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025140793.1",
+   "n_prot": 2
+  },
+  "102517295": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032328804.1",
+   "n_prot": 1
+  },
+  "102529461": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072810874.1",
+   "n_prot": 2
+  },
+  "105000232": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010854307.1",
+   "n_prot": 1
+  },
+  "105062304": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074214020.1",
+   "n_prot": 2
+  },
+  "105102013": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031299770.1",
+   "n_prot": 2
+  },
+  "108403293": {
+   "taxon": "Manis javanica",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073079463.1",
+   "n_prot": 4
+  },
+  "109558547": {
+   "taxon": "Bos indicus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070644689.1",
+   "n_prot": 2
+  },
+  "110138844": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070309923.1",
+   "n_prot": 3
+  },
+  "111176861": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022433524.2",
+   "n_prot": 3
+  },
+  "118652119": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036157939.1",
+   "n_prot": 7
+  },
+  "118901583": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036720719.1",
+   "n_prot": 3
+  },
+  "122680442": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043737733.1",
+   "n_prot": 3
+  },
+  "125131139": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047643304.1",
+   "n_prot": 1
+  },
+  "129536224": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055250977.1",
+   "n_prot": 5
+  },
+  "130833680": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057559538.1",
+   "n_prot": 5
+  },
+  "145503668": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081339814.1",
+   "n_prot": 5
+  },
+  "147372549": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ITPR2",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086257778.1",
+   "n_prot": 3
+  }
+ },
+ "ITPR3": {
+  "16440": {
+   "taxon": "Mus musculus",
+   "simbolo": "Itpr3",
+   "descripcion": "inositol 1,4,5-triphosphate receptor 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006523775.1",
+   "n_prot": 3
+  },
+  "3710": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_054211326.1",
+   "n_prot": 12
+  },
+  "281879": {
+   "taxon": "Bos taurus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_776795.1",
+   "n_prot": 1
+  },
+  "481746": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005627278.1",
+   "n_prot": 30
+  },
+  "100053019": {
+   "taxon": "Equus caballus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023480498.2",
+   "n_prot": 8
+  },
+  "100155015": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003128393.1",
+   "n_prot": 2
+  },
+  "101087993": {
+   "taxon": "Felis catus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023109625.1",
+   "n_prot": 3
+  },
+  "101338496": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033720300.1",
+   "n_prot": 4
+  },
+  "101394456": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004424316.1",
+   "n_prot": 1
+  },
+  "102184768": {
+   "taxon": "Capra hircus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017894386.1",
+   "n_prot": 1
+  },
+  "102409793": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025127354.2",
+   "n_prot": 2
+  },
+  "102524078": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032318731.1",
+   "n_prot": 2
+  },
+  "102527986": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006202170.1",
+   "n_prot": 2
+  },
+  "104995001": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010847019.1",
+   "n_prot": 1
+  },
+  "105064212": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074204604.1",
+   "n_prot": 2
+  },
+  "105101373": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010992831.2",
+   "n_prot": 2
+  },
+  "108402938": {
+   "taxon": "Manis javanica",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073080550.1",
+   "n_prot": 4
+  },
+  "109576552": {
+   "taxon": "Bos indicus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070633941.1",
+   "n_prot": 1
+  },
+  "110130147": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070312697.1",
+   "n_prot": 2
+  },
+  "111178692": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089774994.1",
+   "n_prot": 4
+  },
+  "114109674": {
+   "taxon": "Ovis aries",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042092868.1",
+   "n_prot": 3
+  },
+  "118679657": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036212557.1",
+   "n_prot": 3
+  },
+  "118903133": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036723753.1",
+   "n_prot": 3
+  },
+  "122696948": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043763128.1",
+   "n_prot": 1
+  },
+  "125135072": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047650676.1",
+   "n_prot": 2
+  },
+  "129543844": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055263171.2",
+   "n_prot": 3
+  },
+  "130831627": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057555896.1",
+   "n_prot": 6
+  },
+  "145517457": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081376037.1",
+   "n_prot": 2
+  },
+  "147346596": {
+   "taxon": "Bos grunniens",
+   "simbolo": "ITPR3",
+   "descripcion": "inositol 1,4,5-trisphosphate receptor type 3",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086227327.1",
+   "n_prot": 1
+  }
+ },
+ "MARCKS": {
+  "4082": {
+   "taxon": "Homo sapiens",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_002347.5",
+   "n_prot": 1
+  },
+  "17118": {
+   "taxon": "Mus musculus",
+   "simbolo": "Marcks",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_032564.1",
+   "n_prot": 1
+  },
+  "613548": {
+   "taxon": "Bos taurus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001069744.2",
+   "n_prot": 1
+  },
+  "4083": {
+   "taxon": "Homo sapiens",
+   "simbolo": "MARCKSP1",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate pseudogene 1",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100517207": {
+   "taxon": "Sus scrofa",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020947160.1",
+   "n_prot": 1
+  },
+  "109563806": {
+   "taxon": "Bos indicus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019822741.2",
+   "n_prot": 1
+  },
+  "111775348": {
+   "taxon": "Equus caballus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023506727.2",
+   "n_prot": 1
+  },
+  "612436": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038348607.1",
+   "n_prot": 5
+  },
+  "101106083": {
+   "taxon": "Ovis aries",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014952824.2",
+   "n_prot": 1
+  },
+  "101399708": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087300148.1",
+   "n_prot": 1
+  },
+  "105099220": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031312049.2",
+   "n_prot": 1
+  },
+  "108384411": {
+   "taxon": "Manis javanica",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036858782.2",
+   "n_prot": 1
+  },
+  "108636721": {
+   "taxon": "Capra hircus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017908536.1",
+   "n_prot": 1
+  },
+  "109549074": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019785160.1",
+   "n_prot": 1
+  },
+  "110137763": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020750035.2",
+   "n_prot": 1
+  },
+  "111164814": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022410421.1",
+   "n_prot": 1
+  },
+  "111560514": {
+   "taxon": "Felis catus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023110041.1",
+   "n_prot": 1
+  },
+  "112587511": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025150520.2",
+   "n_prot": 1
+  },
+  "116665339": {
+   "taxon": "Camelus ferus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032340623.1",
+   "n_prot": 1
+  },
+  "118660182": {
+   "taxon": "Myotis myotis",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036173210.1",
+   "n_prot": 1
+  },
+  "118905269": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036727758.1",
+   "n_prot": 1
+  },
+  "122685282": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043745822.1",
+   "n_prot": 1
+  },
+  "123619754": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074224570.1",
+   "n_prot": 1
+  },
+  "125117244": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047618943.1",
+   "n_prot": 1
+  },
+  "129561041": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055289350.2",
+   "n_prot": 1
+  },
+  "130855607": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057595431.1",
+   "n_prot": 1
+  },
+  "140697699": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072821868.1",
+   "n_prot": 1
+  },
+  "145521251": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081385733.1",
+   "n_prot": 1
+  },
+  "147365806": {
+   "taxon": "Bos grunniens",
+   "simbolo": "MARCKS",
+   "descripcion": "myristoylated alanine rich protein kinase C substrate",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086173347.1",
+   "n_prot": 1
+  },
+  "119872314": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC119872314",
+   "descripcion": "myristoylated alanine-rich C-kinase substrate-like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038336310.1",
+   "n_prot": 1
+  }
+ },
+ "ORAI1": {
+  "84876": {
+   "taxon": "Homo sapiens",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_116179.2",
+   "n_prot": 1
+  },
+  "109305": {
+   "taxon": "Mus musculus",
+   "simbolo": "Orai1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_780632.1",
+   "n_prot": 3
+  },
+  "517688": {
+   "taxon": "Bos taurus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001092472.1",
+   "n_prot": 1
+  },
+  "486261": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038292527.1",
+   "n_prot": 5
+  },
+  "100154923": {
+   "taxon": "Sus scrofa",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001166990.1",
+   "n_prot": 2
+  },
+  "100059726": {
+   "taxon": "Equus caballus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023502969.1",
+   "n_prot": 1
+  },
+  "101096922": {
+   "taxon": "Felis catus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003994696.4",
+   "n_prot": 1
+  },
+  "102171809": {
+   "taxon": "Capra hircus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005691471.2",
+   "n_prot": 1
+  },
+  "102398422": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006047218.2",
+   "n_prot": 1
+  },
+  "102503461": {
+   "taxon": "Camelus ferus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032327298.1",
+   "n_prot": 2
+  },
+  "104989616": {
+   "taxon": "Bison bison bison",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010839644.1",
+   "n_prot": 1
+  },
+  "118678320": {
+   "taxon": "Myotis myotis",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036209739.1",
+   "n_prot": 1
+  },
+  "118880243": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036679687.1",
+   "n_prot": 1
+  },
+  "122693925": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043757847.1",
+   "n_prot": 1
+  },
+  "125116447": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047617629.1",
+   "n_prot": 1
+  },
+  "130858046": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "ORAI1",
+   "descripcion": "ORAI calcium release-activated calcium modulator 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057599774.1",
+   "n_prot": 1
+  },
+  "101102013": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC101102013",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004017397.2",
+   "n_prot": 1
+  },
+  "101317509": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC101317509",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004332714.3",
+   "n_prot": 1
+  },
+  "101404971": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC101404971",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004430067.1",
+   "n_prot": 1
+  },
+  "102534427": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "LOC102534427",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006209577.3",
+   "n_prot": 1
+  },
+  "105080629": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC105080629",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010967970.2",
+   "n_prot": 1
+  },
+  "105102512": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105102512",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010994191.2",
+   "n_prot": 1
+  },
+  "108390400": {
+   "taxon": "Manis javanica",
+   "simbolo": "LOC108390400",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017504846.1",
+   "n_prot": 1
+  },
+  "109571127": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109571127",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070625624.1",
+   "n_prot": 1
+  },
+  "110130503": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110130503",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020738217.1",
+   "n_prot": 3
+  },
+  "111186877": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111186877",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022453596.2",
+   "n_prot": 1
+  },
+  "129542715": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129542715",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055261358.1",
+   "n_prot": 1
+  },
+  "145525929": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145525929",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081396210.1",
+   "n_prot": 5
+  },
+  "147355406": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147355406",
+   "descripcion": "calcium release-activated calcium channel protein 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086203775.1",
+   "n_prot": 4
+  }
+ },
+ "PLCZ1": {
+  "89869": {
+   "taxon": "Homo sapiens",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_016875665.1",
+   "n_prot": 24
+  },
+  "114875": {
+   "taxon": "Mus musculus",
+   "simbolo": "Plcz1",
+   "descripcion": "phospholipase C, zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006506962.1",
+   "n_prot": 8
+  },
+  "497026": {
+   "taxon": "Bos taurus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001011680.2",
+   "n_prot": 7
+  },
+  "397632": {
+   "taxon": "Sus scrofa",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_999515.1",
+   "n_prot": 5
+  },
+  "100067798": {
+   "taxon": "Equus caballus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001420416.2",
+   "n_prot": 6
+  },
+  "102403754": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044797148.2",
+   "n_prot": 1
+  },
+  "486657": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005637152.1",
+   "n_prot": 43
+  },
+  "101085554": {
+   "taxon": "Felis catus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006933614.1",
+   "n_prot": 7
+  },
+  "101122850": {
+   "taxon": "Ovis aries",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_027821643.1",
+   "n_prot": 1
+  },
+  "101317587": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019792422.1",
+   "n_prot": 1
+  },
+  "101405092": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004435564.3",
+   "n_prot": 1
+  },
+  "102170761": {
+   "taxon": "Capra hircus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005680862.2",
+   "n_prot": 1
+  },
+  "102506863": {
+   "taxon": "Camelus ferus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032329023.1",
+   "n_prot": 2
+  },
+  "102527359": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072810296.1",
+   "n_prot": 1
+  },
+  "105000192": {
+   "taxon": "Bison bison bison",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010854220.1",
+   "n_prot": 1
+  },
+  "105062270": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_045366338.1",
+   "n_prot": 1
+  },
+  "105096497": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010987151.2",
+   "n_prot": 2
+  },
+  "108384333": {
+   "taxon": "Manis javanica",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073078928.1",
+   "n_prot": 2
+  },
+  "109558802": {
+   "taxon": "Bos indicus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070644730.1",
+   "n_prot": 2
+  },
+  "110140736": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070309788.1",
+   "n_prot": 3
+  },
+  "111176817": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022433400.2",
+   "n_prot": 1
+  },
+  "118649586": {
+   "taxon": "Myotis myotis",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036152709.1",
+   "n_prot": 1
+  },
+  "118902037": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036721812.1",
+   "n_prot": 1
+  },
+  "122680472": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043737791.1",
+   "n_prot": 1
+  },
+  "125131783": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047644505.1",
+   "n_prot": 1
+  },
+  "129536847": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055251970.2",
+   "n_prot": 1
+  },
+  "130832805": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057557632.1",
+   "n_prot": 1
+  },
+  "145546192": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081448410.1",
+   "n_prot": 46
+  },
+  "147372611": {
+   "taxon": "Bos grunniens",
+   "simbolo": "PLCZ1",
+   "descripcion": "phospholipase C zeta 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086260468.1",
+   "n_prot": 1
+  }
+ },
+ "PLK1": {
+  "5347": {
+   "taxon": "Homo sapiens",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_005021.2",
+   "n_prot": 1
+  },
+  "18817": {
+   "taxon": "Mus musculus",
+   "simbolo": "Plk1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_035251.3",
+   "n_prot": 1
+  },
+  "396953": {
+   "taxon": "Sus scrofa",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_084873441.1",
+   "n_prot": 2
+  },
+  "489971": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038334710.1",
+   "n_prot": 5
+  },
+  "538238": {
+   "taxon": "Bos taurus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001033262.1",
+   "n_prot": 2
+  },
+  "102407714": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006071225.1",
+   "n_prot": 2
+  },
+  "102512097": {
+   "taxon": "Camelus ferus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032316761.1",
+   "n_prot": 1
+  },
+  "100068388": {
+   "taxon": "Equus caballus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023471885.1",
+   "n_prot": 1
+  },
+  "101098508": {
+   "taxon": "Felis catus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_003998811.1",
+   "n_prot": 1
+  },
+  "101105713": {
+   "taxon": "Ovis aries",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004020890.1",
+   "n_prot": 1
+  },
+  "101330038": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033695579.1",
+   "n_prot": 1
+  },
+  "101408267": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004442749.1",
+   "n_prot": 1
+  },
+  "102171678": {
+   "taxon": "Capra hircus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005697665.1",
+   "n_prot": 1
+  },
+  "102525910": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006201270.1",
+   "n_prot": 1
+  },
+  "104986735": {
+   "taxon": "Bison bison bison",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010835721.1",
+   "n_prot": 1
+  },
+  "105073670": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010959310.1",
+   "n_prot": 1
+  },
+  "105094832": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010985231.2",
+   "n_prot": 1
+  },
+  "108383431": {
+   "taxon": "Manis javanica",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017495390.2",
+   "n_prot": 1
+  },
+  "109578571": {
+   "taxon": "Bos indicus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019843475.1",
+   "n_prot": 2
+  },
+  "110125197": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020729757.2",
+   "n_prot": 1
+  },
+  "111182235": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022444225.1",
+   "n_prot": 2
+  },
+  "118656343": {
+   "taxon": "Myotis myotis",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036165465.1",
+   "n_prot": 1
+  },
+  "118881896": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036683118.1",
+   "n_prot": 1
+  },
+  "122701520": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043770464.1",
+   "n_prot": 1
+  },
+  "125127373": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047636253.1",
+   "n_prot": 1
+  },
+  "129555071": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055280222.1",
+   "n_prot": 1
+  },
+  "130828983": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057551034.1",
+   "n_prot": 1
+  },
+  "145531612": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081410638.1",
+   "n_prot": 1
+  },
+  "147345250": {
+   "taxon": "Bos grunniens",
+   "simbolo": "PLK1",
+   "descripcion": "polo like kinase 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086231430.1",
+   "n_prot": 1
+  },
+  "100417351": {
+   "taxon": "Mus musculus",
+   "simbolo": "Gm18552",
+   "descripcion": "polo-like kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "392226": {
+   "taxon": "Homo sapiens",
+   "simbolo": "LOC392226",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "648774": {
+   "taxon": "Homo sapiens",
+   "simbolo": "LOC648774",
+   "descripcion": "polo like kinase 1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100055942": {
+   "taxon": "Equus caballus",
+   "simbolo": "LOC100055942",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "100139712": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC100139712",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101322523": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "LOC101322523",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101392342": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "LOC101392342",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102187341": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102187341",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102395854": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC102395854",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102510475": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102510475",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102545742": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "LOC102545742",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105069031": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "LOC105069031",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105096250": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105096250",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "109495414": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC109495414",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "109570199": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109570199",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110122929": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110122929",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "111184652": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "LOC111184652",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "114117278": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC114117278",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118880484": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118880484",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122707473": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122707473",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129550941": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129550941",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130849580": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130849580",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "132342137": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC132342137",
+   "descripcion": "serine/threonine-protein kinase PLK1-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "145505157": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145505157",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147356217": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147356217",
+   "descripcion": "serine/threonine-protein kinase PLK1 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "STIM1": {
+  "6786": {
+   "taxon": "Homo sapiens",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001264890.1",
+   "n_prot": 20
+  },
+  "20866": {
+   "taxon": "Mus musculus",
+   "simbolo": "Stim1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001387486.1",
+   "n_prot": 7
+  },
+  "100171399": {
+   "taxon": "Sus scrofa",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_084830166.1",
+   "n_prot": 19
+  },
+  "534816": {
+   "taxon": "Bos taurus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_059730853.1",
+   "n_prot": 11
+  },
+  "608643": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005633634.1",
+   "n_prot": 25
+  },
+  "102402078": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025122281.3",
+   "n_prot": 6
+  },
+  "109569499": {
+   "taxon": "Bos indicus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070659905.1",
+   "n_prot": 11
+  },
+  "100053079": {
+   "taxon": "Equus caballus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070130661.1",
+   "n_prot": 17
+  },
+  "101087780": {
+   "taxon": "Felis catus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006937082.1",
+   "n_prot": 6
+  },
+  "101116424": {
+   "taxon": "Ovis aries",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_060255973.1",
+   "n_prot": 5
+  },
+  "101322760": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033718312.1",
+   "n_prot": 7
+  },
+  "101407528": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_087289481.1",
+   "n_prot": 4
+  },
+  "102189695": {
+   "taxon": "Capra hircus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005689911.1",
+   "n_prot": 4
+  },
+  "102514066": {
+   "taxon": "Camelus ferus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006181709.1",
+   "n_prot": 4
+  },
+  "102540212": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_015093992.2",
+   "n_prot": 4
+  },
+  "104995549": {
+   "taxon": "Bison bison bison",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010847745.1",
+   "n_prot": 2
+  },
+  "105083268": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074228611.1",
+   "n_prot": 4
+  },
+  "105096529": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031316066.1",
+   "n_prot": 4
+  },
+  "108384363": {
+   "taxon": "Manis javanica",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073072163.1",
+   "n_prot": 7
+  },
+  "110135806": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020746766.1",
+   "n_prot": 4
+  },
+  "111170546": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022421484.1",
+   "n_prot": 5
+  },
+  "118664720": {
+   "taxon": "Myotis myotis",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036181056.1",
+   "n_prot": 15
+  },
+  "118898904": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036715579.1",
+   "n_prot": 12
+  },
+  "122695992": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043761747.1",
+   "n_prot": 4
+  },
+  "125111854": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047609935.1",
+   "n_prot": 9
+  },
+  "129554607": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_088699261.1",
+   "n_prot": 4
+  },
+  "130859911": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057603428.1",
+   "n_prot": 7
+  },
+  "145525739": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081395390.1",
+   "n_prot": 19
+  },
+  "147358185": {
+   "taxon": "Bos grunniens",
+   "simbolo": "STIM1",
+   "descripcion": "stromal interaction molecule 1",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086194579.1",
+   "n_prot": 6
+  }
+ },
+ "STIMATE": {
+  "375346": {
+   "taxon": "Homo sapiens",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_940965.1",
+   "n_prot": 1
+  },
+  "69179": {
+   "taxon": "Mus musculus",
+   "simbolo": "Stimate",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_083115.3",
+   "n_prot": 3
+  },
+  "538654": {
+   "taxon": "Bos taurus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_059735771.1",
+   "n_prot": 2
+  },
+  "100153598": {
+   "taxon": "Sus scrofa",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020924609.1",
+   "n_prot": 2
+  },
+  "102406014": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006050311.3",
+   "n_prot": 1
+  },
+  "100059872": {
+   "taxon": "Equus caballus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023476062.1",
+   "n_prot": 1
+  },
+  "125125535": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047632663.1",
+   "n_prot": 1
+  },
+  "608110": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "LOC608110",
+   "descripcion": "store-operated calcium entry regulator STIMATE",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_038282553.1",
+   "n_prot": 5
+  },
+  "101087459": {
+   "taxon": "Felis catus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044907323.1",
+   "n_prot": 2
+  },
+  "101108428": {
+   "taxon": "Ovis aries",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004018438.1",
+   "n_prot": 2
+  },
+  "101333185": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073667334.1",
+   "n_prot": 3
+  },
+  "101407014": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_014648437.1",
+   "n_prot": 1
+  },
+  "102513852": {
+   "taxon": "Camelus ferus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_032314224.1",
+   "n_prot": 2
+  },
+  "102528396": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_031542289.2",
+   "n_prot": 1
+  },
+  "105080164": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_074200849.1",
+   "n_prot": 2
+  },
+  "108408135": {
+   "taxon": "Manis javanica",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036850827.2",
+   "n_prot": 5
+  },
+  "109576078": {
+   "taxon": "Bos indicus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019839972.2",
+   "n_prot": 1
+  },
+  "110125312": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070312040.1",
+   "n_prot": 2
+  },
+  "111174297": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_030618234.1",
+   "n_prot": 3
+  },
+  "118667986": {
+   "taxon": "Myotis myotis",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036187827.1",
+   "n_prot": 2
+  },
+  "118903240": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036723969.1",
+   "n_prot": 2
+  },
+  "129547924": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_088687950.1",
+   "n_prot": 3
+  },
+  "130834696": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057561222.1",
+   "n_prot": 2
+  },
+  "145519927": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081381181.1",
+   "n_prot": 2
+  },
+  "147348399": {
+   "taxon": "Bos grunniens",
+   "simbolo": "STIMATE",
+   "descripcion": "STIM activating enhancer",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086223808.1",
+   "n_prot": 4
+  },
+  "105093287": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105093287",
+   "descripcion": "store-operated calcium entry regulator STIMATE",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_064352539.1",
+   "n_prot": 5
+  },
+  "102171745": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102171745",
+   "descripcion": "store-operated calcium entry regulator STIMATE",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017922587.1",
+   "n_prot": 2
+  },
+  "104997121": {
+   "taxon": "Bison bison bison",
+   "simbolo": "LOC104997121",
+   "descripcion": "transmembrane protein 110",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010850002.1",
+   "n_prot": 1
+  },
+  "122682863": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122682863",
+   "descripcion": "store-operated calcium entry regulator STIMATE",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043742088.1",
+   "n_prot": 1
+  }
+ },
+ "WBP2NL": {
+  "164684": {
+   "taxon": "Homo sapiens",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047297128.1",
+   "n_prot": 15
+  },
+  "74716": {
+   "taxon": "Mus musculus",
+   "simbolo": "Wbp2nl",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017172261.1",
+   "n_prot": 2
+  },
+  "523070": {
+   "taxon": "Bos taurus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001075910.1",
+   "n_prot": 1
+  },
+  "100685691": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_013972783.1",
+   "n_prot": 30
+  },
+  "102404369": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044798423.1",
+   "n_prot": 1
+  },
+  "100070785": {
+   "taxon": "Equus caballus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_070109840.1",
+   "n_prot": 4
+  },
+  "100738033": {
+   "taxon": "Sus scrofa",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_084811283.1",
+   "n_prot": 2
+  },
+  "101090629": {
+   "taxon": "Felis catus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_044889115.1",
+   "n_prot": 1
+  },
+  "101105151": {
+   "taxon": "Ovis aries",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_042103750.1",
+   "n_prot": 1
+  },
+  "101325472": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_033721573.1",
+   "n_prot": 1
+  },
+  "101392303": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004438088.2",
+   "n_prot": 1
+  },
+  "102189564": {
+   "taxon": "Capra hircus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017904563.1",
+   "n_prot": 1
+  },
+  "102520635": {
+   "taxon": "Camelus ferus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006174788.2",
+   "n_prot": 1
+  },
+  "102533422": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072829716.1",
+   "n_prot": 2
+  },
+  "104991254": {
+   "taxon": "Bison bison bison",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010841971.1",
+   "n_prot": 1
+  },
+  "105073191": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_045376487.1",
+   "n_prot": 1
+  },
+  "105091984": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_064347363.1",
+   "n_prot": 1
+  },
+  "108387108": {
+   "taxon": "Manis javanica",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073070046.1",
+   "n_prot": 5
+  },
+  "109558850": {
+   "taxon": "Bos indicus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019815725.2",
+   "n_prot": 1
+  },
+  "110127012": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020732674.1",
+   "n_prot": 8
+  },
+  "111186420": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022452715.2",
+   "n_prot": 1
+  },
+  "118649970": {
+   "taxon": "Myotis myotis",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036153486.1",
+   "n_prot": 1
+  },
+  "118902428": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036722633.1",
+   "n_prot": 1
+  },
+  "122680615": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043738131.1",
+   "n_prot": 1
+  },
+  "125130591": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047642062.1",
+   "n_prot": 1
+  },
+  "129536154": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_055250851.1",
+   "n_prot": 1
+  },
+  "130857709": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057599397.1",
+   "n_prot": 1
+  },
+  "145544707": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081443866.1",
+   "n_prot": 11
+  },
+  "147373175": {
+   "taxon": "Bos grunniens",
+   "simbolo": "WBP2NL",
+   "descripcion": "WBP2 N-terminal like",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086260487.1",
+   "n_prot": 1
+  },
+  "102504914": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102504914",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102513590": {
+   "taxon": "Camelus ferus",
+   "simbolo": "LOC102513590",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102900265": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC102900265",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102902590": {
+   "taxon": "Felis catus",
+   "simbolo": "LOC102902590",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "105095355": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC105095355",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "116154805": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "LOC116154805",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118664902": {
+   "taxon": "Myotis myotis",
+   "simbolo": "LOC118664902",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "118898977": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "LOC118898977",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "123465776": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC123465776",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "130860134": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "LOC130860134",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "132344182": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC132344182",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "140698235": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "LOC140698235",
+   "descripcion": "WW domain-binding protein 2-like",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ },
+ "WEE2": {
+  "494551": {
+   "taxon": "Homo sapiens",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001099028.1",
+   "n_prot": 1
+  },
+  "381759": {
+   "taxon": "Mus musculus",
+   "simbolo": "Wee2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_958758.2",
+   "n_prot": 3
+  },
+  "100048934": {
+   "taxon": "Sus scrofa",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "NP_001090976.2",
+   "n_prot": 13
+  },
+  "520049": {
+   "taxon": "Bos taurus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_002687121.1",
+   "n_prot": 1
+  },
+  "475525": {
+   "taxon": "Canis lupus familiaris",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_022259440.2",
+   "n_prot": 5
+  },
+  "100065530": {
+   "taxon": "Equus caballus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023495612.2",
+   "n_prot": 3
+  },
+  "101093092": {
+   "taxon": "Felis catus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_023106407.2",
+   "n_prot": 3
+  },
+  "101108648": {
+   "taxon": "Ovis aries",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004008165.2",
+   "n_prot": 1
+  },
+  "101331383": {
+   "taxon": "Tursiops truncatus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019789407.1",
+   "n_prot": 1
+  },
+  "101406900": {
+   "taxon": "Ceratotherium simum simum",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_004430742.1",
+   "n_prot": 1
+  },
+  "102176664": {
+   "taxon": "Capra hircus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_005679592.2",
+   "n_prot": 1
+  },
+  "102416611": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_025147463.3",
+   "n_prot": 5
+  },
+  "102503919": {
+   "taxon": "Camelus ferus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_006185420.2",
+   "n_prot": 1
+  },
+  "102529869": {
+   "taxon": "Vicugna pacos",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_072821494.1",
+   "n_prot": 4
+  },
+  "104999456": {
+   "taxon": "Bison bison bison",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010853329.1",
+   "n_prot": 1
+  },
+  "105063014": {
+   "taxon": "Camelus bactrianus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010945749.2",
+   "n_prot": 1
+  },
+  "105097323": {
+   "taxon": "Camelus dromedarius",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_010988149.3",
+   "n_prot": 1
+  },
+  "108388312": {
+   "taxon": "Manis javanica",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_073094423.1",
+   "n_prot": 2
+  },
+  "109558131": {
+   "taxon": "Bos indicus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_019815149.2",
+   "n_prot": 1
+  },
+  "110138095": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_020750498.1",
+   "n_prot": 1
+  },
+  "111177584": {
+   "taxon": "Delphinapterus leucas",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_089773431.1",
+   "n_prot": 1
+  },
+  "118665733": {
+   "taxon": "Myotis myotis",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036182921.1",
+   "n_prot": 1
+  },
+  "118900876": {
+   "taxon": "Balaenoptera musculus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_036719604.1",
+   "n_prot": 2
+  },
+  "122673883": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_043727735.1",
+   "n_prot": 1
+  },
+  "125117259": {
+   "taxon": "Phacochoerus africanus",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_047618973.1",
+   "n_prot": 1
+  },
+  "129552122": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_088688801.1",
+   "n_prot": 2
+  },
+  "130850979": {
+   "taxon": "Hippopotamus amphibius kiboko",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_057586582.1",
+   "n_prot": 1
+  },
+  "145523661": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_081390488.1",
+   "n_prot": 7
+  },
+  "147373671": {
+   "taxon": "Bos grunniens",
+   "simbolo": "WEE2",
+   "descripcion": "WEE2 oocyte meiosis inhibiting kinase",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_086251297.1",
+   "n_prot": 5
+  },
+  "102176379": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102176379",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PROTEIN_CODING",
+   "prot_larga": "XP_017894830.1",
+   "n_prot": 1
+  },
+  "100140346": {
+   "taxon": "Bos taurus",
+   "simbolo": "LOC100140346",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "101113365": {
+   "taxon": "Ovis aries",
+   "simbolo": "LOC101113365",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102186057": {
+   "taxon": "Capra hircus",
+   "simbolo": "LOC102186057",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "102390383": {
+   "taxon": "Bubalus bubalis",
+   "simbolo": "LOC102390383",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "104991034": {
+   "taxon": "Bison bison bison",
+   "simbolo": "LOC104991034",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "109575182": {
+   "taxon": "Bos indicus",
+   "simbolo": "LOC109575182",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "110143090": {
+   "taxon": "Odocoileus virginianus",
+   "simbolo": "LOC110143090",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "122706391": {
+   "taxon": "Cervus elaphus",
+   "simbolo": "LOC122706391",
+   "descripcion": "wee1-like protein kinase 2",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129550069": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129550069",
+   "descripcion": "wee1-like protein kinase 2 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "129560975": {
+   "taxon": "Moschus berezovskii",
+   "simbolo": "LOC129560975",
+   "descripcion": "wee1-like protein kinase 2 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "145530064": {
+   "taxon": "Giraffa tippelskirchi",
+   "simbolo": "LOC145530064",
+   "descripcion": "wee1-like protein kinase 2 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  },
+  "147349477": {
+   "taxon": "Bos grunniens",
+   "simbolo": "LOC147349477",
+   "descripcion": "wee1-like protein kinase 2 pseudogene",
+   "tipo": "PSEUDO",
+   "prot_larga": "",
+   "n_prot": 0
+  }
+ }
+}

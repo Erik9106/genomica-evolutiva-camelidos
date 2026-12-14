@@ -5,8 +5,8 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -te concat.treefile --gcf ../gene_trees.cds.nwk --prefix concord_gcf -quiet
-Seed:    355206 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sat Dec 12 22:26:58 2026
+Seed:    330127 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 19:16:21 2026
 Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
@@ -30,4 +30,4 @@ WARNING: You probably want the --scfl option. The site concordance factor
  is described in the paper "Updated site concordance factors minimize effects of
  homoplasy and taxon sampling" by Yu et al.. Please see the tutorial here for more
  information: http://www.iqtree.org/doc/Concordance-Factor
-Date and Time: Sat Dec 12 22:26:58 2026
+Date and Time: Sun Dec 13 19:16:21 2026

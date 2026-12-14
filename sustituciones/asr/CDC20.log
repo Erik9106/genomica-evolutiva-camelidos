@@ -6,20 +6,20 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CDC20.prot.filt.fasta -st AA -te /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.T1.nwk -m MFP -mset LG,WAG,JTT --ancestral -T 1 -seed 12345 --prefix /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20 -quiet
 Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sun Dec 13 16:31:24 2026
+Time:    Sun Dec 13 19:17:02 2026
 Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CDC20.prot.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00429821 secs
+Reading fasta file: done in 0.00332284 secs
 Alignment most likely contains protein sequences
-Constructing alignment: done in 0.000774145 secs using 14.6% CPU
+Constructing alignment: done in 0.000422001 secs
 Alignment has 33 sequences with 499 columns, 97 distinct patterns
 31 parsimony-informative, 47 singleton sites, 421 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 1.3113e-05 secs using 106.8% CPU
+Analyzing sequences: done in 1.5974e-05 secs using 106.4% CPU
    1  Homo_sapiens              0.00%    passed    100.00%
    2  Mus_musculus              0.00%    passed    100.00%
    3  Sus_scrofa                0.00%    passed    100.00%
@@ -58,7 +58,7 @@ Analyzing sequences: done in 1.3113e-05 secs using 106.8% CPU
 Reading input tree file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.T1.nwk ...
 Perform fast likelihood tree search using LG+I+G model...
 Estimate model parameters (epsilon = 5.000)
-Time for fast ML tree search: 0.189 seconds
+Time for fast ML tree search: 0.223 seconds
 
 NOTE: ModelFinder requires 6 MB RAM!
 ModelFinder will test up to 132 protein models (sample size: 499 epsilon: 0.100) ...
@@ -68,15 +68,15 @@ Bayesian Information Criterion:         JTT+G4
 Best-fit model: JTT+G4 chosen according to BIC
 
 All model information printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.model.gz
-CPU time for ModelFinder: 1.021 seconds (0h:0m:1s)
-Wall-clock time for ModelFinder: 1.173 seconds (0h:0m:1s)
+CPU time for ModelFinder: 0.941 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 1.156 seconds (0h:0m:1s)
 
 NOTE: 2 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.010)
 1. Initial log-likelihood: -2228.968
 Optimal log-likelihood: -2228.963
 Gamma shape alpha: 0.163
-Parameters optimization took 1 rounds (0.015 sec)
+Parameters optimization took 1 rounds (0.020 sec)
 Wrote distance file to... 
 BEST SCORE FOUND : -2228.963
 Ancestral state probabilities printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.state
@@ -85,8 +85,8 @@ Total tree length: 0.237
 Total number of iterations: 0
 CPU time used for tree search: 0.000 sec (0h:0m:0s)
 Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
-Total CPU time used: 1.264 sec (0h:0m:1s)
-Total wall-clock time used: 18.727 sec (0h:0m:18s)
+Total CPU time used: 1.246 sec (0h:0m:1s)
+Total wall-clock time used: 22.851 sec (0h:0m:22s)
 
 Analysis results written to: 
   IQ-TREE report:                /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.iqtree
@@ -94,4 +94,4 @@ Analysis results written to:
   Ancestral state:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.state
   Screen log file:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDC20.log
 
-Date and Time: Sun Dec 13 16:31:44 2026
+Date and Time: Sun Dec 13 19:17:25 2026

@@ -25,7 +25,9 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
   - Revisados después contra el genoma (sección 8). *WBP2NL* del yak entra con 313 aa: el modelo leía a través de su
     parada propia.
   - *ACTL9*: LOC100064595 es una copia degradada, pero *Equus* tiene otras copias intactas (sección 10, que corrige
-    la conclusión «pseudogén» de la sección 8). Sigue siendo un hueco hasta elegir qué copia entra.
+    la conclusión «pseudogén» de la sección 8). **Desde a30c el caballo lleva la copia B1** (LOC100064420) y el
+    hueco de *ACTL9* es ahora el **rinoceronte**, cuyas copias son todas pseudogenes (secciones 12-14).
+  - Así, los huecos son uno: *ACTL9* de *Ceratotherium simum* (21 genes × 33 menos uno).
 - Procedencia de cada secuencia: `seleccion/procedencia_33.csv`.
 
 ## 2. Pasos y guiones (`scripts/`, rutas resueltas en `comun.py`)
@@ -50,13 +52,22 @@ polarización de las sustituciones de linaje (paso 6 del traspaso) y motivo PPxY
 | `a17_preparar_seleccion.py` + `a17_piloto_wsl.sh` | piloto de selección con límite de 7 h: codeml (M0, modelo de rama con las troncales de Camelidae y Bovidae, CmC frente a M2a_rel, rama con T4) y RELAX (Camelidae frente a Bovidae) | `piloto_seleccion/` |
 | `a18_resumir_piloto.py` | LRT, BH, k de RELAX, réplicas que alcanzan el óptimo, tiempos frente al OE1 y extrapolación | `piloto_seleccion/resultados/` |
 | `a19_preparar_completo.py` + `a19_completo_wsl.sh` | corrida completa: 3 réplicas más de CmC y M2a_rel, RELAX de los 11 genes pendientes | `piloto_seleccion/` |
-| `a20_sitios.py` | sitios que sostienen las señales de *STIM1* y *WEE2*: aporte por sitio a CmC y RELAX, controles de calidad y de linaje | `piloto_seleccion/resultados/sitios/` |
+| `a20_sitios.py` (con argumentos: otros genes) | sitios que sostienen las señales de *STIM1* y *WEE2*: aporte por sitio a CmC y RELAX, controles de calidad y de linaje; lee los codones de la entrada de codeml y avisa si la matriz cambió después. `python a20_sitios.py CDC20 ATP2A2` escribe `SITIOS_CDC20_ATP2A2.md` | `piloto_seleccion/resultados/sitios/` |
 | `a21_preparar_sensibilidad.py` + `a21_sensibilidad_wsl.sh` | pruebas de sensibilidad: *STIM1* sin alpaca (CmC, M2a_rel, RELAX); *WEE2* con RELAX Bovidae frente a los demás rumiantes y aBSREL en Bovidae | `piloto_seleccion/sensibilidad/` |
 | `a22_resumir_sensibilidad.py` | resumen de a21 y comparación con la corrida completa | `piloto_seleccion/resultados/sensibilidad/` |
 | `a23_preparar_ramasitio.py` + `a23_ramasitio_wsl.sh` | modelo A de rama-sitio de codeml en la troncal de Bovidae de *WEE2* (comprobación de aBSREL) | `piloto_seleccion/sensibilidad/codeml/WEE2_ramasitio/` |
 | `a24_camelidos_genoma.py` + `a24_camelidos_wsl.sh` | contraste de las 147 secuencias de camélidos con su genoma: locus RefSeq (miniprot y encadenado) para las 83 XP_, blastn y encadenado sobre el ensamblaje para las 64 reconstrucciones; corrección de la matriz del curso | `locus_camelidos/`, `seleccion/correcciones_camelidos.csv` |
 | `a25_huecos_genoma.py` | los dos huecos frente al genoma: *ACTL9* de caballo (copia degradada; la conclusión «pseudogén» la corrige a27) y *WBP2NL* del yak (instalado hasta su parada propia); realineado de *WBP2NL* y enmascarado de marco del gato | `huecos/` |
 | `a27_actl9_copias.py` | las copias de *ACTL9* en *Equus*: región del caballo T2T, productos de NCBI, ORF, identidad con grupos externos y clasificación de TOGA | `huecos/copias/`, `huecos/toga/` (fuera de git) |
+| `a28_actl9_rnaseq_wsl.sh` + `a28_actl9_rnaseq.py` | expresión de las tres copias de *ACTL9* en RNA-seq de testículo de 3 caballos: lecturas únicas por copia, cobertura y ORF con los alelos de cada caballo | `huecos/rnaseq/` (BAM fuera de git) |
+| `a29_auditoria_copias.py` + `a29_auditoria_wsl.sh`, `a29_cds_copias.py`, `a29_rinoceronte.py` + `a29_rinoceronte_wsl.sh` | revisión de copias en los 21 genes × 33 taxones: todos los genes del mismo nombre en NCBI, identidad de cada copia, CDS y exones de la de la matriz; *ACTL9* del rinoceronte en dos ensamblajes | `auditoria/` |
+| `a30_actl9_rinoceronte_negro.py` + `a30_actl9_rinoceronte_negro_wsl.sh` | *ACTL9* del rinoceronte negro (VGP, HiFi) frente al blanco: modelos RefSeq y cambios de marco de cada copia frente a B1 del caballo | `auditoria/actl9_perisodactilos/rinoceronte_negro/` |
+| `a30c_actl9_instalar.py` | *ACTL9*: instala B1 del caballo (CDS encadenado sin diferencias sobre el T2T) y saca al rinoceronte; después, a09 (solo se realinea *ACTL9*), a10 y `marco_gato` de a25 | `final/ACTL9.*`, `huecos/actl9_B1/`, `seleccion/procedencia_33.csv` |
+| `a30b_actl9_toga_rinocerontes.py` + `a30b_actl9_toga_rinocerontes_wsl.sh` | *ACTL9* en TOGA para 6 ensamblajes de rinoceronte (4 especies) y 4 de tapir: clase y mutaciones de cada proyección, y marco de lectura de cada copia sobre su secuencia | `auditoria/actl9_perisodactilos/toga/` (tablas crudas de TOGA en `huecos/toga/`, fuera de git) |
+| `a31_genoma_restantes.py` | contraste con su genoma de los 10 taxones que faltaban (*Homo*, *Mus*, *Capra*, *Ovis*, *Tursiops* y los 5 bóvidos de la ampliación previa): encadenado exacto de 210 CDS sobre el locus RefSeq o el ensamblaje del bisonte; corrección de la matriz del curso | `locus_restantes/`, `seleccion/correcciones_restantes.csv` |
+| `a32_repeticiones.py` + `a32_repeticiones_wsl.sh` | repetición tras a24, a25, a30c y a31: archivo de lo anterior (`anterior_a32/`), árboles de gen de *ACTL9*, *CCNB1*, *PLK1*, *PLCZ1*, *WBP2NL* y *CDK1*, concatenado y gCF/sCF (a11-a13), comprobación de la topología de T1, codeml y RELAX de esos 6 genes, a26 y tabla de antes y después | `arboles/`, `piloto_seleccion/`, `sustituciones/`, `piloto_seleccion/resultados/a32_antes_despues.csv` |
+| `a33_wbp2nl_ppxy.py` + `a33_wbp2nl_ppxy_wsl.sh` | paso 8: motivo PPxY de *WBP2NL* en los 33 taxones; *WBP2NL* de félidos, suidos y pangolines en RefSeq; miniprot de proteínas en el marco normal sobre el locus del gato y del facóquero | `auditoria/wbp2nl_ppxy/` |
+| `a34_wbp2_ppxy.py` + `a34_wbp2_ppxy_wsl.sh` | PPxY del parálogo *WBP2* en los 33 taxones (RefSeq); en *V. vicugna*, *L. guanicoe* y *L. glama*, blastn del locus de la alpaca contra su ensamblaje y miniprot de la isoforma X1 | `auditoria/wbp2_ppxy/` |
 | `a26_sustituciones_linaje.py` + `a26_asr_wsl.sh` | paso 6: sustituciones de linaje con 33 taxones, con el criterio estricto del 09 y con reconstrucción ancestral de IQ-TREE sobre T1; seguimiento de las 75 + 13 del 09; dominios de UniProt | `sustituciones/` |
 
 Matriz final: **17 380 codones** tras el filtro (`alineamientos/resumen_alineamientos.csv`).
@@ -122,7 +133,8 @@ deben en el árbol del gen.
     Son el extremo N de *ACTL7A* de *Manis*, *FBXO43* de *Myotis*, la repetición de *MARCKS* del perro, el conector
     de *PLCZ1* del perro, el C-terminal de *WBP2NL* del perro y *WEE2* de *Manis* y *Myotis*.
 - ***ATP2A2***: perro, gato, pangolín, murciélago y *Odocoileus* solo tienen SERCA2a (997 aa) en RefSeq. El filtro de
-  ocupación retira la cola de SERCA2b; quedan 997 columnas.
+  ocupación retira la cola de SERCA2b; quedan 997 columnas. **Pero las últimas columnas no son homólogas** (sección
+  18): alinean el final propio de SERCA2a (…AILE) con el de SERCA2b, y de ahí sale la señal de CmC de *ATP2A2*.
 
 ## 5. Árboles
 
@@ -139,24 +151,25 @@ deben en el árbol del gen.
 
   Fallan los nodos profundos y cortos en genes cortos (*CALM1*, *CDK1*). En algunos genes *Homo* + *Mus* no salen
   juntos (aviso de IQ-TREE «Branch separating outgroup is not found»).
-- **Concatenado** (lnL −249 299.5, `arboles/concat/`): Camelidae, hermano del resto de Artiodactyla; Suina;
-  Whippomorpha + Ruminantia; *Moschus* + Bovidae; Perissodactyla + Ferae (UFBoot 56); *Myotis* como hermano de
-  Cetartiodactyla (UFBoot 76; en una versión anterior de este texto ponía, por error, «en la base de
-  Fereuungulata»). Ver los contrastes en la sección 5b. Concordancia (`arboles/concordancia_nodos.csv`):
+- **Concatenado** (lnL −249 342.5 tras a32; −249 299.5 en la primera corrida; `arboles/concat/`): Camelidae, hermano
+  del resto de Artiodactyla; Suina; Whippomorpha + Ruminantia; *Moschus* + Bovidae; Perissodactyla + Ferae (UFBoot 54;
+  antes 56); *Myotis* como hermano de Cetartiodactyla (UFBoot 74, antes 76; en una versión anterior de este texto ponía, por error, «en la base de
+  Fereuungulata»). Ver los contrastes en la sección 5b. Concordancia (`arboles/concordancia_nodos.csv`; valores tras
+  a32, sección 16, con la misma topología; los de la primera corrida, en `arboles/anterior_a32/`):
 
 | Nodo | UFBoot | gCF | sCF |
 |---|---|---|---|
 | Camelidae | 100 | 100 | 95.1 |
 | Lamini | 100 | 95.2 | 93.4 |
-| Alpaca + *Lama* | 99 | **47.6** | 61.2 |
+| Alpaca + *Lama* | 98 | **47.6** | 60.2 |
 | Suina | 100 | 100 | 96.5 |
-| Ruminantia | 100 | 100 | 89.1 |
-| Bovidae | 100 | 85.7 | 56.3 |
-| Whippomorpha | 100 | 71.4 | 40.8 |
-| Artiofabula | 100 | 66.7 | **37.2** |
+| Ruminantia | 100 | 100 | 88.9 |
+| Bovidae | 100 | 85.7 | 56.4 |
+| Whippomorpha | 100 | 71.4 | 41.1 |
+| Artiofabula | 100 | 66.7 | **37.0** |
 | Cetartiodactyla | 100 | 85.7 | **44.2** |
-| Laurasiatheria | 100 | 85.7 | 50.6 |
-| Perissodactyla + Ferae | 56 | 19.0 | 30.8 |
+| Laurasiatheria | 100 | 85.7 | 50.4 |
+| Perissodactyla + Ferae | 54 | 19.0 | 31.0 |
 
 **Lectura**:
 - El nodo alpaca + *Lama* sigue en el ≈ 50 % del OE1.
@@ -288,13 +301,15 @@ la mejor lnL (a 0.01 o menos). En 7 CmC solo una: *ACTL7A*, *ACTL9*, *CCNB1*, *I
 *ACTL7A*, *CCNB1* y *PLK1* las demás quedan a menos de 0.5. Ninguno de los 7 es significativo, y un CmC mal optimizado
 hace la prueba conservadora (LRT subestimado). El modelo de rama de *WBP2NL* (2 réplicas, difieren en 1.6) tampoco
 está confirmado. La mejor réplica de las 4 pruebas significativas ya era la del piloto: las réplicas nuevas confirmaron
-esos óptimos, no los cambiaron.
+esos óptimos, no los cambiaron. Tras la repetición de a32 (sección 16) son 38 de 42: quedan con una sola réplica en el
+óptimo los CmC de *ACTL7A*, *ACTL9*, *ITPR3* y *MARCKS*, y las 2 réplicas del modelo de rama de *WBP2NL* coinciden.
 
 **codeml, resultados finales** (las tablas completas, en `piloto_seleccion/resultados/RESUMEN.md`):
 - *Modelo de rama*: igual que en el piloto, ningún gen con q < 0.05.
 - *Modelo C de clados frente a M2a_rel*: los mismos 4 genes con q = 0.016, ahora con el óptimo repetido en 3-5
   réplicas de CmC y 2-5 de M2a_rel (*STIM1* 4/5 y 5/5; *CDC20* 3/5 y 4/5; *WEE2* 3/5 y 3/5; *ATP2A2* 3/5 y 2/5). El de
-  *ATP2A2* sigue descansando en el 0.2 % de los sitios.
+  *ATP2A2* sigue descansando en el 0.2 % de los sitios. **Es un artefacto** (sección 18): todo su LRT sale del
+  último codón, que alinea residuos no homólogos de dos isoformas.
 
 **RELAX, resultados finales** (q de BH sobre los 21 genes):
 
@@ -527,7 +542,8 @@ sección 3. Guiones `a24_camelidos_genoma.py` (pasos `descargar`, `preparar`, `r
 - **Efecto en lo ya corrido.** Los árboles y la selección (secciones 5-6d) se hicieron con la matriz anterior y no se
   repiten.
   - *STIM1* y *WEE2* no cambian: sus 7 camélidos coinciden con el genoma.
-  - En *ATP2A2* (CmC, q = 0.016) y *PLK1*, el enmascarado no quita ninguna diferencia de aminoácido.
+  - En *ATP2A2* (CmC, q = 0.016) y *PLK1*, el enmascarado no quita ninguna diferencia de aminoácido. *PLK1* se
+    repitió en a32; *ATP2A2* no (se omitió de la lista; sección 18: esos 6 codones aportan 0.05 al LRT).
   - En *CCNB1* (sin señal) se quita una sustitución falsa en la rama terminal de *C. ferus*.
   - En *PLCZ1* (sin señal), las dos V nuevas son las de los demás camélidos.
 - **OE1 (no se toca; queda para que el usuario decida).** El OE1 tiene los mismos defectos: la Val360 ausente en
@@ -597,12 +613,13 @@ Se adaptó `../scripts/09_sustituciones_linaje.py`, que no se modificó. Unos 2 
    - Se anota si el estado derivado está fijado en el linaje y qué taxones de fuera lo comparten (homoplasia).
    - Este criterio no pierde un cambio porque un grupo externo tenga otro residuo, ni porque un taxón tenga un hueco.
 
-**Resultado** (columnas filtradas: 17 380 por linaje):
+**Resultado** (columnas filtradas: 17 380 por linaje). Cifras tras a32 (sección 16), que solo cambió *ACTL9*: el
+caballo B1 sustituye al rinoceronte; entre paréntesis, las de la primera corrida.
 
 | Linaje | Estricto | ASR firme | Firme, fijado y exclusivo (ningún otro taxón tiene el residuo) | De ellos, radicales (BLOSUM62 < 0) |
 |---|---|---|---|---|
-| Camelidae | 32 | 239 | **112** | 43 |
-| Lamini | 4 | 49 | **21** | 7 |
+| Camelidae | 32 | 238 (239) | **111** (112) | 43 |
+| Lamini | 4 | 49 | **19** (21) | 6 (7) |
 | Bovidae | 3 | 27 | 11 | |
 | Bovini | 4 | 32 | 17 | |
 
@@ -610,19 +627,20 @@ Se adaptó `../scripts/09_sustituciones_linaje.py`, que no se modificó. Unos 2 
 
 | Linaje del 09 | Siguen estrictas | Solo ASR, exclusivas | Solo ASR, con homoplasia | Ya no son de linaje |
 |---|---|---|---|---|
-| Camelidae (75) | 32 | 17 | 25 | 1 (*PLCZ1* 367 K>R: R en 4 grupos externos) |
+| Camelidae (75) | 32 | 17 (1 con PP < 0.9 tras a32) | 25 | 1 (*PLCZ1* 367 K>R: R en 4 grupos externos) |
 | Lamini (13) | 4 | 5 (1 con PP < 0.9) | 4 | 0 |
 | Bovidae (88) | 3 | 1 | 2 | **82** |
 | Bovini (14) | 4 | 3 | 4 | 3 |
 
-- **Las 75 de Camelidae resisten la polarización.** 74 siguen siendo cambios en la troncal de los camélidos con
-  PP ≥ 0.9. De ellas, 49 tienen un estado derivado que ningún otro de los 33 taxones tiene. En las 25 restantes, el
-  residuo derivado aparece en 1-4 grupos externos, sobre todo *Myotis*, *Manis*, *Felis* y *Ceratotherium*: son
+- **Las 75 de Camelidae resisten la polarización.** 73 siguen siendo cambios en la troncal de los camélidos con
+  PP ≥ 0.9 (74 antes de a32: en *ACTL9* 384 T>S la PP del nodo padre baja a 0.88). De ellas, 48 (antes 49) tienen
+  un estado derivado que ningún otro de los 33 taxones tiene. En las 25 restantes, el residuo derivado aparece en
+  1-4 grupos externos, sobre todo *Myotis*, *Manis*, *Felis*, *Canis* y los perisodáctilos: son
   convergencias, no cambios exclusivos del linaje.
 - **El criterio estricto pierde muchos cambios reales.** Con 33 taxones solo quedan 32, porque basta un grupo externo
-  con otro residuo o un hueco. La reconstrucción ancestral da 112 cambios fijados y exclusivos en la troncal de
-  Camelidae. Por genes: *FBXO43* 26, *PLCZ1* 12, *WBP2NL* 11, *ITPR2* 10, *ACTL7A*, *MARCKS* y *WEE2* 7 cada uno,
-  *ACTL9* 6.
+  con otro residuo o un hueco. La reconstrucción ancestral da 111 cambios fijados y exclusivos en la troncal de
+  Camelidae (112 antes de a32). Por genes: *FBXO43* 26, *PLCZ1* 12, *WBP2NL* 11, *ITPR2* 10, *ACTL7A*, *MARCKS* y
+  *WEE2* 7 cada uno, *ACTL9* 5.
 - **Bovidae: con 23 taxones eran sobre todo cambios de Pecora.** De las 88, 82 dejan de ser de Bovidae. En 52, el
   residuo «derivado» lo tienen también los cuatro pécoros no bóvidos (*Cervus*, *Odocoileus*, *Giraffa* y *Moschus*),
   que la matriz de 23 no tenía. Es el efecto de muestrear los grupos externos cercanos.
@@ -683,6 +701,345 @@ copia que se usó como modelo, es la única degradada.
     variantes registradas en ellas, lo que indica que las lecturas cortas no se asignan bien a cada copia.
   - Con qué copia ocupar el hueco de la matriz. Todas las copias B son co-ortólogas del *ACTL9* de los demás
     mamíferos, así que es una decisión de diseño.
+  - La expresión se comprobó después (sección 11).
+
+## 11. Expresión de las copias de *ACTL9* en testículo (13 de diciembre de 2026)
+
+Guiones `a28_actl9_rnaseq_wsl.sh` (descarga con sra-tools 3.4.1, entorno `sra`; bwa mem 0.7.19; samtools 1.25) y
+`a28_actl9_rnaseq.py`. Salidas en `huecos/rnaseq/`; los BAM, que solo guardan las lecturas mapeadas, quedan fuera de
+git.
+- **Muestras:** testículo adulto de tres caballos:
+  - SRR29640975 y SRR29640978 (PRJNA1129498, «Adult testis 4» y «Adult testis 13»);
+  - SRR25740279 (PRJNA1005486, poni Debao).
+  Son 88-114 millones de lecturas cada una. Se mapearon contra la región de 500 kb del caballo T2T que contiene
+  las tres copias.
+- **Lectura única:** solape de al menos 80 nt con el gen, NM ≤ 4 y AS − XS ≥ 4, es decir, al menos un desajuste
+  mejor que en cualquier otro sitio. Las copias B difieren en 23 de 1251 nt; la A se distingue con facilidad.
+- **Recuento** (lecturas únicas por millón; `recuento_copias.csv`):
+
+  | Muestra | B1 LOC100064420 | B2 LOC111774307 | A LOC100064595 (degradada) |
+  |---|---|---|---|
+  | Adult testis 4 | 10.7 | 3.8 | 15.0 |
+  | Adult testis 13 | 13.5 | 0.9 (16 % del gen cubierto) | 28.8 |
+  | Poni Debao | 35.6 | 37.5 | 37.7 |
+
+  - Las tres copias se transcriben en testículo.
+  - B1 se expresa en los tres caballos, con lecturas únicas sobre el 98-100 % del gen.
+  - B2 se expresa en dos caballos. En «Adult testis 13» casi no tiene lecturas únicas: puede ser una variante de
+    número de copias o una expresión muy baja; no se comprobó.
+- **La copia A se transcribe, pero el transcrito está roto** (`orf_por_muestra.csv`):
+  - En ningún caballo hay indels frente al T2T en ninguna copia (ningún sitio con indels en ≥ 20 % de las lecturas).
+  - Con los alelos mayoritarios de cada caballo aplicados, el ORF más largo de A es de 137-172 aa en los tres. Los
+    cambios de marco del genoma están en el ARN.
+  - Las copias B dan 416 aa en los tres caballos.
+- **Conclusión:**
+  - El caballo usa las copias B, intactas y expresadas; B1 en todos los individuos.
+  - La copia A es un pseudogén transcrito, algo frecuente en genes duplicados de testículo. Sus lesiones quedan
+    confirmadas en tres caballos más, que es lo que habría aportado un llamado de variantes.
+- **Límites:**
+  - El ARN no demuestra que haya proteína.
+  - Tres individuos de dos proyectos.
+  - El recuento es de lecturas, sin normalizar por longitud ni por profundidad efectiva; no es una medida de
+    expresión diferencial.
+
+## 12. Revisión de copias en los 21 genes × 33 taxones (13 de diciembre de 2026)
+
+Motivo: el error de *ACTL9* en el caballo (secciones 8 y 10), donde la matriz tenía la copia degradada de un gen con
+varias copias. Guiones a29; salidas en `auditoria/`.
+- **Búsqueda** (`a29_auditoria_copias.py`):
+  - Para cada gen, todos los genes de NCBI con su nombre oficial o el de UniProt (copias, LOC y pseudogenes) en las
+    30 especies anotadas.
+  - Sus proteínas se añadieron al alineamiento con MAFFT `--add --keeplength`.
+  - Por copia se calcularon la identidad con la secuencia de la matriz y la identidad media y máxima con los demás
+    taxones (`auditoria_copias.csv`).
+  - La mayoría de los genes tienen una sola copia por especie. Hay varias en *ACTL9*, *CALM1*, *CCNB1*, *CDC20*,
+    *CDK1*, *ACTL7A* y *WEE2*.
+- **Casos con varias copias** (`a29_cds_copias.py`, `cds_copias.txt`), comparados a nivel de CDS y número de exones,
+  porque varias copias pueden dar la misma proteína y codeml trabaja con codones:
+  - En todos menos *ACTL9*, la matriz lleva el gen original con varios exones. Las demás copias son retrocopias de
+    un exón o parálogos con menos identidad.
+  - *CALM1*: los 9 taxones comprobados son idénticos a su gen *CALM1*, no a *CALM2* ni *CALM3* (las tres dan la
+    misma proteína). La distancia de 0.96 entre *Bos taurus*/*B. indicus* y yak/bisontes está en los genomas.
+  - *CCNB1* de oveja: el modelo de la matriz (`XP_027835835.1`, 9 exones) y el actual de RefSeq (`XP_060256319.1`,
+    8 exones) encadenan los dos sin diferencias sobre el locus. La estructura de 9 exones es la de los demás
+    rumiantes, así que se mantiene.
+- **Taxones sin anotación** (vicuña, guanaco, llama y bisonte europeo): identidad de nucleótidos ≥ 0.995 con su
+  pariente en los 21 genes. No hay indicios de copia equivocada.
+- ***ACTL9* del rinoceronte: no hay ninguna copia intacta** (`a29_rinoceronte.py` + `_wsl.sh`,
+  `actl9_perisodactilos/copias_rinoceronte.csv`).
+  - RefSeq anota 4 copias, todas modelos «corrected» (LOW QUALITY PROTEIN). El ensamblaje RefSeq (GCF_057802395.1)
+    es solo de Oxford Nanopore.
+  - En un ensamblaje independiente PacBio HiFi + Illumina (GCA_023653735.1, otro individuo; en `genomas/`) hay
+    unas 39 copias de *ACTL9*, casi todas en andamios no asignados.
+  - Las dos mejores están en el cromosoma 39. La de la matriz tiene 1 nt de más hacia el codón 37 (los codones
+    37-39 que a05 enmascaró) y también pierde su parada final. LOC147912160 tiene 2 nt de más hacia el codón 102.
+    (Aquí se decía «pierde»; a30 corrigió el sentido de la lesión, sección 13.)
+  - Las mismas lesiones aparecen en los dos ensamblajes; las demás copias tienen 3-5 cambios de marco.
+  - Identidad con *ACTL9* B1 del caballo: 0.86. El rinoceronte, como el caballo, amplificó *ACTL9*, pero no
+    conserva ninguna copia con un marco de lectura completo.
+- **Laguna detectada:** las secuencias del OE1 de *Homo*, *Mus*, *Capra*, *Ovis* y *Tursiops*, y las de los
+  5 bóvidos de la ampliación previa, no se contrastaron con su genoma actual. Solo se hizo con *Sus*, *Bos taurus*,
+  los camélidos y los 14 taxones nuevos. Cerrada con a31 (sección 15).
+
+## 13. *ACTL9* del rinoceronte: literatura y rinoceronte negro (13 de diciembre de 2026)
+
+Petición del usuario: consultar la literatura antes de decidir si se saca el rinoceronte de *ACTL9*. Guion a30; salidas
+en `auditoria/actl9_perisodactilos/rinoceronte_negro/`.
+- **Literatura** (PubMed, Scholar Gateway, Consensus y OpenAlex; los mismos temas que la sección 10 para équidos):
+  - Nada publicado sobre *ACTL9* en rinocerontes ni en perisodáctilos, ni sobre su amplificación o pérdida.
+  - Lo publicado sobre *ACTL9* es de humano y ratón: las variantes homocigotas causan fallo total de fecundación
+    incluso con ICSI, porque PLCζ no se sitúa en la teca perinuclear (Dai et al. 2021,
+    [10.1016/j.ajhg.2021.02.004](https://doi.org/10.1016/j.ajhg.2021.02.004)). ACTL9 forma un complejo de Arp
+    testiculares con ACTRT2, ACTRT3, ACTL7A y ACTL7B que estabiliza PLCζ a través de CAPZA3 (Ruan et al. 2026,
+    [10.1073/pnas.2608548123](https://doi.org/10.1073/pnas.2608548123)).
+  - Genomas del rinoceronte blanco: Wang et al. 2025 (norte, [10.1073/pnas.2401207122](https://doi.org/10.1073/pnas.2401207122)),
+    Zhou et al. 2026 (sur, Nanopore + Hi-C, 100.68 Mb de duplicaciones segmentarias,
+    [10.3390/biology15120924](https://doi.org/10.3390/biology15120924)) y Ruggeri et al. 2026 (reanotación,
+    [10.1371/journal.pone.0340594](https://doi.org/10.1371/journal.pone.0340594)). Ninguno trata *ACTL9*.
+  - Carga genética (Wilder et al. 2024, [10.1111/eva.13683](https://doi.org/10.1111/eva.13683)): hicieron RNA-seq de
+    testículo de un macho del norte para anotar, pero el artículo no da la accesión. En SRA no hay RNA-seq de
+    testículo de ningún rinoceronte: solo células madre, PGCLC, células de la granulosa y sangre.
+  - **Dato funcional indirecto** (Hildebrandt et al. 2018, [10.1038/s41467-018-04959-2](https://doi.org/10.1038/s41467-018-04959-2)):
+    con ICSI, el esperma congelado de un macho del sur activó ovocitos de rinoceronte **sin activación artificial**
+    (19 inyectados, 6 divididos, 3 blastocistos). Solo el esperma del norte, de mala calidad, necesitó pulsos
+    eléctricos. Con *ACTL9* nulo, en humanos la ICSI fracasa del todo, así que en el rinoceronte la falta de una
+    copia intacta no impide la activación del ovocito: hay compensación o alguna copia aporta función. Son pocos
+    ovocitos y es un dato indirecto.
+- **Rinoceronte negro** (*Diceros bicornis minor*, GCF_020826845.1, VGP: PacBio HiFi + Bionano + Hi-C):
+  - RefSeq anota 29 genes *ACTL9*: 27 pseudogenes y 2 codificantes, los dos LOW QUALITY PROTEIN con indels
+    corregidos (`modelos_refseq.csv`). Las 4 copias del blanco también lo son.
+  - Cambios de marco frente a B1 del caballo (`cambios_de_marco.csv`; «+n nt» son bases que sobran en el genoma):
+
+    | Copia | Blanco (Nanopore y HiFi) | Negro (HiFi) |
+    |---|---|---|
+    | Matriz (`ACTL9`) y su probable ortóloga (`ACTL9`, GeneID 131403613) | +1 nt tras el residuo 36 | +1 nt tras el residuo 36, más otros dos |
+    | LOC147912160 y LOC131394634 | +2 nt tras el residuo 101 | +1 nt tras el residuo 368 |
+
+  - **La lesión de la copia de la matriz es compartida.** El blanco y el negro tienen en el mismo sitio un tramo de
+    16 nt (`GAC CCC CGC CCC CAG` frente a `GAC ACC AGC CCC CAG`), 4 nt más largo que el de la copia sin lesión
+    (`GAC CCC CCT AGC`). Que tres ensamblajes, dos tecnologías y dos especies den la misma longitud hace muy
+    improbable un error de homopolímero. La lesión es anterior a la separación de *Ceratotherium* y *Diceros*.
+  - El otro par tiene lesiones distintas en cada especie, así que se degradó por separado. La copia del negro solo
+    altera los últimos 48 residuos (una G de más en `GGG`), pero esa especie no está en la matriz.
+- **TOGA y búsqueda ampliada de copias** (a30b, a petición del usuario; `toga/lesion.csv`, `toga/tramo_res25_45.txt`):
+  - TOGA (referencia hg38) tiene 6 ensamblajes de rinoceronte (blanco del norte ×2, blanco del sur, negro ×2,
+    Sumatra e indio) y 4 de tapir. Solo da *ACTL9* como «intacto» en el negro del VGP (HLdicBicMin2, 2 de 32
+    proyecciones) y en el de Sumatra (HLdicSum1, 2 de 14), siempre como ortólogo 1:muchos.
+  - **Esas 4 proyecciones «intactas» tienen cambios de marco.** TOGA los enmascara: ignora el 10 % inicial y el final
+    del CDS y los pares de cambios de marco que se compensan.
+    - Negro 3701 (pseudogén LOC131403143 en RefSeq): +1 nt en el codón 19 y la lesión compartida (+4 en el codón 37
+      de TOGA), los dos en el 10 % inicial.
+    - Negro 6404 (pseudogén LOC131401874): −1 en el codón 72 y +4 en el 106; entre ambos, 34 codones fuera de marco.
+    - Sumatra 14879: +1 en el codón 30 y −1 en el 82. Sumatra 5688: 5 cambios de marco y una parada.
+  - Las 2 copias codificantes de RefSeq del negro salen en TOGA como «pérdida incierta» (LOC131394634 = 1202) y
+    entre las 13 ortólogas (ACTL9_131403613 = 96, que lleva la lesión compartida).
+  - **Sobre la secuencia de las 49 proyecciones con locus, ninguna copia de rinoceronte tiene el marco completo.**
+    Las tres que alinean sin cambios de marco son parciales: el ensamblaje tiene un hueco de N (negro HLdicBic1,
+    residuos 1-238; blanco cerSim1, residuos 1-79) o el alineamiento es de 50-55 residuos.
+  - **El tapir conserva una sola copia intacta**: *Tapirus indicus* (HLtapInd1, ortóloga 1:1, sin mutaciones, B1
+    entera) y *T. terrestris* (HLtapTer1, con el marco completo aunque TOGA la clasifica como proyección paráloga).
+    La amplificación y la degradación son propias de los rinocerontes (en *Equus* hubo otra amplificación, con copias
+    intactas).
+  - **Reparto de la lesión del residuo 36** (`tramo_res25_45.txt`): el tramo de 4 nt de más está en la copia de la
+    matriz y en 3 copias del negro (96 = ACTL9_131403613 de RefSeq, 3701 y 3675). No aparece en las 12 copias de Sumatra, que
+    tienen otras lesiones, muchas compartidas entre ellas (−1 nt hacia los codones 69, 82 y 361).
+  - Así que *ACTL9* intacto falta tanto en Dicerotini (*Ceratotherium*, *Diceros*) como en Rhinocerotini
+    (*Dicerorhinus*), con lesiones distintas en cada linaje. El rinoceronte indio no se puede valorar (TOGA: faltante,
+    ensamblaje de DNA Zoo).
+  - Límites: el ensamblaje de Sumatra es de lecturas cortas. LOC131394634 del negro (+1 nt tras el residuo 368, una
+    G de más en `GGG`) es la copia menos dañada de todos los rinocerontes, y su lesión solo se ve en un ensamblaje
+    (en HLdicBic1 un hueco corta esa copia en el residuo 238). Confirmarla pediría lecturas de otro individuo; no
+    afecta a la matriz, que lleva el rinoceronte blanco.
+- **Conclusión:** la secuencia de *ACTL9* del rinoceronte en la matriz es la de un pseudogén de los rinocerontes
+  africanos, no un error de ensamblaje. Ningún rinoceronte con datos conserva una copia con el marco completo. Si se mantiene, su rama mezcla deriva sin restricción con selección.
+  **Recomendación: sacarla (hueco en *ACTL9*)**, igual que en la sección 12. Decide el usuario.
+
+## 14. *ACTL9*: caballo B1 dentro, rinoceronte fuera (13 de diciembre de 2026)
+
+Decisión del usuario tras las secciones 10-13. Guion a30c (`a30c_actl9_instalar.py`).
+- **Caballo:** copia B1, LOC100064420 (`XM_014741620.3` / `XP_014597106.3`, 416 aa).
+  - El CDS (1251 nt con la parada) se encadena sin diferencias y en una pieza sobre NC_091690.1 (TB-T2T) desde
+    54,995,657, el mismo inicio que dio a27. Su traducción es idéntica a la proteína de RefSeq.
+  - CDS, proteína y locus en `huecos/actl9_B1/`.
+- **Rinoceronte:** fuera de *ACTL9*, con procedencia «AUSENTE» y el motivo (secciones 12 y 13).
+- *ACTL9* sigue con 32 taxones. Se realineó con a09; `a09_mafft_wsl.sh` solo rehace los alineamientos que faltan,
+  así que solo se borró el de *ACTL9*.
+  - Columnas: 508 → 455 (desaparece la cola de 53 residuos del rinoceronte, que había perdido su parada). Columnas
+    filtradas: 415, igual que antes. La matriz sigue en **17 380 codones**.
+  - El barrido de a09 no marca ningún tramo de *ACTL9*.
+  - Se repitieron a10 y `marco_gato` de a25.
+  - Los otros 20 genes, `tramos_marco.csv` y `tramos_aberrantes.csv` salen idénticos (md5 frente a una copia previa).
+  - Identidad del caballo B1 con los demás en el alineamiento filtrado: 0.75 (pangolín) a 0.84 (cerdo).
+- Árbol de gen, concatenado, selección y a26 con el *ACTL9* nuevo: repetidos en a32 (sección 16).
+
+## 15. Contraste con su genoma de los 10 taxones restantes (13 de diciembre de 2026)
+
+Cierra la laguna de la sección 12. Guion a31 (`a31_genoma_restantes.py`); salidas en `locus_restantes/`
+(`contraste_restantes.csv`, `diferencias_restantes.csv`) y `seleccion/correcciones_restantes.csv`.
+- **Qué se contrasta:** las 210 secuencias de la matriz (21 genes × 10 taxones), con el criterio de a05 y a24
+  (encadenado exacto del CDS; coincide si no queda ninguna diferencia).
+  - 168 modelos RefSeq: *Homo*, *Mus*, *Capra*, *Ovis* y *Tursiops* (accesiones de `tablas/OE1_procedencia_294.csv`
+    del OE1, solo lectura) y *Bos indicus*, *B. grunniens* y *Bubalus* (`seleccion/seleccion_isoformas.csv` de la
+    ampliación previa; *WBP2NL* del yak, `XP_086260487.1`, el instalado por a25).
+  - Cada CDS se encadena sobre el locus de su gen (FASTA_GENE de NCBI Datasets, 168 GeneID); si el gen tiene varios
+    loci, se toma el de menos diferencias. La proteína de la matriz se compara además con la vigente en RefSeq.
+  - 42 reconstrucciones de miniprot de los dos bisontes: el CDS se encadena sobre la región de su alineamiento
+    (±5 kb), leída del ensamblaje local (`../genomas/`) con su `.fai`.
+- **Resultado: 208 de 210 coinciden base a base.** Las 42 de los bisontes, todas.
+- **Difieren 2:**
+  - ***FBXO43* de *Capra*** (`XP_017913572.1`, LOW QUALITY PROTEIN, «frameshifts :: corrected 1 indel»; anotación
+    de 2016 sobre ARS1, la única del gen). El genoma tiene una T de más antes del donante del exón 4 (TACTGAT|GTAAG
+    frente a ACTGAT del CDS): RefSeq quitó la base para conservar el marco. Se enmascaran los codones 198-201 (el sitio
+    y sus vecinos), como en *Camelus ferus* (sección 7). Esas columnas tienen una ocupación de 9 de 33 y el filtro ya
+    las excluía: **los filtrados de *FBXO43* no cambian**.
+  - ***CDK1* de *Ovis*** (`NP_001135980.1`, del cDNA FJ422554.1). Dos bases sinónimas distintas del genoma (C385T en
+    el codón 129, A477G en el 159). Se instalan las del genoma, como en *Bos* y *Sus* (sección 3): la proteína no
+    cambia y el CDS corregido se encadena sin diferencias. **Cambian 2 bases del filtrado de codones de *CDK1***.
+- Las correcciones se parchean en `final/`, `alineamientos/in/`, `prot.aln` y los filtrados sin realinear; a31
+  comprueba que el hilado y el filtro de a09 reproducen los filtrados. Frente a una copia previa solo cambian las
+  filas de esos dos taxones.
+- Otras observaciones, sin cambios:
+  - *ATP2A2* de *Capra*: la matriz tiene 1042 aa y la RefSeq vigente 997. Es el exón restituido en el OE1 («RefSeq +
+    exón restituido»), y el CDS completo se encadena sin diferencias.
+  - *WBP2NL* del yak: la matriz son los primeros 313 aa de los 322 del modelo, el corte de a25 (sección 8).
+- La selección de *CDK1* (2 cambios sinónimos en el filtrado) se repitió en a32 (sección 16).
+
+## 16. Repetición de árboles, selección y sustituciones de linaje (13 de diciembre de 2026)
+
+Con visto bueno del usuario tras a31. Guiones `a32_repeticiones.py` (pasos `archivar`, `comparar`, `preparar` y
+`diferencias`) y `a32_repeticiones_wsl.sh`. Lo anterior queda en `arboles/anterior_a32/`,
+`piloto_seleccion/anterior_a32/` y `sustituciones/anterior_a32/`; la comparación completa, en
+`piloto_seleccion/resultados/a32_antes_despues.csv`.
+- **Genes repetidos:** *ACTL9* (a30c: caballo B1 dentro, rinoceronte fuera), *CCNB1*, *PLK1*, *PLCZ1* y *WBP2NL* (a24 y
+  a25; *WBP2NL* ahora con el yak) y *CDK1* (a31). *FBXO43* no cambia en los filtrados y no se repite.
+- **Árboles** (a11-a13; 1 min). Los 6 árboles de gen, el concatenado y gCF/sCF.
+  - El concatenado nuevo tiene **la misma topología que T1** (RF = 0, paso `comparar`): codeml y RELAX siguen con el
+    mismo árbol fijo.
+  - Soportes: Perissodactyla + Ferae UFBoot 56 → 54, *Myotis* + Cetartiodactyla 76 → 74, alpaca + *Lama* 99 → 98.
+    sCF cambia menos de 1 punto. gCF de Carnivora 90.5 → 95.2: el árbol de *ACTL9* une ahora perro y gato. Tabla
+    actualizada en la sección 5.
+  - Los contrastes de la sección 5b (ASTRAL, pruebas AU) son de los árboles de gen anteriores y no se repitieron.
+- **codeml y RELAX** (`a17_piloto_wsl.sh` con `FASE=a32`; 19:16-21:59, 2 h 43 min). 84 análisis de codeml (14 por gen:
+  M0, ramas_T1 ×2, CmC ×5, M2a_rel ×5, ramas_T4), con 8 procesos, y RELAX de los 6 genes, 4 trabajos de 4 hilos. Todo
+  terminó bien. a18 rehízo el resumen de los 21 genes y los q de BH.
+- **Las conclusiones no cambian.**
+  - Las 4 pruebas CmC significativas (*STIM1*, *CDC20*, *WEE2*, *ATP2A2*; q = 0.016) y los RELAX de *WEE2*
+    (k = 3.12, q = 0.0003) y *STIM1* (k = 0.45, q = 0.003) son idénticos: esos genes no se repitieron y sus p siguen
+    siendo los más bajos.
+  - Ningún gen repetido pasa q < 0.05. *WBP2NL* sigue siendo el siguiente en CmC (p = 0.025, q = 0.080).
+  - En los 6 genes, los cambios en ω son pequeños salvo en dos CmC que ahora encuentran otro óptimo:
+    - *CCNB1*: la clase divergente pasa del 58 % al 20 % de los sitios (ω2 0.29 / 0.64 / 0.77 en fondo / Camelidae /
+      Bovidae); p = 0.17.
+    - *CDK1*: la clase divergente pasa del 94 % al 5 % (ω2 0.38 en el fondo, ≈ 0 en camélidos y bóvidos); p = 0.40.
+  - RELAX de los 6: k entre 0.26 (*WBP2NL*, p = 0.076) y 1.46 (*PLCZ1*). Los 17 genes que no están en la tabla de
+    la sección 6b siguen con q ≥ 0.25 (el más bajo, *PLK1* y *WBP2NL*, 0.27).
+  - Convergencia de codeml: los CmC con una sola réplica en el óptimo pasan de 7 a 4 (*ACTL7A*, *ACTL9*, *ITPR3* y
+    *MARCKS*; en *ACTL9*, la siguiente queda a 1.4 unidades). Ninguno es significativo.
+- **Sustituciones de linaje** (a26 sobre el concatenado nuevo). Solo cambia *ACTL9*; los otros 20 genes salen
+  idénticos, probabilidades posteriores incluidas.
+  - Troncal de Camelidae: 112 → **111** cambios firmes, fijados y exclusivos. En *ACTL9* 384 T>S la PP del nodo padre
+    baja de 0.965 a 0.879.
+  - Lamini: 21 → **19**. Dos residuos de *ACTL9* (columnas 38 y 103) aparecen ahora también en el caballo.
+  - Cifras actualizadas en la sección 9.
+
+## 17. Paso 8: el motivo PPxY de *WBP2NL* en los 33 taxones (13 de diciembre de 2026)
+
+Guiones `a33_wbp2nl_ppxy.py` (pasos `descargar` y `leer`) y `a33_wbp2nl_ppxy_wsl.sh` (miniprot 0.18). Salidas en
+`auditoria/wbp2nl_ppxy/`: `ppxy_33.csv`, `parientes.csv` (56 proteínas de félidos, suidos y pangolines en RefSeq),
+`miniprot.csv` y `marco_normal_genoma.faa`. Criterio del OE1 (`scripts/fig_P1_tesis.py`, solo lectura): patrón
+`PP.Y` sobre la proteína completa.
+
+**Recuento** (copias de PPxY en la proteína de la matriz):
+
+| Grupo | Copias | ¿PPxY en la primera repetición? |
+|---|---|---|
+| Camelidae (7) | **0** | no: GPPP**AG**YG en *Camelus*, GPPP**TA**YG en Lamini |
+| Bovidae (8), Cervidae (2), *Giraffa*, *Moschus*, cetáceos (3), hipopótamo | 2 | sí (GPPPPGY, residuo 183 de *Bos*) |
+| *Sus scrofa* | 6 | no (GPLPVGY) |
+| *Phacochoerus* | 0 en el modelo; **5** en el genoma | no |
+| *Homo* 1, *Mus* 6, *Equus* 1, *Ceratotherium* 1, *Canis* 1, *Myotis* 6 | 1-6 | no |
+| *Felis catus* | 0 en el modelo; **2** en el genoma | no |
+| *Manis javanica* | **0** (y *M. pentadactyla*, 0) | no |
+
+- **Los camélidos son el único linaje de Cetartiodactyla sin PPxY**, como en el OE1, ahora con grupos externos:
+  Suina tiene 5-6 copias y Cetruminantia 2. Fuera de Cetartiodactyla solo los pangolines carecen del motivo (las dos
+  especies de RefSeq). Es una pérdida en la troncal de Camelidae y otra independiente en Pholidota.
+- **El PPxY de la primera repetición (PPGY 183 de *Bos*) no es el ancestral**: solo lo tiene Cetruminantia. Los
+  camélidos tienen ahí GPPPAGY, como el caballo; lo derivado es el PPPPGY de los cetruminantes. La comparación del OE1
+  (camélidos frente a 7 cetartiodáctilos con el motivo) la leía como pérdida camélida en esa posición.
+- **Gato y facóquero: su genoma codifica el marco normal.** Sus modelos de RefSeq leen la repetición C-terminal en otro
+  marco (a10, sección 4), pero no por un error de ensamblaje:
+  - Sobre el locus del gato (±10 kb), las isoformas en marco normal del tigre y del puma se alinean completas con
+    miniprot, sin cambios de marco ni paradas (identidad 0.987 y 0.975); la traducción tiene 2 PPxY. Los félidos
+    tienen en RefSeq las dos isoformas: 7 especies (puma, jaguarundí, leopardo, pantera nebulosa, guepardo,
+    *Leopardus*, gato) tienen la del marco desplazado, y 34 modelos de *Panthera*, *Prionailurus*, *Herpailurus*,
+    puma y lince la del marco normal, con 2 PPxY. En el gato, RefSeq solo anotó la desplazada.
+  - Sobre el locus del facóquero, la proteína de *Sus* se alinea completa, sin cambios de marco (identidad 0.931); la
+    traducción tiene 5 PPxY.
+  - Los dos modelos usan otro sitio de empalme antes de la repetición. **Decisión del usuario:** se deja la región
+    enmascarada en el filtrado (como estaba); las traducciones del genoma solo se usan para el recuento.
+- **Lectura funcional, con prudencia.** La ausencia del motivo no dice por sí sola qué cambió en la función: en el
+  ratón, el knockout de *Wbp2nl* es fértil (Satouh et al. 2015, doi:10.1095/biolreprod.115.131441), y su parálogo
+  WBP2, con PPxY, se localiza igual y activa ovocitos (Hamilton et al. 2018, doi:10.1093/biolre/ioy156). Falta ver
+  si los camélidos conservan el PPxY en WBP2 u otro parálogo: lo conservan (sección 19).
+- **Cautela** (la del OE1): es una región repetitiva de baja complejidad, donde fallan ensamblajes y anotaciones. La
+  sostiene que los 7 camélidos coinciden con su genoma (a24) y que el patrón es coherente entre familias.
+
+## 18. Revisión por sitio de *CDC20* y *ATP2A2* (13 de diciembre de 2026)
+
+`a20_sitios.py` acepta ahora los genes como argumentos y lee los codones de la entrada de codeml
+(`entradas/<GEN>.phy`), avisando si la matriz cambió después. *STIM1* y *WEE2* dan los mismos CSV. Salida:
+`piloto_seleccion/resultados/sitios/SITIOS_CDC20_ATP2A2.md` y un CSV por gen.
+- ***CDC20* (CmC q = 0.016): la señal es difusa y se sostiene.**
+  - 74 sitios aportan más de 0.1 al LRT (12.56); el primero, 0.76. Sin los dos primeros, 11.25 (p ≈ 0.004).
+  - La clase divergente tiene ω ≈ 0.0001 en Bovidae frente a 0.16-0.17 en camélidos y en el fondo: **restricción
+    más fuerte en Bovidae**, no un cambio en camélidos. Dentro de Bovidae hay 0.2 diferencias de aminoácido por par.
+  - RELAX (k = 0.26, q = 0.22) se apoya en 4 sitios, todos con cambios de los camélidos: 487 N (S en todos los
+    demás; *Lama guanicoe* S), 233 S (A), 409 S (P) y 39 V en *Camelus* (A).
+  - Ninguna marca de calidad en los sitios principales.
+- ***ATP2A2* (CmC q = 0.016): la señal es un artefacto de isoformas.**
+  - La matriz mezcla SERCA2b (1042 aa; 25 taxones) y SERCA2a (997 aa; 7: *Bos indicus*, *Bubalus*, *Odocoileus*,
+    perro, gato, pangolín y *Myotis*). Comparten los residuos 1-993 (…VARNYLEP); después cada isoforma tiene su exón.
+  - Las columnas 996-997 del filtrado alinean el final de SERCA2a (LE) con residuos de SERCA2b (MP): no son homólogas.
+  - **El codón 997 aporta 11.66 de un LRT de 11.59**; ningún otro pasa de 0.1. Sin él, el LRT es −0.17. En esa
+    columna, 2 bóvidos (los de SERCA2a) tienen E y 6 P, y el modelo lo explica con ω muy alto en Bovidae.
+  - Además, la corrida de *ATP2A2* es anterior a a24, que enmascaró 6 codones de *C. ferus* (630-632, 742-744); se
+    omitió de la lista de repeticiones (a32). Esos codones aportan 0.05 al LRT.
+  - **Decisión del usuario:** no se corrige la matriz ni se repite; *ATP2A2* queda como falso positivo documentado.
+    Una corrección sería enmascarar los residuos 994-997 de SERCA2a en esos 7 taxones (el filtro quitaría esas
+    columnas) y repetir *ATP2A2* (unas 2-2.5 h).
+- **Comprobación del mismo problema en los demás genes:** las longitudes de *STIM1*, *CDC20* y *CDK1* son homogéneas;
+  en *WEE2* solo *Odocoileus* es más corto (modelo parcial: huecos, no residuos de otra isoforma). Los demás genes con
+  longitudes variables tienen las colas fuera del filtro de ocupación.
+
+## 19. PPxY del parálogo *WBP2* (13 de diciembre de 2026)
+
+Pregunta (a partir de Hamilton et al. 2018): sin PPxY en WBP2NL, ¿conservan los camélidos el motivo en WBP2?
+Guiones `a34_wbp2_ppxy.py` (pasos `descargar`, `locus`, `regiones`, `leer`) y `a34_wbp2_ppxy_wsl.sh` (blastn 2.16.0 y
+miniprot 0.18). Salidas en `auditoria/wbp2_ppxy/`: `wbp2_refseq.faa` y `busquedas.csv` (RefSeq), `wbp2_isoformas.csv`,
+`wbp2_33.csv` y `lamini.csv`, más `lamini/` (locus de la alpaca, blastn, regiones y GFF de miniprot). Mismo criterio
+que a33 (patrón `PP.Y` sobre la proteína completa).
+- **RefSeq** (`WBP2[gene]` por especie; se descartan las cabeceras de WBP2NL): 29 de los 33 taxones tienen *WBP2*
+  anotado, con 2-12 isoformas. **Los 29 tienen una isoforma con los mismos motivos** (la de 261 aa o una más larga
+  con otro extremo N): PPGY (167), PPPY (197) y PPPPPYY (249-250). Este último da dos coincidencias solapadas del
+  patrón, así que son 3 motivos y 4 coincidencias. Las isoformas cortas (216-239 aa) pierden el primero. Otras
+  isoformas tienen otro extremo C: la 3 del ratón (225 aa, sin ninguno) y la X1 y X2 del ciervo rojo (311 y 266 aa,
+  1-2); el ciervo rojo tiene también la de 261 aa con los 3.
+- **Camélidos**: *C. ferus*, *C. dromedarius*, *C. bactrianus* y *V. pacos* (RefSeq) tienen los 3 motivos.
+- **Lamini sin anotación** (vicuña, guanaco, llama). blastn (megablast) del locus de *WBP2* de la alpaca (NC_133002.1,
+  gen 102536138, ±5 kb) contra su ensamblaje (bases del OE1, solo lectura). La región se eligió por el bloque de
+  mayor bitscore, ±10 kb; en el ensamblaje cromosómico de la llama la suma por secuencia la ganaban repeticiones
+  dispersas. Se extrajo del `.fna.gz` y se alineó con miniprot la isoforma X1 de la alpaca (XP_006220334.1):
+  - *V. vicugna*: alineamiento completo, sin cambios de marco ni paradas; 3 motivos (difiere de la alpaca en P177T).
+  - *L. glama*: igual en los dos ensamblajes (Fan 2020 y cromosómico); 3 motivos (K36R).
+  - *L. guanicoe*: 1 cambio de marco y 1 parada justo en el exón del primer PPxY. En ~30 nt de ese exón (rico en
+    GC), el guanaco tiene 5 diferencias y un indel de 1 nt (pierde el sitio donador), mientras que la llama, su
+    pariente más cercano, es idéntica a la alpaca. Es el patrón de un error del ensamblaje de lecturas cortas, **no
+    comprobado con lecturas**. Los otros dos motivos se conservan.
+- *Bison bonasus* no tiene *WBP2* en RefSeq y no se buscó en su genoma: los otros 7 bóvidos tienen los 3 motivos.
+- **Lectura.** La pérdida del PPxY en los camélidos es exclusiva de WBP2NL: su parálogo WBP2 lo conserva como el resto
+  de mamíferos. Si WBP2 está en el espermatozoide camélido, como en el ratón (Hamilton et al. 2018), podría aportar el
+  motivo; falta saber si se expresa en su testículo.
 
 ## Entornos
 

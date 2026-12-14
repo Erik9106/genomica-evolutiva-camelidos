@@ -1,0 +1,7 @@
+ensamblaje,copia,identidad,cambios
+Dbic_HiFi,LOC131394634,0.8575,+1 nt tras el residuo 368
+Csim_HiFi,LOC147912160.HiFi,0.8568,+2 nt tras el residuo 101
+Csim_ONT,LOC147912160,0.8544,+2 nt tras el residuo 101
+Csim_HiFi,ACTL9.HiFi,0.8578,+1 nt tras el residuo 36
+Csim_ONT,ACTL9,0.8458,+1 nt tras el residuo 36
+Dbic_HiFi,ACTL9_131403613,0.8140,+1 nt tras el residuo 17; +1 nt tras el residuo 36; falta 1 nt en el codón 284

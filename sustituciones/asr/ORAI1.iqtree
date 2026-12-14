@@ -42,8 +42,8 @@ List of models sorted by BIC scores:
 
 Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
 JTT+R2            -1756.126    3642.251 -   0.0487    3678.762 +    0.496    3883.214 +    0.398
-JTT+G4            -1759.355    3646.710 -  0.00524    3681.965 +   0.0999    3883.965 +    0.273
-JTT+I+G4          -1756.646    3643.292 -   0.0289    3679.803 +    0.295    3884.255 +    0.236
+JTT+G4            -1759.355    3646.710 -  0.00524    3681.965 +      0.1    3883.965 +    0.273
+JTT+I+G4          -1756.646    3643.293 -   0.0289    3679.803 +    0.295    3884.255 +    0.236
 JTT+I             -1760.681    3649.363 -  0.00139    3684.617 -   0.0265    3886.618 +   0.0725
 JTT+I+R2          -1756.267    3644.533 -   0.0156    3682.328 +   0.0833    3889.202 -   0.0199
 WAG+R2            -1779.087    3688.174 -  5.2e-12    3724.685 - 5.29e-11    3929.136 - 4.24e-11
@@ -52,7 +52,7 @@ WAG+G4            -1782.880    3693.759 - 3.18e-13    3729.014 - 6.07e-12    393
 WAG+I             -1784.339    3696.678 -  7.4e-14    3731.932 - 1.41e-12    3933.933 - 3.86e-12
 WAG+I+R2          -1779.205    3690.410 -  1.7e-12    3728.204 -  9.1e-12    3935.079 - 2.17e-12
 LG+R2             -1788.702    3707.404 - 3.47e-16    3743.914 - 3.53e-15    3948.366 - 2.83e-15
-JTT+F+R2          -1734.844    3637.687 +    0.477    3703.798 - 1.81e-06    3949.085 - 1.98e-15
+JTT+F+R2          -1734.844    3637.687 +    0.477    3703.798 - 1.81e-06    3949.084 - 1.98e-15
 LG+I+G4           -1789.143    3708.286 - 2.23e-16    3744.797 - 2.27e-15    3949.248 - 1.82e-15
 JTT+F+I+G4        -1735.498    3638.996 +    0.248    3705.107 - 9.43e-07    3950.393 - 1.03e-15
 LG+G4             -1792.817    3713.634 - 1.54e-17    3748.888 - 2.93e-16    3950.889 - 8.02e-16
@@ -99,11 +99,11 @@ Site proportion and rates:  (0.8372,0.1321) (0.1628,5.4623)
 USER TREE
 ---------
 
-Log-likelihood of the tree: -1756.1508 (s.e. 108.3744)
+Log-likelihood of the tree: -1756.1507 (s.e. 108.3744)
 Unconstrained log-likelihood (without tree): -1088.3870
 Number of free parameters (#branches + #model parameters): 65
 Akaike information criterion (AIC) score: 3642.3015
-Corrected Akaike information criterion (AICc) score: 3678.8122
+Corrected Akaike information criterion (AICc) score: 3678.8121
 Bayesian information criterion (BIC) score: 3883.2637
 
 Total tree length (sum of branch lengths): 0.5261
@@ -182,7 +182,7 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 Tree in newick format:
 
-(Homo_sapiens:0.0089852775,Mus_musculus:0.1213654553,(((((Sus_scrofa:0.0033503539,Phacochoerus_africanus:0.0000010397)Node6:0.0173886245,((((((((Bos_taurus:0.0000010397,Bos_indicus:0.0034164916)Node14:0.0000010397,(Bos_grunniens:0.0034210284,(Bison_bison:0.0000010745,Bison_bonasus:0.0034603227)Node16:0.0034327157)Node15:0.0000011462)Node13:0.0000010397,Bubalus_bubalis:0.0000010855)Node12:0.0000010397,(Capra_hircus:0.0034409651,Ovis_aries:0.0033969093)Node17:0.0104620311)Node11:0.0000010397,Moschus_berezovskii:0.0034216443)Node10:0.0000010919,(Cervus_elaphus:0.0067962584,Odocoileus_virginianus:0.0034038023)Node18:0.0068928168)Node9:0.0034131412,Giraffa_tippelskirchi:0.0068112460)Node8:0.0103701504,(((Tursiops_truncatus:0.0068164624,Delphinapterus_leucas:0.0102794665)Node21:0.0033108131,Balaenoptera_musculus:0.0000010397)Node20:0.0138681691,Hippopotamus_amphibius:0.0325343987)Node19:0.0000010397)Node7:0.0033813063)Node5:0.0000010397,(((Camelus_ferus:0.0000010397,Camelus_bactrianus:0.0000011042)Node24:0.0000010397,Camelus_dromedarius:0.0033017824)Node23:0.0033198053,((Vicugna_pacos:0.0000010397,(Lama_guanicoe:0.0000010397,Lama_glama:0.0000011143)Node27:0.0000010397)Node26:0.0000011231,Vicugna_vicugna:0.0000010832)Node25:0.0066308305)Node22:0.0253495517)Node4:0.0000015203,Myotis_myotis:0.0519017428)Node3:0.0000010397,((Equus_caballus:0.0070641206,Ceratotherium_simum:0.0178335206)Node29:0.0107634032,((Canis_lupus_familiaris:0.0275446175,Felis_catus:0.0211932011)Node31:0.0111926841,Manis_javanica:0.0301115201)Node30:0.0000010397)Node28:0.0039765895)Node2:0.0125157288)Node1;
+(Homo_sapiens:0.0089852781,Mus_musculus:0.1213654678,(((((Sus_scrofa:0.0033503541,Phacochoerus_africanus:0.0000010397)Node6:0.0173886254,((((((((Bos_taurus:0.0000010397,Bos_indicus:0.0034164917)Node14:0.0000010397,(Bos_grunniens:0.0034210285,(Bison_bison:0.0000010742,Bison_bonasus:0.0034603228)Node16:0.0034327158)Node15:0.0000011456)Node13:0.0000010397,Bubalus_bubalis:0.0000010856)Node12:0.0000010397,(Capra_hircus:0.0034409653,Ovis_aries:0.0033969094)Node17:0.0104620315)Node11:0.0000010397,Moschus_berezovskii:0.0034216444)Node10:0.0000010925,(Cervus_elaphus:0.0067962587,Odocoileus_virginianus:0.0034038024)Node18:0.0068928171)Node9:0.0034131414,Giraffa_tippelskirchi:0.0068112462)Node8:0.0103701508,(((Tursiops_truncatus:0.0068164627,Delphinapterus_leucas:0.0102794670)Node21:0.0033108133,Balaenoptera_musculus:0.0000010397)Node20:0.0138681698,Hippopotamus_amphibius:0.0325344000)Node19:0.0000010397)Node7:0.0033813065)Node5:0.0000010397,(((Camelus_ferus:0.0000010397,Camelus_bactrianus:0.0000010740)Node24:0.0000010397,Camelus_dromedarius:0.0033017825)Node23:0.0033198054,((Vicugna_pacos:0.0000010397,(Lama_guanicoe:0.0000010397,Lama_glama:0.0000011144)Node27:0.0000010397)Node26:0.0000011233,Vicugna_vicugna:0.0000010834)Node25:0.0066308309)Node22:0.0253495529)Node4:0.0000015202,Myotis_myotis:0.0519017458)Node3:0.0000010397,((Equus_caballus:0.0070641210,Ceratotherium_simum:0.0178335218)Node29:0.0107634039,((Canis_lupus_familiaris:0.0275446197,Felis_catus:0.0211932029)Node31:0.0111926850,Manis_javanica:0.0301115219)Node30:0.0000010397)Node28:0.0039765899)Node2:0.0125157298)Node1;
 
 ALISIM COMMAND
 --------------
@@ -203,7 +203,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Sun Dec 13 16:31:37 2026
-Total CPU time used: 1.78128 seconds (0h:0m:1s)
-Total wall-clock time used: 12.4767 seconds (0h:0m:12s)
+Date and time: Sun Dec 13 19:17:17 2026
+Total CPU time used: 2.11561 seconds (0h:0m:2s)
+Total wall-clock time used: 15.5087 seconds (0h:0m:15s)
 

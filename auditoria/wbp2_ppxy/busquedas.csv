@@ -1,0 +1,34 @@
+taxon,busqueda,proteinas
+Homo_sapiens,"WBP2[gene] AND ""Homo sapiens""[orgn] AND refseq[filter]",5
+Mus_musculus,"WBP2[gene] AND ""Mus musculus""[orgn] AND refseq[filter]",3
+Sus_scrofa,"WBP2[gene] AND ""Sus scrofa""[orgn] AND refseq[filter]",4
+Bos_taurus,"WBP2[gene] AND ""Bos taurus""[orgn] AND refseq[filter]",2
+Capra_hircus,"WBP2[gene] AND ""Capra hircus""[orgn] AND refseq[filter]",2
+Ovis_aries,"WBP2[gene] AND ""Ovis aries""[orgn] AND refseq[filter]",4
+Tursiops_truncatus,"WBP2[gene] AND ""Tursiops truncatus""[orgn] AND refseq[filter]",9
+Camelus_ferus,"WBP2[gene] AND ""Camelus ferus""[orgn] AND refseq[filter]",3
+Camelus_dromedarius,"WBP2[gene] AND ""Camelus dromedarius""[orgn] AND refseq[filter]",3
+Vicugna_pacos,"WBP2[gene] AND ""Vicugna pacos""[orgn] AND refseq[filter]",2
+Vicugna_vicugna,"WBP2[gene] AND ""Vicugna vicugna""[orgn] AND refseq[filter]",0
+Lama_guanicoe,"WBP2[gene] AND ""Lama guanicoe""[orgn] AND refseq[filter]",0
+Lama_glama,"WBP2[gene] AND ""Lama glama""[orgn] AND refseq[filter]",0
+Camelus_bactrianus,"WBP2[gene] AND ""Camelus bactrianus""[orgn] AND refseq[filter]",2
+Bos_indicus,"WBP2[gene] AND ""Bos indicus""[orgn] AND refseq[filter]",2
+Bos_grunniens,"WBP2[gene] AND ""Bos grunniens""[orgn] AND refseq[filter]",2
+Bubalus_bubalis,"WBP2[gene] AND ""Bubalus bubalis""[orgn] AND refseq[filter]",2
+Bison_bison,"WBP2[gene] AND ""Bison bison""[orgn] AND refseq[filter]",2
+Bison_bonasus,"WBP2[gene] AND ""Bison bonasus""[orgn] AND refseq[filter]",0
+Phacochoerus_africanus,"WBP2[gene] AND ""Phacochoerus africanus""[orgn] AND refseq[filter]",3
+Hippopotamus_amphibius,"WBP2[gene] AND ""Hippopotamus amphibius""[orgn] AND refseq[filter]",2
+Delphinapterus_leucas,"WBP2[gene] AND ""Delphinapterus leucas""[orgn] AND refseq[filter]",4
+Balaenoptera_musculus,"WBP2[gene] AND ""Balaenoptera musculus""[orgn] AND refseq[filter]",2
+Cervus_elaphus,"WBP2[gene] AND ""Cervus elaphus""[orgn] AND refseq[filter]",4
+Odocoileus_virginianus,"WBP2[gene] AND ""Odocoileus virginianus""[orgn] AND refseq[filter]",3
+Giraffa_tippelskirchi,"WBP2[gene] AND ""Giraffa tippelskirchi""[orgn] AND refseq[filter]",4
+Moschus_berezovskii,"WBP2[gene] AND ""Moschus berezovskii""[orgn] AND refseq[filter]",4
+Equus_caballus,"WBP2[gene] AND ""Equus caballus""[orgn] AND refseq[filter]",3
+Ceratotherium_simum,"WBP2[gene] AND ""Ceratotherium simum""[orgn] AND refseq[filter]",3
+Canis_lupus_familiaris,"WBP2[gene] AND ""Canis lupus familiaris""[orgn] AND refseq[filter]",12
+Felis_catus,"WBP2[gene] AND ""Felis catus""[orgn] AND refseq[filter]",3
+Manis_javanica,"WBP2[gene] AND ""Manis javanica""[orgn] AND refseq[filter]",2
+Myotis_myotis,"WBP2[gene] AND ""Myotis myotis""[orgn] AND refseq[filter]",2

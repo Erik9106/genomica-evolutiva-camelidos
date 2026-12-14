@@ -75,89 +75,89 @@ The number omega rate classes to include in the model (permissible range = [1,10
 
 ### Deleted 2 zero-length internal branches: `Node17, Node50`
 * Log(L) = -11794.01, AIC-c = 23730.19 (71 estimated parameters)
-* 1 partition. Total tree length by partition (subs/site)  1.100
+* 1 partition. Total tree length by partition (subs/site)  1.101
 
 ### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
-* Log(L) = -11525.30, AIC-c = 23207.20 (78 estimated parameters)
-* 1 partition. Total tree length by partition (subs/site)  1.128
-* non-synonymous/synonymous rate ratio for *Reference* =   0.3966
-* non-synonymous/synonymous rate ratio for *Test* =   0.3232
-* non-synonymous/synonymous rate ratio for *Unclassified* =   0.4360
+* Log(L) = -11525.06, AIC-c = 23206.72 (78 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  1.129
+* non-synonymous/synonymous rate ratio for *Reference* =   0.3967
+* non-synonymous/synonymous rate ratio for *Test* =   0.3228
+* non-synonymous/synonymous rate ratio for *Unclassified* =   0.4356
 
 ### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
-* Log(L) = -11513.65, AIC-c = 23183.91 (78 estimated parameters)
+* Log(L) = -11513.68, AIC-c = 23183.95 (78 estimated parameters)
 * 1 partition. Total tree length by partition (subs/site)  1.130
-* non-synonymous/synonymous rate ratio for *Reference* =   0.3539
-* non-synonymous/synonymous rate ratio for *Test* =   0.2348
-* non-synonymous/synonymous rate ratio for *Unclassified* =   0.4182
+* non-synonymous/synonymous rate ratio for *Reference* =   0.3551
+* non-synonymous/synonymous rate ratio for *Test* =   0.2354
+* non-synonymous/synonymous rate ratio for *Unclassified* =   0.4175
 
 ### Fitting the alternative model to test K != 1
-* Log(L) = -11173.14, AIC-c = 22541.21 (97 estimated parameters)
-* Relaxation/intensification parameter (K) =     1.47
+* Log(L) = -11173.18, AIC-c = 22541.29 (97 estimated parameters)
+* Relaxation/intensification parameter (K) =     1.46
 * The following rate distribution was inferred for **test** branches
 
 |          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
 |-----------------------------------|---------------|-------------|-----------------------------------|
-|        Negative selection         |     0.119     |   19.832    |                                   |
-|        Negative selection         |     0.241     |   80.168    |                                   |
-|      Diversifying selection       |     3.124     |    0.000    |       Not supported by data       |
+|        Negative selection         |     0.215     |   98.498    |                                   |
+|        Negative selection         |     0.266     |    1.502    |                                   |
+|      Diversifying selection       |     1.087     |    0.000    |       Not supported by data       |
 
 * The following rate distribution was inferred for **reference** branches
 
 |          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
 |-----------------------------------|---------------|-------------|-----------------------------------|
-|        Negative selection         |     0.234     |   19.832    |                                   |
-|        Negative selection         |     0.379     |   80.168    |                                   |
-|      Diversifying selection       |     2.173     |    0.000    |       Not supported by data       |
+|        Negative selection         |     0.350     |   98.498    |                                   |
+|        Negative selection         |     0.404     |    1.502    |                                   |
+|      Diversifying selection       |     1.059     |    0.000    |       Not supported by data       |
 
 
 ### Partition-level rates for multiple-hit substitutions
 
 * 2H rate for **reference**:   0.0000
-* 2H rate for **test**:   0.0800
-* 2H rate for **unclassified**:   0.0203
+* 2H rate for **test**:   0.0812
+* 2H rate for **unclassified**:   0.0236
 * 3H rate for **reference**:   0.0000
 * 3H rate for **test**:   0.0000
-* 3H rate for **unclassified**:   0.0095
+* 3H rate for **unclassified**:   0.0114
 * The following rate distribution for site-to-site **synonymous** rate variation was inferred
 
 |               Rate                | Proportion, % |               Notes               |
 |-----------------------------------|---------------|-----------------------------------|
-|               0.274               |    47.239     |                                   |
-|               0.982               |    33.577     |                                   |
-|               2.818               |    19.184     |                                   |
+|               0.278               |    47.942     |                                   |
+|               0.998               |    33.078     |                                   |
+|               2.827               |    18.980     |                                   |
 
 
 ### Fitting the null (K := 1) model
-* Log(L) = -11174.40, AIC-c = 22541.72 (96 estimated parameters)
+* Log(L) = -11174.43, AIC-c = 22541.76 (96 estimated parameters)
 * The following rate distribution for test/reference branches was inferred
 
 |          Selection mode           |     dN/dS     |Proportion, %|               Notes               |
 |-----------------------------------|---------------|-------------|-----------------------------------|
-|        Negative selection         |     0.253     |   82.316    |                                   |
-|        Negative selection         |     0.290     |   17.602    |                                   |
-|      Diversifying selection       |    11.562     |    0.082    |                                   |
+|        Negative selection         |     0.000     |    5.343    |                                   |
+|        Negative selection         |     0.275     |   94.569    |                                   |
+|      Diversifying selection       |    10.773     |    0.087    |                                   |
 
 
 ### Partition-level rates for multiple-hit substitutions
 
 * 2H rate for **reference**:   0.0000
-* 2H rate for **test**:   0.0634
-* 2H rate for **unclassified**:   0.0186
+* 2H rate for **test**:   0.0626
+* 2H rate for **unclassified**:   0.0220
 * 3H rate for **reference**:   0.0000
 * 3H rate for **test**:   0.0000
-* 3H rate for **unclassified**:   0.0106
+* 3H rate for **unclassified**:   0.0123
 * The following rate distribution for site-to-site **synonymous** rate variation was inferred
 
 |               Rate                | Proportion, % |               Notes               |
 |-----------------------------------|---------------|-----------------------------------|
-|               0.274               |    47.234     |                                   |
-|               0.981               |    33.497     |                                   |
-|               2.812               |    19.269     |                                   |
+|               0.277               |    47.811     |                                   |
+|               0.993               |    33.022     |                                   |
+|               2.814               |    19.167     |                                   |
 
 ----
 ## Test for relaxation (or intensification) of selection [RELAX]
-Likelihood ratio test **p =   0.1118**.
+Likelihood ratio test **p =   0.1142**.
 >No significant evidence for relaxation (or intensification) of selection among **test** branches _relative_ to the **reference** branches at P<=0.05
 ----
 

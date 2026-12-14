@@ -1,0 +1,149 @@
+tabla,gen_o_nodo,columna,antes,despues,nota
+codeml_pruebas,ACTL9,w_M0,0.1239,0.1192,repetido
+codeml_pruebas,ACTL9,w_troncal_Camelidae,0.1243,0.1174,repetido
+codeml_pruebas,ACTL9,w_troncal_Bovidae,0.1583,0.1519,repetido
+codeml_pruebas,ACTL9,p_ramas,0.9736,0.9727,repetido
+codeml_pruebas,ACTL9,CmC_w2_fondo,0.01717,0.01714,repetido
+codeml_pruebas,ACTL9,CmC_w2_Camelidae,0.01313,0.01526,repetido
+codeml_pruebas,ACTL9,p_CmC,0.1612,0.1507,repetido
+codeml_pruebas,ACTL9,q_CmC,0.3077,0.3171,repetido
+codeml_pruebas,ATP2B1,q_CmC,0.7046,0.6675,q por BH
+codeml_pruebas,CAMK2G,q_CmC,0.2921,0.3171,q por BH
+codeml_pruebas,CCNB1,w_M0,0.1475,0.1468,repetido
+codeml_pruebas,CCNB1,w_troncal_Camelidae,0.1669,0.1668,repetido
+codeml_pruebas,CCNB1,p_ramas,0.3889,0.3895,repetido
+codeml_pruebas,CCNB1,q_ramas,0.6283,0.6292,repetido
+codeml_pruebas,CCNB1,CmC_w2_fondo,0,0.2868,repetido
+codeml_pruebas,CCNB1,CmC_w2_Camelidae,0.02726,0.6378,repetido
+codeml_pruebas,CCNB1,CmC_w2_Bovidae,0.09744,0.7656,repetido
+codeml_pruebas,CCNB1,p_CmC,0.1252,0.1724,repetido
+codeml_pruebas,CCNB1,q_CmC,0.2921,0.3291,repetido
+codeml_pruebas,CCNB1,replicas_en_optimo_CmC,1/5,2/5,repetido
+codeml_pruebas,CDC20,q_ramas,0.604,0.5491,q por BH
+codeml_pruebas,CDK1,w_M0,0.02798,0.02804,repetido
+codeml_pruebas,CDK1,w_troncal_Camelidae,0.02794,0.02792,repetido
+codeml_pruebas,CDK1,w_troncal_Bovidae,0.2922,0.3516,repetido
+codeml_pruebas,CDK1,p_ramas,0.3341,0.276,repetido
+codeml_pruebas,CDK1,q_ramas,0.6283,0.5491,repetido
+codeml_pruebas,CDK1,CmC_w2_fondo,0.01204,0.379,repetido
+codeml_pruebas,CDK1,CmC_w2_Camelidae,0.01509,0,repetido
+codeml_pruebas,CDK1,CmC_w2_Bovidae,0.01712,0.0001,repetido
+codeml_pruebas,CDK1,p_CmC,0.9628,0.4047,repetido
+codeml_pruebas,CDK1,q_CmC,1,0.4999,repetido
+codeml_pruebas,CDK1,replicas_en_optimo_CmC,3/5,4/5,repetido
+codeml_pruebas,ITPR2,q_CmC,0.8122,0.7715,q por BH
+codeml_pruebas,MARCKS,q_CmC,0.6225,0.5879,q por BH
+codeml_pruebas,PLCZ1,q_ramas,0.5617,0.5491,repetido
+codeml_pruebas,PLCZ1,q_CmC,0.3077,0.3171,repetido
+codeml_pruebas,PLCZ1,replicas_en_optimo_CmC,1/5,3/5,repetido
+codeml_pruebas,PLCZ1,replicas_en_optimo_M2a_rel,3/5,2/5,repetido
+codeml_pruebas,PLK1,w_M0,0.03577,0.03578,repetido
+codeml_pruebas,PLK1,CmC_w2_fondo,0.2106,0.2107,repetido
+codeml_pruebas,PLK1,CmC_w2_Camelidae,0.1497,0.1499,repetido
+codeml_pruebas,PLK1,CmC_w2_Bovidae,0.3649,0.3653,repetido
+codeml_pruebas,PLK1,p_CmC,0.3013,0.3012,repetido
+codeml_pruebas,PLK1,replicas_en_optimo_CmC,1/5,2/5,repetido
+codeml_pruebas,PLK1,replicas_en_optimo_M2a_rel,3/5,4/5,repetido
+codeml_pruebas,WBP2NL,w_M0,0.597,0.598,repetido
+codeml_pruebas,WBP2NL,w_troncal_Camelidae,0.9088,0.9086,repetido
+codeml_pruebas,WBP2NL,w_troncal_Bovidae,0.3566,0.3564,repetido
+codeml_pruebas,WBP2NL,p_ramas,0.363,0.3653,repetido
+codeml_pruebas,WBP2NL,q_ramas,0.6283,0.6292,repetido
+codeml_pruebas,WBP2NL,CmC_w2_fondo,4.041,4.043,repetido
+codeml_pruebas,WBP2NL,CmC_w2_Camelidae,2.896,2.889,repetido
+codeml_pruebas,WBP2NL,CmC_w2_Bovidae,0.3694,0.358,repetido
+codeml_pruebas,WBP2NL,p_CmC,0.02398,0.02513,repetido
+codeml_pruebas,WBP2NL,replicas_en_optimo_CmC,4/5,5/5,repetido
+codeml_pruebas,WBP2NL,replicas_en_optimo_M2a_rel,3/5,4/5,repetido
+relax,ACTL9,k,0.848,0.8627,repetido
+relax,ACTL9,LRT,0.6877,0.6339,repetido
+relax,ACTL9,p,0.4069,0.4259,repetido
+relax,ACTL9,q,0.6574,0.6782,repetido
+relax,CCNB1,k,1.076,1.143,repetido
+relax,CCNB1,LRT,0.05393,0.1747,repetido
+relax,CCNB1,p,0.8164,0.676,repetido
+relax,CCNB1,q,1,0.8872,repetido
+relax,CDK1,k,0.9515,0.9796,repetido
+relax,CDK1,LRT,0.005263,0.000843,repetido
+relax,CDK1,p,0.9422,0.9768,repetido
+relax,PLCZ1,k,1.468,1.46,repetido
+relax,PLCZ1,LRT,2.529,2.494,repetido
+relax,PLCZ1,p,0.1118,0.1142,repetido
+relax,PLCZ1,q,0.2934,0.2999,repetido
+relax,PLK1,k,1.325,1.336,repetido
+relax,PLK1,LRT,3.251,3.244,repetido
+relax,PLK1,p,0.07139,0.07171,repetido
+relax,PLK1,q,0.2499,0.267,repetido
+relax,WBP2NL,k,0.2452,0.2604,repetido
+relax,WBP2NL,LRT,3.478,3.142,repetido
+relax,WBP2NL,p,0.0622,0.0763,repetido
+relax,WBP2NL,q,0.2499,0.267,repetido
+concordancia,Artiofabula,sCF,37.18,36.97,
+concordancia,Artiofabula,sDF1,30.54,30.36,
+concordancia,Artiofabula,sDF2,32.28,32.67,
+concordancia,Bovidae,sCF,56.33,56.42,
+concordancia,Bovidae,sDF1,20.11,20.04,
+concordancia,Bovidae,sDF2,23.56,23.55,
+concordancia,Bovini,sCF,73.07,73.01,
+concordancia,Bovini,sDF1,13.85,13.78,
+concordancia,Bovini,sDF2,13.08,13.21,
+concordancia,C. ferus + C. bactrianus,sCF,86.56,86.03,
+concordancia,C. ferus + C. bactrianus,sDF1,6.22,6.53,
+concordancia,C. ferus + C. bactrianus,sDF2,7.22,7.44,
+concordancia,Camelidae,sCF,95.06,95.07,
+concordancia,Camelidae,sDF1,2.25,2.26,
+concordancia,Camelidae,sDF2,2.69,2.68,
+concordancia,Camelus,sCF,90.35,90.77,
+concordancia,Camelus,sDF1,5.32,5.27,
+concordancia,Camelus,sDF2,4.33,3.95,
+concordancia,Carnivora,gCF,90.48,95.24,
+concordancia,Carnivora,sCF,59.14,58.93,
+concordancia,Carnivora,sDF1,20.47,20.53,
+concordancia,Carnivora,sDF2,20.39,20.54,
+concordancia,Cervidae,sCF,78.2,78.53,
+concordancia,Cervidae,sDF1,11.97,11.7,
+concordancia,Cervidae,sDF2,9.82,9.77,
+concordancia,Cetacea,sCF,82.96,82.76,
+concordancia,Cetacea,sDF1,8.46,8.58,
+concordancia,Cetacea,sDF2,8.58,8.66,
+concordancia,Cetartiodactyla,sCF,44.18,44.2,
+concordancia,Cetartiodactyla,sDF1,23.05,22.91,
+concordancia,Cetartiodactyla,sDF2,32.77,32.88,
+concordancia,Cetruminantia,sCF,48.82,48.96,
+concordancia,Cetruminantia,sDF1,27.46,27.55,
+concordancia,Cetruminantia,sDF2,23.72,23.5,
+concordancia,Ferae,gDF2,14.29,9.52,
+concordancia,Ferae,sCF,38.68,39.37,
+concordancia,Ferae,sDF1,32.87,32.5,
+concordancia,Ferae,sDF2,28.45,28.13,
+concordancia,Lamini,sCF,93.4,93.35,
+concordancia,Lamini,sDF1,2.52,2.54,
+concordancia,Lamini,sDF2,4.09,4.11,
+concordancia,Laurasiatheria,sCF,50.61,50.37,
+concordancia,Laurasiatheria,sDF1,19.69,19.89,
+concordancia,Laurasiatheria,sDF2,29.69,29.73,
+concordancia,Moschus + Bovidae,sCF,46.71,46.94,
+concordancia,Moschus + Bovidae,sDF1,26.59,26.64,
+concordancia,Moschus + Bovidae,sDF2,26.7,26.43,
+concordancia,Odontoceti,sDF1,8.1,8.04,
+concordancia,Odontoceti,sDF2,9.24,9.29,
+concordancia,Perissodactyla,sCF,61.14,61.15,
+concordancia,Perissodactyla,sDF1,19.82,19.84,
+concordancia,Perissodactyla,sDF2,19.04,19.01,
+concordancia,Perissodactyla + Ferae,UFBoot,56,54,
+concordancia,Perissodactyla + Ferae,sCF,30.79,31,
+concordancia,Perissodactyla + Ferae,sDF1,39.51,39.01,
+concordancia,Perissodactyla + Ferae,sDF2,29.69,30,
+concordancia,Ruminantia,sCF,89.07,88.91,
+concordancia,Ruminantia,sDF1,5.26,5.38,
+concordancia,Ruminantia,sDF2,5.66,5.71,
+concordancia,Suina,sCF,96.48,96.52,
+concordancia,Suina,sDF1,1.95,1.97,
+concordancia,Suina,sDF2,1.57,1.51,
+concordancia,Whippomorpha,sCF,40.8,41.13,
+concordancia,Whippomorpha,sDF1,26.76,26.56,
+concordancia,Whippomorpha,sDF2,32.43,32.3,
+concordancia,alpaca + Lama,UFBoot,99,98,
+concordancia,alpaca + Lama,sCF,61.18,60.2,
+concordancia,alpaca + Lama,sDF1,21.94,22.28,
+concordancia,alpaca + Lama,sDF2,16.88,17.52,

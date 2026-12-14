@@ -1,0 +1,15 @@
+inicio: 2026-12-12 23:33:44 -05   limite: 2026-12-13 06:33:44 -05  (7 h)
+colas: codeml 14 procesos de 1 hilo; RELAX 2 trabajos de 5 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+cpu: AMD Ryzen 9 9900X 12-Core Processor
+codeml: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/paml-4.10.10-linux-x86_64/bin/codeml (PAML 4.10.10; sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+fin: 2026-12-13 06:33:44 -05 (420 min)
+fase: completa
+inicio: 2026-12-13 06:56:37 -05   limite: 2026-12-14 06:56:37 -05  (24 h)
+colas: codeml 8 procesos de 1 hilo; RELAX 4 trabajos de 4 hilos
+sistema: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64; 24 nucleos; 15 GB de RAM
+cpu: AMD Ryzen 9 9900X 12-Core Processor
+codeml: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/paml-4.10.10-linux-x86_64/bin/codeml (PAML 4.10.10; sha256 5e43b591910b5627)
+hyphy: HYPHY 2.5.103(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+fin: 2026-12-13 12:48:00 -05 (351 min)

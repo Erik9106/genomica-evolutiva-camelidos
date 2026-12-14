@@ -1,0 +1,51 @@
+##gff-version 3
+##PAF	Puma_X1	311	0	311	+	Phacochoerus_africanus	47961	10000	33729	639	1002	0	AS:i:867	ms:i:1015	np:i:229	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M4695V36M247N47M193U30M5493U36M12120U1M2D13M7D28M7D45M7D28M1I1M2I19M	cs:Z::14*gtcF:2*tttS*ggtS*gaaD*agS~gt4692ag-t:2*aagM:1*tgtS:7*ctaP:3*gcaE*ggaR:1*gacS:2*aggS:3*aagR:1*gcgT:7~gt247ag:7*tcaL*atcV*gacS:17*attV:6*cccA:6*gttI:5*gG~gt190ag-gt:6*gttT:3*tccA:13*atgV:5*gA~gt5490ag-ct:3*attV:4*gtgA*aatS:2*tacF*ggcS*actP*tcgP:2*tttL:1*atcV:1*acaG*cccQ:1*ggcN:1*acgM:3*cgcQ*acaM:3*gA~gt12117ag-ga:1-ggagcc:1*cctF*ccaV*ggaV:2*gccS:1*cctQ*ccaA:3-gccccacctgaaagactcgaa*gccP:1*ccaQ:4*gccP:1*tctQ:3*gaaG*gccP:1*cctQ*gcgV*agaE:1*gacR*gccH:2*ccaW:3-gccccacctgaaagacacgaa*gccP:6*gccP:1*tctP*gcaV:1*tatS*gaaG:3*gcaG*agaA:1*gatR:3*ccaV:4*tcaL:1*gaaA*agaG*tatN:1*gccT*ccaL:1*gcaT:1*tatS*ggaE*gccN:1*tctG-gcaggatatggacccacaaca:3*gaaQ:3*ctaP*gcaG:2*gccV*ccaS*tctP:2*aatI:2*gccG:1*cacG*acaK:3*gccI:1+P:1+GY:5*tctP*accA:4*gccS:1*ttaS:1*cctS:1*aagR*aagN
+##STA	MAVNQSHTENRRGAVIPFGESVLKQCQDVDLSFLQQPAGSDLFRGTKKGALFLTSYRVIFVTSHSIDDPMFSFMMPFDLMSNCTIEQPVFAPNYIKGTVQAAPDGGWEGQAVFKLSFRKGGAIEFAQLMMKAASAAARGIPLGSVNYWYGTSGLFVITTPGGMTCTQRTPCPGYGAPPPGYGAPPPGYGAPPERLEAPPAGYGAPSAGYEAPPARYDALPPGYGAPPERHEAPPAGYGAPSAGYEAPPARYDALPPGYGASPERYEAPPAGYGAPSAGYGPTTAGNEAPPLAYEAPSAGNRAASHTSVAAQPEASLPSTSSSQAHLPPSKK*
+Phacochoerus_africanus	miniprot	mRNA	10001	33732	1015	+	.	ID=MP000001;Rank=1;Identity=0.6377;Positive=0.6856;Target=Puma_X1 1 311
+Phacochoerus_africanus	miniprot	CDS	10001	10062	86	+	0	Parent=MP000001;Rank=1;Identity=0.8095;Target=Puma_X1 1 20
+Phacochoerus_africanus	miniprot	CDS	14755	14863	129	+	1	Parent=MP000001;Rank=1;Identity=0.7500;Target=Puma_X1 21 57
+Phacochoerus_africanus	miniprot	CDS	15111	15252	233	+	0	Parent=MP000001;Rank=1;Identity=0.8750;Target=Puma_X1 58 104
+Phacochoerus_africanus	miniprot	CDS	15443	15535	144	+	2	Parent=MP000001;Rank=1;Identity=0.9032;Target=Puma_X1 105 135
+Phacochoerus_africanus	miniprot	CDS	21026	21136	130	+	2	Parent=MP000001;Rank=1;Identity=0.5676;Target=Puma_X1 136 172
+Phacochoerus_africanus	miniprot	CDS	33254	33732	293	+	2	Parent=MP000001;Rank=1;Identity=0.4845;Target=Puma_X1 173 311
+Phacochoerus_africanus	miniprot	stop_codon	33730	33732	0	+	0	Parent=MP000001;Rank=1
+##PAF	Panthera_tigris_X1	318	0	318	+	Phacochoerus_africanus	47961	10000	33729	642	1023	0	AS:i:876	ms:i:1023	np:i:231	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M4695V36M247N47M193U30M5493U36M12099U1M2D20M7D28M7D45M7D28M1I1M2I19M	cs:Z::14*gtcF:2*tttS*ggtS*gaaD*agS~gt4692ag-t:2*aagM:1*tgtS:7*ctaP:3*gcaE*ggaR:1*gacS:2*aggS:3*aagR:1*gcgT:7~gt247ag:7*tcaL*atcV*gacS:17*attV:6*cccA:6*gttI:5*gG~gt190ag-gt:6*gttT:3*tccA:13*atgV:5*gA~gt5490ag-ct:3*attV:2*ggaK:1*gtgT*aatS:2*tacF*ggcS*actP*tcgP:2*tttL:1*atcV:1*acaG*cccQ:1*ggcN:1*acgM:3*cgcQ*acaM:3*gA~gt12096ag-aa:1-agagcc:1*cctF*ccaV*ggaV:2*gccS:1*cctQ*ccaA:3*gccP:1*cctQ*ccaA:3-gccccacctgaaagactcgaa*gccP:1*ccaQ:4*gccP:1*tctQ:3*gaaG*gccP:1*cctQ*gcgV*agaE:1*gacG*gccH:2*ccaW:3-gccccacctgaaagacacgaa*gccP:6*gccP:1*tctP*gcaV:1*tatS*gaaG*gccV:2*gcaG*agaA:1*gatR:3*ccaV:4*tcaL:1*gaaA*agaG*tatN:1*gccT*ccaL:1*gcaT:1*tatS*ggaE*gccN:1*tctG-gcaggatatggacccacaaca:3*gaaQ:3*ctaP*gcaG:2*gccV*ccaS*tctP:2*aatI:2*gccG*tctT*cacG*acaK:3*gccI:1+P:1+GY:5*tctP*accA:4*gccS:1*ttaS:1*cctS:1*aagR*aagN
+##STA	MAVNQSHTENRRGAVIPFGESVLKQCQDVDLSFLQQPAGSDLFRGTKKGALFLTSYRVIFVTSHSIDDPMFSFMMPFDLMSNCTIEQPVFAPNYIKGTVQAAPDGGWEGQAVFKLSFRKGGAIEFAQLMMKAASAAARGIPLGSVNYWYGTSGLFVITTPGGMTCTQRTPCPEYRAPPPGYGAPPPGYGAPPPGYGAPPERLEAPPAGYGAPSAGYEAPPARYDALPPGYGAPPERHEAPPAGYGAPSAGYEAPPARYDALPPGYGASPERYEAPPAGYGAPSAGYGPTTAGNEAPPLAYEAPSAGNRAASHTSVAAQPEASLPSTSSSQAHLPPSKK*
+Phacochoerus_africanus	miniprot	mRNA	10001	33732	1023	+	.	ID=MP000002;Rank=1;Identity=0.6276;Positive=0.6774;Target=Panthera_tigris_X1 1 318
+Phacochoerus_africanus	miniprot	CDS	10001	10062	86	+	0	Parent=MP000002;Rank=1;Identity=0.8095;Target=Panthera_tigris_X1 1 20
+Phacochoerus_africanus	miniprot	CDS	14755	14863	129	+	1	Parent=MP000002;Rank=1;Identity=0.7500;Target=Panthera_tigris_X1 21 57
+Phacochoerus_africanus	miniprot	CDS	15111	15252	233	+	0	Parent=MP000002;Rank=1;Identity=0.8750;Target=Panthera_tigris_X1 58 104
+Phacochoerus_africanus	miniprot	CDS	15443	15535	144	+	2	Parent=MP000002;Rank=1;Identity=0.9032;Target=Panthera_tigris_X1 105 135
+Phacochoerus_africanus	miniprot	CDS	21026	21136	121	+	2	Parent=MP000002;Rank=1;Identity=0.5405;Target=Panthera_tigris_X1 136 172
+Phacochoerus_africanus	miniprot	CDS	33233	33732	310	+	2	Parent=MP000002;Rank=1;Identity=0.4762;Target=Panthera_tigris_X1 173 318
+Phacochoerus_africanus	miniprot	stop_codon	33730	33732	0	+	0	Parent=MP000002;Rank=1
+##PAF	Felis_catus_matriz	252	0	238	+	Phacochoerus_africanus	47961	10000	33362	510	714	0	AS:i:694	ms:i:859	np:i:189	fs:i:0	st:i:2	da:i:0	do:i:0	cg:Z:20M4695V36M247N47M193U30M5493U42M12032V59M	cs:Z::14*gtcF:2*tttS*ggtS*gaaD*agS~gt4692ag-t:2*aagM:1*tgtS:7*ctaP:3*gcaE*ggaR:1*gacS:2*aggS:3*aagR:1*gcgT:7~gt247ag:7*tcaL*atcV*gacS:17*attV:6*cccA:6*gttI:5*gG~gt190ag-gt:6*gttT:3*tccA:13*atgV:5*gA~gt5490ag-ct:3*attV:4*gtgA*aatS:2*tacF*ggcS*actP*tcgP:2*tttL:1*atcV:1*acaG*cccQ:1*ggcN:1*acgM:3*cgcQ*acaM:4*aagR*gtaI:1*cagT*ggaP*ggT~gt12029ag-t*tgtG*ggtR*ctaI:4*agtG:3*aggT:2*agcG*agaW:1*tagW*agcT:2*tccG*aggG:1*cggW*agcT:1*accA*tccM*aggG:2*agcT:6*agcT:2*tgaC*aagG*actI*cgaW:3*agcR*aggS:1*tggQ:2*atcA:3
+##STA	MAVNQSHTENRRGAVIPFGESVLKQCQDVDLSFLQQPAGSDLFRGTKKGALFLTSYRVIFVTSHSIDDPMFSFMMPFDLMSNCTIEQPVFAPNYIKGTVQAAPDGGWEGQAVFKLSFRKGGAIEFAQLMMKAASAAARGIPLGSVNYWYGTSGLFVITTPGGMTCTQRTPCPGKVWQGGCGLWTPTSRIWRPTSRI*SPTSRIRSPTSRIRSPTSRIRSPT*KTRSPTSRIWSPICGI*
+Phacochoerus_africanus	miniprot	mRNA	10001	33362	859	+	.	ID=MP000003;Rank=1;Identity=0.7143;Positive=0.7941;StopCodon=2;Target=Felis_catus_matriz 1 238
+Phacochoerus_africanus	miniprot	CDS	10001	10062	86	+	0	Parent=MP000003;Rank=1;Identity=0.8095;Target=Felis_catus_matriz 1 20
+Phacochoerus_africanus	miniprot	CDS	14755	14863	129	+	1	Parent=MP000003;Rank=1;Identity=0.7500;Target=Felis_catus_matriz 21 57
+Phacochoerus_africanus	miniprot	CDS	15111	15252	233	+	0	Parent=MP000003;Rank=1;Identity=0.8750;Target=Felis_catus_matriz 58 104
+Phacochoerus_africanus	miniprot	CDS	15443	15535	144	+	2	Parent=MP000003;Rank=1;Identity=0.9032;Target=Felis_catus_matriz 105 135
+Phacochoerus_africanus	miniprot	CDS	21026	21155	147	+	2	Parent=MP000003;Rank=1;Identity=0.5349;Target=Felis_catus_matriz 136 178
+Phacochoerus_africanus	miniprot	CDS	33185	33362	120	+	1	Parent=MP000003;Rank=1;Identity=0.5593;StopCodon=2;Target=Felis_catus_matriz 179 238
+##PAF	Sus_scrofa_matriz	354	0	354	+	Phacochoerus_africanus	47961	10000	33729	1008	1083	0	AS:i:1609	ms:i:1772	np:i:337	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M4695V36M247N47M193U30M5493U36M12051U25M7I89M7D60M	cs:Z::20*agS~gt4692ag-t:28*gcgT:7~gt247ag:8*atcV:38*gG~gt190ag-gt:30*gA~gt5490ag-ct:26*atgT:9*gV~gt12048ag-tt:24*ggaR+APPPGYR:28*gccV:25*cacL:8*gccV:14*ctgP:10-tatgaagccccaccagcagga:9*cccH:3*ggaE:20*acaK:25
+##STA	MAVNQSHTENRRGAVIPFGESVLKQCQDVDLSFLQQPAGSDLFRGTKKGALFLTSYRVIFVTSHSIDDPMFSFMMPFDLMSNCTIEQPVFAPNYIKGTVQAAPDGGWEGQAVFKLSFRKGGAIEFAQLMMKAASAAARGIPLGSVNYWYGTSGLFVITTPGGMTCTQRTPCPVVVYGPLPVGYGGQPAEYRAPPPGYGAPPPGYGAPPPGYGAPPERLEAPPAGYGAPSAGYEAPPARYDALPPGYGAPPERHEAPPAGYGAPSAGYEAPPARYDALPPGYGASPERYEAPPAGYGAPSAGYGPTTAGNEAPPLAYEAPSAGNRAASHTSVAAQPEASLPSTSSSQAHLPPSKK*
+Phacochoerus_africanus	miniprot	mRNA	10001	33732	1772	+	.	ID=MP000004;Rank=1;Identity=0.9307;Positive=0.9335;Target=Sus_scrofa_matriz 1 354
+Phacochoerus_africanus	miniprot	CDS	10001	10062	108	+	0	Parent=MP000004;Rank=1;Identity=1.0000;Target=Sus_scrofa_matriz 1 20
+Phacochoerus_africanus	miniprot	CDS	14755	14863	180	+	1	Parent=MP000004;Rank=1;Identity=0.9722;Target=Sus_scrofa_matriz 21 57
+Phacochoerus_africanus	miniprot	CDS	15111	15252	255	+	0	Parent=MP000004;Rank=1;Identity=0.9792;Target=Sus_scrofa_matriz 58 104
+Phacochoerus_africanus	miniprot	CDS	15443	15535	155	+	2	Parent=MP000004;Rank=1;Identity=1.0000;Target=Sus_scrofa_matriz 105 135
+Phacochoerus_africanus	miniprot	CDS	21026	21136	203	+	2	Parent=MP000004;Rank=1;Identity=0.9730;Target=Sus_scrofa_matriz 136 172
+Phacochoerus_africanus	miniprot	CDS	33185	33732	871	+	2	Parent=MP000004;Rank=1;Identity=0.8830;Target=Sus_scrofa_matriz 173 354
+Phacochoerus_africanus	miniprot	stop_codon	33730	33732	0	+	0	Parent=MP000004;Rank=1
+##PAF	Phacochoerus_africanus_matriz	298	0	298	+	Phacochoerus_africanus	47961	10000	33607	894	894	0	AS:i:1412	ms:i:1621	np:i:298	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:20M4695V36M247N47M193U30M5493U27M8151V8M3946N126M	cs:Z::20*agS~gt4692ag-t:36~gt247ag:47*gG~gt190ag-gt:30*gA~gt5490ag-ct:27*acT~gt8148ag-t:8~gt3946ag:126
+##STA	MAVNQSHTENRRGAVIPFGESVLKQCQDVDLSFLQQPAGSDLFRGTKKGALFLTSYRVIFVTSHSIDDPMFSFMMPFDLMSNCTIEQPVFAPNYIKGTVQAAPDGGWEGQAVFKLSFRKGGAIEFAQLMMKAASAAARGIPLGSVNYWYGTSGLFVITTPGGMTVHICLLDPQNIEPHLQDTEPHLQDTEPHLQDTEPHLKDSKPHQQDMEPHLRDMKPHLRDMTPCLQDMEPHLKDTKPHQQDMEPHLQDMKPHLQDMMPCLQDMEPHLKDMKPHQQDMEPPLQDMDPQQLEMKPHL*
+Phacochoerus_africanus	miniprot	mRNA	10001	33610	1621	+	.	ID=MP000005;Rank=1;Identity=1.0000;Positive=1.0000;Target=Phacochoerus_africanus_matriz 1 298
+Phacochoerus_africanus	miniprot	CDS	10001	10062	108	+	0	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 1 20
+Phacochoerus_africanus	miniprot	CDS	14755	14863	184	+	1	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 21 57
+Phacochoerus_africanus	miniprot	CDS	15111	15252	256	+	0	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 58 104
+Phacochoerus_africanus	miniprot	CDS	15443	15535	155	+	2	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 105 135
+Phacochoerus_africanus	miniprot	CDS	21026	21110	153	+	2	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 136 163
+Phacochoerus_africanus	miniprot	CDS	29259	29283	46	+	1	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 164 172
+Phacochoerus_africanus	miniprot	CDS	33230	33610	719	+	0	Parent=MP000005;Rank=1;Identity=1.0000;Target=Phacochoerus_africanus_matriz 173 298
+Phacochoerus_africanus	miniprot	stop_codon	33608	33610	0	+	0	Parent=MP000005;Rank=1

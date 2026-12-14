@@ -42,19 +42,19 @@ List of models sorted by BIC scores:
 
 Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
 JTT+I             -2773.422    5674.845 +    0.186    5690.338 +    0.227    5956.461 +    0.663
-JTT+I+G4          -2771.038    5672.077 +    0.741    5688.084 +    0.702    5958.094 +    0.293
+JTT+I+G4          -2771.038    5672.077 +    0.741    5688.084 +    0.702    5958.093 +    0.293
 JTT+R2            -2773.421    5676.843 +   0.0684    5692.850 +   0.0648    5962.860 -    0.027
 JTT+G4            -2777.095    5682.190 -  0.00472    5697.684 -  0.00578    5963.807 -   0.0168
 LG+I              -2797.307    5722.614 - 7.87e-12    5738.107 - 9.64e-12    6004.230 - 2.81e-11
-LG+I+G4           -2795.480    5720.961 -  1.8e-11    5736.968 -  1.7e-11    6006.977 - 7.11e-12
+LG+I+G4           -2795.480    5720.960 -  1.8e-11    5736.968 -  1.7e-11    6006.977 - 7.11e-12
 LG+R2             -2797.286    5724.572 - 2.96e-12    5740.579 -  2.8e-12    6010.589 - 1.17e-12
-LG+G4             -2801.846    5731.693 - 8.41e-14    5747.186 - 1.03e-13    6013.309 -    3e-13
+LG+G4             -2801.846    5731.692 - 8.41e-14    5747.186 - 1.03e-13    6013.309 -    3e-13
 LG+I+R2           -2797.279    5726.559 - 1.09e-12    5743.090 - 7.98e-13    6016.976 -  4.8e-14
 LG+R3             -2795.394    5724.789 - 2.65e-12    5741.852 - 1.48e-12    6019.606 - 1.29e-14
-LG+I+R3           -2793.268    5722.536 - 8.18e-12    5740.142 - 3.48e-12    6021.753 -  4.4e-15
+LG+I+R3           -2793.268    5722.535 - 8.19e-12    5740.141 - 3.49e-12    6021.753 -  4.4e-15
 WAG+I             -2810.653    5749.306 - 1.26e-17    5764.800 - 1.54e-17    6030.923 - 4.49e-17
 WAG+I+G4          -2807.900    5745.800 - 7.26e-17    5761.808 - 6.88e-17    6031.817 - 2.87e-17
-WAG+R2            -2810.653    5751.306 - 4.63e-18    5767.313 - 4.39e-18    6037.323 - 1.83e-18
+WAG+R2            -2810.653    5751.306 - 4.63e-18    5767.313 - 4.38e-18    6037.323 - 1.83e-18
 WAG+G4            -2815.044    5758.089 - 1.56e-19    5773.582 - 1.91e-19    6039.705 - 5.56e-19
 JTT+F+I           -2767.648    5701.297 - 3.35e-07    5728.216 - 1.35e-09    6066.518 - 8.37e-25
 JTT+F+I+G4        -2765.535    5699.070 - 1.02e-06    5726.691 -  2.9e-09    6068.691 - 2.83e-25
@@ -64,11 +64,11 @@ LG+F+I            -2789.020    5744.040 - 1.75e-16    5770.959 - 7.08e-19    610
 LG+F+I+G4         -2787.248    5742.495 - 3.79e-16    5770.116 - 1.08e-18    6112.117 - 1.05e-34
 LG+F+R2           -2789.021    5746.041 - 6.44e-17    5773.662 - 1.83e-19    6115.663 - 1.78e-35
 LG+F+G4           -2793.232    5752.464 - 2.59e-18    5779.383 - 1.05e-20    6117.686 - 6.49e-36
-WAG+F+I           -2802.028    5770.057 - 3.93e-22    5796.976 - 1.59e-24    6135.278 - 9.82e-40
+WAG+F+I           -2802.028    5770.057 - 3.92e-22    5796.976 - 1.59e-24    6135.278 - 9.82e-40
 WAG+F+I+G4        -2799.496    5766.991 - 1.82e-21    5794.612 - 5.18e-24    6136.613 - 5.04e-40
 WAG+F+R2          -2802.028    5772.056 - 1.44e-22    5799.677 - 4.11e-25    6141.678 -    4e-41
 WAG+F+G4          -2806.467    5778.933 - 4.64e-24    5805.852 - 1.88e-26    6144.154 - 1.16e-41
-LG                -2893.470    5912.940 - 3.69e-53    5927.929 - 5.82e-53    6190.157 - 1.19e-51
+LG                -2893.470    5912.940 - 3.69e-53    5927.929 - 5.82e-53    6190.156 - 1.19e-51
 
 AIC, w-AIC   : Akaike information criterion scores and weights.
 AICc, w-AICc : Corrected AIC scores and weights.
@@ -177,7 +177,7 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 Tree in newick format:
 
-(Homo_sapiens:0.0090565920,Mus_musculus:0.0474862533,(((((Sus_scrofa:0.0015941202,Phacochoerus_africanus:0.0000010006)Node6:0.0064237318,((((((((Bos_taurus:0.0000010006,Bos_indicus:0.0000010006)Node14:0.0032019843,(Bos_grunniens:0.0000010006,(Bison_bison:0.0000010006,Bison_bonasus:0.0000010006)Node16:0.0000010006)Node15:0.0000010006)Node13:0.0000010006,Bubalus_bubalis:0.0065315675)Node12:0.0035480375,(Capra_hircus:0.0016020039,Ovis_aries:0.0000010006)Node17:0.0045611501)Node11:0.0049611446,Moschus_berezovskii:0.0045942108)Node10:0.0036303035,(Cervus_elaphus:0.0000010006,Odocoileus_virginianus:0.0016093223)Node18:0.0066184282)Node9:0.0015866257,Giraffa_tippelskirchi:0.0016031161)Node8:0.0132215480,(((Tursiops_truncatus:0.0032202650,Delphinapterus_leucas:0.0032149201)Node21:0.0015949532,Balaenoptera_musculus:0.0000010006)Node20:0.0048653145,Hippopotamus_amphibius:0.0096355202)Node19:0.0000010006)Node7:0.0016574915)Node5:0.0000010006,(((Camelus_ferus:0.0000010006,Camelus_bactrianus:0.0000010006)Node24:0.0000010006,Camelus_dromedarius:0.0000010006)Node23:0.0015490225,((Vicugna_pacos:0.0000010006,(Lama_guanicoe:0.0000010006,Lama_glama:0.0000010006)Node27:0.0000010006)Node26:0.0000010006,Vicugna_vicugna:0.0000010006)Node25:0.0031925118)Node22:0.0064283906)Node4:0.0000010006,Myotis_myotis:0.0302119385)Node3:0.0032070503,((Equus_caballus:0.0000010006,Ceratotherium_simum:0.0096747559)Node29:0.0031967483,((Canis_lupus_familiaris:0.0180728316,Felis_catus:0.0049586648)Node31:0.0063253375,Manis_javanica:0.0253627157)Node30:0.0000010006)Node28:0.0000010006)Node2:0.0111569303)Node1;
+(Homo_sapiens:0.0090565920,Mus_musculus:0.0474862533,(((((Sus_scrofa:0.0015941202,Phacochoerus_africanus:0.0000010006)Node6:0.0064237318,((((((((Bos_taurus:0.0000010006,Bos_indicus:0.0000010006)Node14:0.0032019843,(Bos_grunniens:0.0000010006,(Bison_bison:0.0000010006,Bison_bonasus:0.0000010006)Node16:0.0000010006)Node15:0.0000010006)Node13:0.0000010006,Bubalus_bubalis:0.0065315675)Node12:0.0035480375,(Capra_hircus:0.0016020039,Ovis_aries:0.0000010006)Node17:0.0045611501)Node11:0.0049611446,Moschus_berezovskii:0.0045942108)Node10:0.0036303035,(Cervus_elaphus:0.0000010006,Odocoileus_virginianus:0.0016093223)Node18:0.0066184283)Node9:0.0015866257,Giraffa_tippelskirchi:0.0016031161)Node8:0.0132215480,(((Tursiops_truncatus:0.0032202650,Delphinapterus_leucas:0.0032149201)Node21:0.0015949532,Balaenoptera_musculus:0.0000010006)Node20:0.0048653145,Hippopotamus_amphibius:0.0096355202)Node19:0.0000010006)Node7:0.0016574915)Node5:0.0000010006,(((Camelus_ferus:0.0000010006,Camelus_bactrianus:0.0000010006)Node24:0.0000010006,Camelus_dromedarius:0.0000010006)Node23:0.0015490226,((Vicugna_pacos:0.0000010006,(Lama_guanicoe:0.0000010006,Lama_glama:0.0000010006)Node27:0.0000010006)Node26:0.0000010006,Vicugna_vicugna:0.0000010006)Node25:0.0031925118)Node22:0.0064283906)Node4:0.0000010006,Myotis_myotis:0.0302119385)Node3:0.0032070503,((Equus_caballus:0.0000010006,Ceratotherium_simum:0.0096747559)Node29:0.0031967483,((Canis_lupus_familiaris:0.0180728316,Felis_catus:0.0049586648)Node31:0.0063253375,Manis_javanica:0.0253627157)Node30:0.0000010006)Node28:0.0000010006)Node2:0.0111569303)Node1;
 
 ALISIM COMMAND
 --------------
@@ -198,7 +198,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Sun Dec 13 16:31:52 2026
-Total CPU time used: 1.38006 seconds (0h:0m:1s)
-Total wall-clock time used: 22.2295 seconds (0h:0m:22s)
+Date and time: Sun Dec 13 19:17:34 2026
+Total CPU time used: 1.60755 seconds (0h:0m:1s)
+Total wall-clock time used: 26.8243 seconds (0h:0m:26s)
 

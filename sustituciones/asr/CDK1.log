@@ -6,20 +6,20 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CDK1.prot.filt.fasta -st AA -te /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.T1.nwk -m MFP -mset LG,WAG,JTT --ancestral -T 1 -seed 12345 --prefix /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1 -quiet
 Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sun Dec 13 16:31:24 2026
+Time:    Sun Dec 13 19:17:02 2026
 Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CDK1.prot.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00413394 secs using 1.185% CPU
+Reading fasta file: done in 0.00371885 secs
 Alignment most likely contains protein sequences
-Constructing alignment: done in 0.000607967 secs using 6.908% CPU
+Constructing alignment: done in 0.000722885 secs
 Alignment has 33 sequences with 297 columns, 42 distinct patterns
 11 parsimony-informative, 14 singleton sites, 272 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 8.10623e-06 secs using 12.34% CPU
+Analyzing sequences: done in 1.28746e-05 secs
    1  Homo_sapiens              0.00%    passed    100.00%
    2  Mus_musculus              0.00%    passed    100.00%
    3  Sus_scrofa                0.00%    passed    100.00%
@@ -58,7 +58,7 @@ Analyzing sequences: done in 8.10623e-06 secs using 12.34% CPU
 Reading input tree file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.T1.nwk ...
 Perform fast likelihood tree search using LG+I+G model...
 Estimate model parameters (epsilon = 5.000)
-Time for fast ML tree search: 0.193 seconds
+Time for fast ML tree search: 0.113 seconds
 
 NOTE: ModelFinder requires 3 MB RAM!
 ModelFinder will test up to 132 protein models (sample size: 297 epsilon: 0.100) ...
@@ -68,15 +68,15 @@ Bayesian Information Criterion:         JTT+I
 Best-fit model: JTT+I chosen according to BIC
 
 All model information printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.model.gz
-CPU time for ModelFinder: 0.720 seconds (0h:0m:0s)
-Wall-clock time for ModelFinder: 0.870 seconds (0h:0m:0s)
+CPU time for ModelFinder: 0.636 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.806 seconds (0h:0m:0s)
 
 NOTE: 0 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.010)
 1. Initial log-likelihood: -1070.849
 Optimal log-likelihood: -1070.845
 Proportion of invariable sites: 0.777
-Parameters optimization took 1 rounds (0.007 sec)
+Parameters optimization took 1 rounds (0.010 sec)
 Wrote distance file to... 
 BEST SCORE FOUND : -1070.845
 Ancestral state probabilities printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.state
@@ -85,8 +85,8 @@ Total tree length: 0.111
 Total number of iterations: 0
 CPU time used for tree search: 0.000 sec (0h:0m:0s)
 Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
-Total CPU time used: 0.801 sec (0h:0m:0s)
-Total wall-clock time used: 10.234 sec (0h:0m:10s)
+Total CPU time used: 0.819 sec (0h:0m:0s)
+Total wall-clock time used: 12.529 sec (0h:0m:12s)
 
 Analysis results written to: 
   IQ-TREE report:                /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.iqtree
@@ -94,4 +94,4 @@ Analysis results written to:
   Ancestral state:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.state
   Screen log file:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CDK1.log
 
-Date and Time: Sun Dec 13 16:31:35 2026
+Date and Time: Sun Dec 13 19:17:15 2026

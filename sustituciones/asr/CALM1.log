@@ -6,20 +6,20 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 Host:    Erik-Ultra (AVX512, FMA3, 15 GB RAM)
 Command: /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/herramientas/iqtree-3.1.4-Linux/bin/iqtree3_intel -s /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CALM1.prot.filt.fasta -st AA -te /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.T1.nwk -m MFP -mset LG,WAG,JTT --ancestral -T 1 -seed 12345 --prefix /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1 -quiet
 Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sun Dec 13 16:31:24 2026
+Time:    Sun Dec 13 19:17:02 2026
 Kernel:  AVX+FMA - 1 threads (24 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 24 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/alineamientos/CALM1.prot.filt.fasta ... Fasta format detected
-Reading fasta file: done in 0.00211883 secs
+Reading fasta file: done in 0.00268221 secs
 Alignment most likely contains protein sequences
-Constructing alignment: done in 0.000479937 secs
+Constructing alignment: done in 0.000145197 secs
 Alignment has 33 sequences with 149 columns, 19 distinct patterns
 0 parsimony-informative, 0 singleton sites, 149 constant sites
                         Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 7.15256e-06 secs
+Analyzing sequences: done in 1.21593e-05 secs
    1  Homo_sapiens              0.00%    passed    100.00%
    2  Mus_musculus              0.00%    passed    100.00%
    3  Sus_scrofa                0.00%    passed    100.00%
@@ -58,7 +58,7 @@ Analyzing sequences: done in 7.15256e-06 secs
 Reading input tree file /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.T1.nwk ...
 Perform fast likelihood tree search using LG model...
 Estimate model parameters (epsilon = 5.000)
-Time for fast ML tree search: 0.118 seconds
+Time for fast ML tree search: 0.055 seconds
 
 NOTE: ModelFinder requires 0 MB RAM!
 ModelFinder will test up to 6 protein models (sample size: 149 epsilon: 0.100) ...
@@ -68,15 +68,15 @@ Bayesian Information Criterion:         LG
 Best-fit model: LG chosen according to BIC
 
 All model information printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.model.gz
-CPU time for ModelFinder: 0.011 seconds (0h:0m:0s)
-Wall-clock time for ModelFinder: 0.318 seconds (0h:0m:0s)
+CPU time for ModelFinder: 0.017 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.166 seconds (0h:0m:0s)
 WARNING: State(s) C, W rarely appear in alignment and may cause numerical problems
 
 NOTE: 0 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.010)
 1. Initial log-likelihood: -430.055
 Optimal log-likelihood: -430.055
-Parameters optimization took 1 rounds (0.036 sec)
+Parameters optimization took 1 rounds (0.003 sec)
 Wrote distance file to... 
 BEST SCORE FOUND : -430.055
 Ancestral state probabilities printed to /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.state
@@ -85,8 +85,8 @@ Total tree length: 0.000
 Total number of iterations: 0
 CPU time used for tree search: 0.000 sec (0h:0m:0s)
 Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
-Total CPU time used: 0.085 sec (0h:0m:0s)
-Total wall-clock time used: 4.379 sec (0h:0m:4s)
+Total CPU time used: 0.070 sec (0h:0m:0s)
+Total wall-clock time used: 4.619 sec (0h:0m:4s)
 
 Analysis results written to: 
   IQ-TREE report:                /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.iqtree
@@ -94,4 +94,4 @@ Analysis results written to:
   Ancestral state:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.state
   Screen log file:               /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/CALM1.log
 
-Date and Time: Sun Dec 13 16:31:29 2026
+Date and Time: Sun Dec 13 19:17:07 2026

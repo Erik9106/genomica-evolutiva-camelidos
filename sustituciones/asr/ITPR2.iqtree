@@ -45,22 +45,22 @@ JTT+R3           -11339.263   22812.527 - 3.82e-06   22815.988 - 1.21e-05   2320
 JTT+I+R3         -11339.273   22814.547 - 1.39e-06   22818.112 - 4.17e-06   23215.840 -   0.0187
 JTT+F+R3         -11308.101   22788.201 +    0.732   22793.926 +    0.745   23295.719 - 8.44e-20
 JTT+F+I+R3       -11308.106   22790.212 +    0.268   22796.072 +    0.255   23303.632 - 1.61e-21
-LG+R3            -11439.517   23013.033 -  1.1e-49   23016.494 - 3.48e-49   23408.426 - 2.83e-44
-LG+I+R3          -11439.481   23014.962 - 4.21e-50   23018.528 - 1.26e-49   23416.256 - 5.65e-46
+LG+R3            -11439.517   23013.033 -  1.1e-49   23016.494 - 3.48e-49   23408.425 - 2.83e-44
+LG+I+R3          -11439.481   23014.962 - 4.21e-50   23018.527 - 1.26e-49   23416.256 - 5.65e-46
 LG+R4            -11438.432   23014.864 - 4.42e-50   23018.536 - 1.26e-49   23422.059 -  3.1e-47
 LG+I+R4          -11439.038   23018.077 - 8.86e-51   23021.856 - 2.39e-50   23431.173 - 3.26e-49
 LG+I+G4          -11462.924   23055.847 - 5.57e-59   23059.103 - 1.95e-58   23439.437 - 5.23e-51
-LG+I             -11485.155   23098.310 - 3.35e-68   23101.466 - 1.23e-67   23475.998 - 6.02e-59
-LG+R2            -11485.075   23100.150 - 1.34e-68   23103.407 - 4.67e-68   23483.740 - 1.25e-60
+LG+I             -11485.154   23098.309 - 3.35e-68   23101.465 - 1.23e-67   23475.997 - 6.02e-59
+LG+R2            -11485.075   23100.150 - 1.34e-68   23103.406 - 4.67e-68   23483.740 - 1.25e-60
 LG+I+R2          -11485.075   23102.151 - 4.91e-69   23105.508 - 1.63e-68   23491.642 - 2.41e-62
 WAG+R3           -11484.745   23103.489 - 2.52e-69   23106.950 - 7.94e-69   23498.882 - 6.46e-64
 WAG+I+R3         -11484.734   23105.468 - 9.35e-70   23109.033 -  2.8e-69   23506.762 - 1.26e-65
-LG+F+R3          -11416.356   23004.712 - 7.08e-48   23010.436 -  7.2e-48   23512.230 - 8.16e-67
-LG+G4            -11504.016   23136.032 - 2.16e-76   23139.189 - 7.93e-76   23513.720 - 3.87e-67
+LG+F+R3          -11416.356   23004.711 - 7.08e-48   23010.436 -  7.2e-48   23512.230 - 8.16e-67
+LG+G4            -11504.016   23136.032 - 2.16e-76   23139.188 - 7.93e-76   23513.720 - 3.87e-67
 LG+F+I+R3        -11416.310   23006.620 - 2.73e-48   23012.480 - 2.59e-48   23520.040 - 1.64e-68
 WAG+F+R3         -11428.123   23028.247 - 5.49e-53   23033.971 - 5.58e-53   23535.765 - 6.32e-72
 WAG+F+I+R3       -11428.141   23030.283 - 1.98e-53   23036.143 - 1.89e-53   23543.703 - 1.19e-73
-LG               -11727.910   23581.819 - 3.41e-173   23584.877 - 1.32e-172   23953.606 - 1.17e-162
+LG               -11727.909   23581.818 - 3.41e-173   23584.876 - 1.32e-172   23953.605 - 1.17e-162
 
 AIC, w-AIC   : Akaike information criterion scores and weights.
 AICc, w-AICc : Corrected AIC scores and weights.
@@ -104,7 +104,7 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 +-----------Homo_sapiens
 | (Node1)
-+-----------------------------------------------------------Mus_musculus
++----------------------------------------------------------Mus_musculus
 |
 |                                 +**Sus_scrofa
 |                    +------------| (Node6)
@@ -170,13 +170,13 @@ NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens' is drawn at root
 
 Tree in newick format:
 
-(Homo_sapiens:0.0087680996,Mus_musculus:0.0416322563,(((((Sus_scrofa:0.0003560311,Phacochoerus_africanus:0.0003664481)Node6:0.0093275923,((((((((Bos_taurus:0.0000009963,Bos_indicus:0.0000009963)Node14:0.0000009963,(Bos_grunniens:0.0010737132,(Bison_bison:0.0000009963,Bison_bonasus:0.0000009963)Node16:0.0000009963)Node15:0.0000009963)Node13:0.0021642426,Bubalus_bubalis:0.0014382791)Node12:0.0007352924,(Capra_hircus:0.0000009963,Ovis_aries:0.0003589980)Node17:0.0018361868)Node11:0.0003056147,Moschus_berezovskii:0.0040212103)Node10:0.0006349849,(Cervus_elaphus:0.0010820681,Odocoileus_virginianus:0.0007160466)Node18:0.0012038457)Node9:0.0000009963,Giraffa_tippelskirchi:0.0012291654)Node8:0.0056223424,(((Tursiops_truncatus:0.0022027557,Delphinapterus_leucas:0.0021897982)Node21:0.0036922526,Balaenoptera_musculus:0.0021957421)Node20:0.0041496447,Hippopotamus_amphibius:0.0082041308)Node19:0.0008778477)Node7:0.0017717977)Node5:0.0006599848,(((Camelus_ferus:0.0000009963,Camelus_bactrianus:0.0000009963)Node24:0.0000009963,Camelus_dromedarius:0.0007203733)Node23:0.0015089565,((Vicugna_pacos:0.0000009963,(Lama_guanicoe:0.0000009963,Lama_glama:0.0000009963)Node27:0.0000009963)Node26:0.0000009963,Vicugna_vicugna:0.0003605236)Node25:0.0017821684)Node22:0.0084881886)Node4:0.0042906232,Myotis_myotis:0.0147828910)Node3:0.0004841258,((Equus_caballus:0.0039510453,Ceratotherium_simum:0.0022661011)Node29:0.0035228188,((Canis_lupus_familiaris:0.0040854194,Felis_catus:0.0069260729)Node31:0.0027306505,Manis_javanica:0.0200723494)Node30:0.0008372983)Node28:0.0000009963)Node2:0.0063421744)Node1;
+(Homo_sapiens:0.0087680968,Mus_musculus:0.0416322409,(((((Sus_scrofa:0.0003560316,Phacochoerus_africanus:0.0003664484)Node6:0.0093275896,((((((((Bos_taurus:0.0000009963,Bos_indicus:0.0000009963)Node14:0.0000009963,(Bos_grunniens:0.0010737130,(Bison_bison:0.0000009963,Bison_bonasus:0.0000009963)Node16:0.0000009963)Node15:0.0000009963)Node13:0.0021642420,Bubalus_bubalis:0.0014382788)Node12:0.0007352923,(Capra_hircus:0.0000009963,Ovis_aries:0.0003589987)Node17:0.0018361865)Node11:0.0003056146,Moschus_berezovskii:0.0040212095)Node10:0.0006349847,(Cervus_elaphus:0.0010820678,Odocoileus_virginianus:0.0007160465)Node18:0.0012038453)Node9:0.0000009963,Giraffa_tippelskirchi:0.0012291649)Node8:0.0056223409,(((Tursiops_truncatus:0.0022027551,Delphinapterus_leucas:0.0021897975)Node21:0.0036922514,Balaenoptera_musculus:0.0021957415)Node20:0.0041496435,Hippopotamus_amphibius:0.0082041286)Node19:0.0008778473)Node7:0.0017717970)Node5:0.0006599849,(((Camelus_ferus:0.0000009963,Camelus_bactrianus:0.0000009963)Node24:0.0000009963,Camelus_dromedarius:0.0007203730)Node23:0.0015089560,((Vicugna_pacos:0.0000009963,(Lama_guanicoe:0.0000009963,Lama_glama:0.0000009963)Node27:0.0000009963)Node26:0.0000009963,Vicugna_vicugna:0.0003605238)Node25:0.0017821677)Node22:0.0084881856)Node4:0.0042906212,Myotis_myotis:0.0147828858)Node3:0.0004841261,((Equus_caballus:0.0039510435,Ceratotherium_simum:0.0022661001)Node29:0.0035228174,((Canis_lupus_familiaris:0.0040854172,Felis_catus:0.0069260698)Node31:0.0027306495,Manis_javanica:0.0200723398)Node30:0.0008372980)Node28:0.0000009963)Node2:0.0063421714)Node1;
 
 ALISIM COMMAND
 --------------
 To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
 
---alisim simulated_MSA -t /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ITPR2.treefile -m "JTT+R3{0.77367,1.93252e-15,0.214667,3.25633,0.0116632,25.8056}" --length 2701
+--alisim simulated_MSA -t /mnt/c/Users/ErikJ/Proyecto_ejecutar/bioinformatica_OE1/ampliacion_bovidos/ampliacion_taxones/sustituciones/asr/ITPR2.treefile -m "JTT+R3{0.773671,1.93221e-15,0.214666,3.25634,0.0116631,25.8056}" --length 2701
 
 To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
 
@@ -191,7 +191,7 @@ For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
 TIME STAMP
 ----------
 
-Date and time: Sun Dec 13 16:32:24 2026
-Total CPU time used: 8.50826 seconds (0h:0m:8s)
-Total wall-clock time used: 59.3574 seconds (0h:0m:59s)
+Date and time: Sun Dec 13 19:18:15 2026
+Total CPU time used: 10.1973 seconds (0h:0m:10s)
+Total wall-clock time used: 73.1631 seconds (0h:1m:13s)
 

@@ -1,0 +1,177 @@
+== ACTL7A Tursiops_truncatus  (CDS de la matriz 1257 nt)
+   ACTL7A         XP_033715171.2   exones=1   NC_047039.1      CDS_vs_matriz=identico
+   LOC117310192   XP_033705185.1   exones=2   NC_047055.1      CDS_vs_matriz=long 1374 vs 1257
+== ACTL7A Delphinapterus_leucas  (CDS de la matriz 1299 nt)
+   ACTL7A         XP_022433680.1   exones=1   NC_143134.1      CDS_vs_matriz=identico
+   LOC111171178   XP_022422513.2   exones=2   NC_143150.1      CDS_vs_matriz=long 1563 vs 1299
+   LOC149744312   XP_089760593.1   exones=2   NC_143150.1      CDS_vs_matriz=long 1524 vs 1299
+== ACTL9 Equus_caballus  (CDS de la matriz 0 nt)
+   LOC100064595   XP_005614791.2   exones=1   NC_091690.1      CDS_vs_matriz=?
+   LOC111774307   XP_023501301.2   exones=1   NC_091690.1      CDS_vs_matriz=?
+   LOC100064420   XP_014597106.3   exones=1   NC_091690.1      CDS_vs_matriz=?
+== CALM1 Ovis_aries  (CDS de la matriz 447 nt)
+   CALM1          XP_060274471.1   exones=5   NC_056060.1      CDS_vs_matriz=long 606 vs 447
+   LOC121820456   XP_042110915.1   exones=1   NC_056063.1      CDS_vs_matriz=long 450 vs 447
+== CALM1 Bos_indicus  (CDS de la matriz 447 nt)
+   CALM1          XP_070654120.1   exones=6   NC_091769.1      CDS_vs_matriz=long 489 vs 447
+   LOC109554623   XP_070639359.1   exones=1   NC_091788.1      CDS_vs_matriz=long 450 vs 447
+   LOC109572398   XP_070628244.1   exones=1   NC_091777.1      CDS_vs_matriz=long 531 vs 447
+   LOC109575003   XP_019838629.1   exones=1   NC_091779.1      CDS_vs_matriz=long 450 vs 447
+== CALM1 Bubalus_bubalis  (CDS de la matriz 447 nt)
+   CALM1          XP_044780554.1   exones=5   NC_059167.1      CDS_vs_matriz=long 453 vs 447
+   LOC102393421   XP_006043080.2   exones=1   NC_059164.1      CDS_vs_matriz=long 450 vs 447
+   LOC102403292   XP_006048328.3   exones=1   NC_059162.1      CDS_vs_matriz=long 537 vs 447
+   LOC123466194   XP_045022703.1   exones=1   NC_059165.1      CDS_vs_matriz=long 450 vs 447
+== CALM1 Phacochoerus_africanus  (CDS de la matriz 447 nt)
+   CALM1          XP_047650824.1   exones=6   NC_062552.1      CDS_vs_matriz=identico
+   LOC125133671   XP_047648031.1   exones=1   NC_062544.1      CDS_vs_matriz=long 546 vs 447
+== CALM1 Hippopotamus_amphibius  (CDS de la matriz 447 nt)
+   CALM1          XP_057587416.1   exones=6   NC_080189.1      CDS_vs_matriz=identico
+   LOC130829335   XP_057551714.1   exones=1   NC_080194.1      CDS_vs_matriz=long 450 vs 447
+   LOC130829336   XP_057551715.1   exones=1   NC_080194.1      CDS_vs_matriz=long 450 vs 447
+   LOC130833026   XP_057558178.1   exones=1   NC_080186.1      CDS_vs_matriz=long 450 vs 447
+   LOC130833805   XP_057559837.1   exones=1   NC_080197.1      CDS_vs_matriz=long 450 vs 447
+   LOC130849427   XP_057584295.1   exones=1   NC_080188.1      CDS_vs_matriz=long 450 vs 447
+   LOC130853096   XP_057590270.1   exones=1   NC_080190.1      CDS_vs_matriz=long 450 vs 447
+   LOC130853524   XP_057591536.1   exones=1   NC_080190.1      CDS_vs_matriz=identico
+   LOC130853788   XP_057592101.1   exones=1   NC_080190.1      CDS_vs_matriz=long 450 vs 447
+   LOC130858020   XP_057599752.1   exones=1   NC_080186.1      CDS_vs_matriz=identico
+== CALM1 Balaenoptera_musculus  (CDS de la matriz 447 nt)
+   CALM1          XP_036697558.1   exones=6   NC_045786.1      CDS_vs_matriz=identico
+   LOC118883503   XP_036686321.1   exones=1   NC_045801.1      CDS_vs_matriz=long 450 vs 447
+== CALM1 Cervus_elaphus  (CDS de la matriz 447 nt)
+   CALM1          XP_043774911.1   exones=5   NC_057826.1      CDS_vs_matriz=long 453 vs 447
+   LOC122689191   XP_043751332.1   exones=3   NC_057818.1      CDS_vs_matriz=long 450 vs 447
+   LOC122694071   XP_043758284.1   exones=3   NC_057819.1      CDS_vs_matriz=long 450 vs 447
+   LOC122700458   XP_043769298.1   exones=1   NC_057823.1      CDS_vs_matriz=identico
+== CALM1 Odocoileus_virginianus  (CDS de la matriz 447 nt)
+   CALM1          XP_020756439.1   exones=6   NC_069679.1      CDS_vs_matriz=long 453 vs 447
+   LOC110129475   XP_070307816.1   exones=1   NC_069675.1      CDS_vs_matriz=long 450 vs 447
+   LOC110150280   XP_070319817.1   exones=1   NW_027224322.1   CDS_vs_matriz=long 450 vs 447
+   LOC139033498   XP_070318808.1   exones=1   NW_027224274.1   CDS_vs_matriz=long 342 vs 447
+   LOC139039100   XP_070335414.1   exones=1   NC_069690.1      CDS_vs_matriz=long 450 vs 447
+== CCNB1 Bos_taurus  (CDS de la matriz 1281 nt)
+   CCNB1          NP_001039337.1   exones=9   NC_037347.1      CDS_vs_matriz=identico
+   LOC132345077   XP_059741820.1   exones=2   NC_037331.1      CDS_vs_matriz=long 1284 vs 1281
+== CCNB1 Capra_hircus  (CDS de la matriz 1281 nt)
+   CCNB1          XP_005694663.1   exones=9   NC_030827.1      CDS_vs_matriz=identico
+   LOC102187875   XP_017913975.1   exones=1   NC_030821.1      CDS_vs_matriz=long 1284 vs 1281
+== CCNB1 Ovis_aries  (CDS de la matriz 1281 nt)
+   CCNB1          XP_060256319.1   exones=8   NC_056069.1      CDS_vs_matriz=long 1287 vs 1281
+   LOC114117819   XP_042087307.1   exones=1   NC_056067.1      CDS_vs_matriz=long 1125 vs 1281
+   LOC121819207   XP_060270209.1   exones=1   NC_056056.1      CDS_vs_matriz=long 726 vs 1281
+   LOC101102473   XP_042103485.1   exones=1   NC_056056.1      CDS_vs_matriz=long 402 vs 1281
+== CCNB1 Hippopotamus_amphibius  (CDS de la matriz 1299 nt)
+   CCNB1          XP_057597903.1   exones=9   NC_080186.1      CDS_vs_matriz=identico
+   LOC130854537   XP_057593446.1   exones=3   NC_080186.1      CDS_vs_matriz=long 1302 vs 1299
+   LOC130860022   XP_057603717.1   exones=2   NC_080186.1      CDS_vs_matriz=long 1191 vs 1299
+== CCNB1 Balaenoptera_musculus  (CDS de la matriz 1500 nt)
+   CCNB1          XP_036701323.1   exones=9   NC_045787.1      CDS_vs_matriz=identico
+   LOC118894457   XP_036706639.1   exones=3   NC_045788.1      CDS_vs_matriz=long 1596 vs 1500
+== CCNB1 Cervus_elaphus  (CDS de la matriz 1281 nt)
+   CCNB1          XP_043743491.1   exones=9   NC_057839.1      CDS_vs_matriz=identico
+   LOC122689579   XP_043752094.1   exones=1   NC_057848.1      CDS_vs_matriz=long 1269 vs 1281
+== CCNB1 Canis_lupus_familiaris  (CDS de la matriz 1275 nt)
+   CCNB1          XP_038325892.1   exones=9   NC_049262.1      CDS_vs_matriz=identico
+   LOC487020      XP_038297406.1   exones=1   NC_051833.1      CDS_vs_matriz=long 1284 vs 1275
+   LOC119875895   XP_038381397.1   exones=1   NW_023332716.1   CDS_vs_matriz=long 1278 vs 1275
+== CCNB1 Felis_catus  (CDS de la matriz 1281 nt)
+   CCNB1          XP_044917590.1   exones=9   NC_058368.1      CDS_vs_matriz=long 1344 vs 1281
+   LOC102900567   XP_044915337.1   exones=2   NC_058373.1      CDS_vs_matriz=long 1143 vs 1281
+== CDC20 Camelus_ferus  (CDS de la matriz 1497 nt)
+   CDC20          XP_032349945.1   exones=11  NC_045708.1      CDS_vs_matriz=identico
+   LOC102520297   XP_032323440.1   exones=2   NC_045720.1      CDS_vs_matriz=long 1029 vs 1497
+== CDC20 Camelus_dromedarius  (CDS de la matriz 1497 nt)
+   CDC20          XP_010980620.1   exones=11  NC_087449.1      CDS_vs_matriz=identico
+   LOC105096471   XP_064332722.1   exones=2   NC_087455.1      CDS_vs_matriz=long 1041 vs 1497
+== CDC20 Cervus_elaphus  (CDS de la matriz 1497 nt)
+   CDC20          XP_043734596.1   exones=10  NC_057834.1      CDS_vs_matriz=identico
+   LOC122703447   XP_043773672.1   exones=1   NC_057825.1      CDS_vs_matriz=long 1500 vs 1497
+== CDK1 Tursiops_truncatus  (CDS de la matriz 891 nt)
+   CDK1           XP_004323969.1   exones=8   NC_047049.1      CDS_vs_matriz=identico
+   LOC117312218   XP_033712237.1   exones=1   NC_047037.1      CDS_vs_matriz=identico
+== CDK1 Cervus_elaphus  (CDS de la matriz 891 nt)
+   CDK1           XP_043782432.1   exones=8   NC_057829.1      CDS_vs_matriz=identico
+   LOC122675922   XP_043731049.1   exones=2   NC_057833.1      CDS_vs_matriz=identico
+   LOC122686155   XP_043747214.1   exones=2   NC_057843.1      CDS_vs_matriz=long 894 vs 891
+== FBXO43 Ovis_aries  (CDS de la matriz 2022 nt)
+   FBXO43         XP_042110513.1   exones=4   NC_056062.1      CDS_vs_matriz=identico
+   RGS22          XP_060249865.1   exones=27  NC_056062.1      CDS_vs_matriz=long 3999 vs 2022
+== MARCKS Canis_lupus_familiaris  (CDS de la matriz 1068 nt)
+   MARCKS         XP_038348607.1   exones=3   NC_049272.1      CDS_vs_matriz=long 1056 vs 1068
+   LOC119872314   XP_038336310.1   exones=5   NC_049266.1      CDS_vs_matriz=long 624 vs 1068
+== WEE2 Capra_hircus  (CDS de la matriz 1698 nt)
+   WEE2           XP_005679592.2   exones=11  NC_030811.1      CDS_vs_matriz=identico
+   LOC102176379   XP_017894830.1   exones=1   NC_030831.1      CDS_vs_matriz=long 1701 vs 1698
+
+#### identidad de nucleotidos (NW) en los casos no identicos
+== CALM1 Ovis_aries
+   CALM1          exones=5   603 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 156 nt en huecos
+   LOC121820456   exones=1   447 nt  identidad_nt=0.8386 sobre 446 nt alineados, 72 diferencias, 2 nt en huecos
+== CALM1 Bos_indicus
+   CALM1          exones=6   486 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 39 nt en huecos
+   LOC109554623   exones=1   447 nt  identidad_nt=0.9575 sobre 447 nt alineados, 19 diferencias, 0 nt en huecos
+   LOC109572398   exones=1   528 nt  identidad_nt=0.8072 sobre 446 nt alineados, 86 diferencias, 83 nt en huecos
+   LOC109575003   exones=1   447 nt  identidad_nt=0.8072 sobre 446 nt alineados, 86 diferencias, 2 nt en huecos
+== CALM1 Bubalus_bubalis
+   CALM1          exones=5   450 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 3 nt en huecos
+   LOC102393421   exones=1   447 nt  identidad_nt=0.9866 sobre 447 nt alineados, 6 diferencias, 0 nt en huecos
+   LOC102403292   exones=1   534 nt  identidad_nt=0.8408 sobre 446 nt alineados, 71 diferencias, 89 nt en huecos
+   LOC123466194   exones=1   447 nt  identidad_nt=0.8341 sobre 446 nt alineados, 74 diferencias, 2 nt en huecos
+== CALM1 Cervus_elaphus
+   CALM1          exones=5   450 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 3 nt en huecos
+   LOC122689191   exones=3   447 nt  identidad_nt=0.9888 sobre 447 nt alineados, 5 diferencias, 0 nt en huecos
+   LOC122694071   exones=3   447 nt  identidad_nt=0.8274 sobre 446 nt alineados, 77 diferencias, 2 nt en huecos
+   LOC122700458   exones=1   447 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 0 nt en huecos
+== CALM1 Odocoileus_virginianus
+   CALM1          exones=6   450 nt  identidad_nt=1.0000 sobre 447 nt alineados, 0 diferencias, 3 nt en huecos
+   LOC110129475   exones=1   447 nt  identidad_nt=0.8251 sobre 446 nt alineados, 78 diferencias, 2 nt en huecos
+   LOC110150280   exones=1   447 nt  identidad_nt=0.8296 sobre 446 nt alineados, 76 diferencias, 2 nt en huecos
+   LOC139033498   exones=1   339 nt  identidad_nt=0.8437 sobre 339 nt alineados, 53 diferencias, 108 nt en huecos
+   LOC139039100   exones=1   447 nt  identidad_nt=0.9978 sobre 447 nt alineados, 1 diferencias, 0 nt en huecos
+== CCNB1 Ovis_aries
+   CCNB1          exones=8   1284 nt  identidad_nt=0.9678 sobre 1273 nt alineados, 41 diferencias, 19 nt en huecos
+   LOC114117819   exones=1   1122 nt  identidad_nt=0.9893 sobre 1122 nt alineados, 12 diferencias, 159 nt en huecos
+   LOC121819207   exones=1   723 nt  identidad_nt=0.9986 sobre 723 nt alineados, 1 diferencias, 558 nt en huecos
+   LOC101102473   exones=1   399 nt  identidad_nt=0.9975 sobre 399 nt alineados, 1 diferencias, 882 nt en huecos
+== CCNB1 Felis_catus
+   CCNB1          exones=9   1341 nt  identidad_nt=1.0000 sobre 1281 nt alineados, 0 diferencias, 60 nt en huecos
+   LOC102900567   exones=2   1140 nt  identidad_nt=0.9658 sobre 1139 nt alineados, 39 diferencias, 143 nt en huecos
+== MARCKS Canis_lupus_familiaris
+   MARCKS         exones=3   1053 nt  identidad_nt=0.9980 sobre 1023 nt alineados, 2 diferencias, 75 nt en huecos
+   LOC119872314   exones=5   621 nt  identidad_nt=0.7633 sobre 621 nt alineados, 147 diferencias, 447 nt en huecos
+
+#### CALM1 de la matriz frente a CALM1/2/3 de la especie (identidad nt)
+Bos_taurus       CALM1: 1.000  CALM2: 0.809  CALM3: 0.870
+Bos_indicus      CALM1: 1.000  CALM2: 0.809  CALM3: 0.870
+Bos_grunniens    CALM1: 1.000  CALM2: 0.830  CALM3: 0.848
+Bubalus_bubalis  CALM1: 1.000  CALM2: 0.836  CALM3: 0.850
+Bison_bison      CALM1: sin 149 aa  CALM2: sin 149 aa  CALM3: sin 149 aa
+Capra_hircus     CALM1: 1.000  CALM2: 0.830  CALM3: 0.852
+Ovis_aries       CALM1: 1.000  CALM2: 0.841  CALM3: 0.843
+Homo_sapiens     CALM1: 1.000  CALM2: 0.852  CALM3: 0.819
+Sus_scrofa       CALM1: 1.000  CALM2: 0.845  CALM3: 0.814
+Cervus_elaphus   CALM1: 1.000  CALM2: 0.836  CALM3: 0.841
+
+#### taxones sin anotacion frente a su pariente (identidad nt, alineamiento de codones filtrado)
+ACTL7A    Vicugna_vicugna=0.9970  Lama_guanicoe=1.0000  Lama_glama=0.9992  Bison_bonasus=1.0000
+ACTL9     Vicugna_vicugna=0.9952  Lama_guanicoe=0.9976  Lama_glama=0.9976  Bison_bonasus=1.0000
+ATP2A2    Vicugna_vicugna=0.9993  Lama_guanicoe=0.9993  Lama_glama=0.9993  Bison_bonasus=0.9993
+ATP2B1    Vicugna_vicugna=0.9992  Lama_guanicoe=0.9986  Lama_glama=0.9989  Bison_bonasus=0.9992
+CALM1     Vicugna_vicugna=1.0000  Lama_guanicoe=1.0000  Lama_glama=1.0000  Bison_bonasus=0.9977
+CAMK2G    Vicugna_vicugna=1.0000  Lama_guanicoe=0.9994  Lama_glama=0.9994  Bison_bonasus=0.9994
+CCNB1     Vicugna_vicugna=1.0000  Lama_guanicoe=0.9992  Lama_glama=0.9992  Bison_bonasus=0.9992
+CDC20     Vicugna_vicugna=1.0000  Lama_guanicoe=0.9993  Lama_glama=1.0000  Bison_bonasus=1.0000
+CDK1      Vicugna_vicugna=1.0000  Lama_guanicoe=1.0000  Lama_glama=1.0000  Bison_bonasus=1.0000
+FBXO43    Vicugna_vicugna=0.9960  Lama_guanicoe=0.9980  Lama_glama=0.9995  Bison_bonasus=0.9995
+ITPR1     Vicugna_vicugna=0.9975  Lama_guanicoe=0.9991  Lama_glama=0.9986  Bison_bonasus=0.9985
+ITPR2     Vicugna_vicugna=0.9981  Lama_guanicoe=0.9981  Lama_glama=0.9985  Bison_bonasus=0.9984
+ITPR3     Vicugna_vicugna=0.9979  Lama_guanicoe=0.9975  Lama_glama=0.9977  Bison_bonasus=0.9977
+MARCKS    Vicugna_vicugna=1.0000  Lama_guanicoe=0.9990  Lama_glama=0.9990  Bison_bonasus=0.9990
+ORAI1     Vicugna_vicugna=0.9978  Lama_guanicoe=0.9989  Lama_glama=0.9989  Bison_bonasus=0.9967
+PLCZ1     Vicugna_vicugna=0.9968  Lama_guanicoe=0.9989  Lama_glama=0.9995  Bison_bonasus=0.9989
+PLK1      Vicugna_vicugna=0.9972  Lama_guanicoe=0.9967  Lama_glama=0.9956  Bison_bonasus=0.9989
+STIM1     Vicugna_vicugna=0.9966  Lama_guanicoe=0.9985  Lama_glama=1.0000  Bison_bonasus=0.9976
+STIMATE   Vicugna_vicugna=0.9989  Lama_guanicoe=1.0000  Lama_glama=1.0000  Bison_bonasus=1.0000
+WBP2NL    Vicugna_vicugna=0.9977  Lama_guanicoe=0.9988  Lama_glama=0.9988  Bison_bonasus=0.9977
+WEE2      Vicugna_vicugna=0.9988  Lama_guanicoe=0.9959  Lama_glama=0.9988  Bison_bonasus=0.9988

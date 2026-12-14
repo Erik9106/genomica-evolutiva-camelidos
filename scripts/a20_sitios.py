@@ -1,5 +1,8 @@
 """a20. Sitios que sostienen las senales de STIM1 y WEE2 (modelo C de clados de codeml y RELAX de HyPhy).
 
+Uso:  python a20_sitios.py                 STIM1 y WEE2 -> SITIOS.md
+      python a20_sitios.py CDC20 ATP2A2    otros genes  -> SITIOS_CDC20_ATP2A2.md (anadido en la revision del paso 8)
+
 Para cada gen:
   codeml   mejor replica de CmC y de M2a_rel (mayor lnL). lnf da la lnL de cada patron de columna; se asigna a cada
            codon por su patron (los codones de las 33 especies en el orden del alineamiento). La contribucion del
@@ -23,7 +26,7 @@ cada grupo. Controles de calidad y de linaje:
 
 Salidas en piloto_seleccion/resultados/sitios/: <GEN>_sitios.csv (todos los codones) y SITIOS.md.
 """
-import csv, json, math, re
+import csv, json, math, re, sys
 from collections import Counter
 from comun import R, fasta, tr
 import itertools
@@ -31,7 +34,7 @@ from a12_clados import CAM, BOV, ART, RUM
 
 P = R / "piloto_seleccion"
 OUT = P / "resultados/sitios"
-GENES = ["STIM1", "WEE2"]
+GENES = sys.argv[1:] or ["STIM1", "WEE2"]
 TOP = 15
 
 
@@ -140,7 +143,7 @@ if __name__ == "__main__":
     aberr = leer_csv(R / "alineamientos/tramos_aberrantes.csv")
     marco = leer_csv(R / "alineamientos/tramos_marco.csv")
     corr = leer_csv(R / "seleccion/correcciones_genoma.csv")
-    md = ["# Sitios que sostienen las señales de *STIM1* y *WEE2*", "",
+    md = ["# Sitios que sostienen las señales de " + " y ".join(f"*{g}*" for g in GENES), "",
           "Generado por `scripts/a20_sitios.py`. Contribución por sitio al LRT del modelo C de clados (CmC frente a M2a_rel, "
           "mejor réplica de cada uno) y evidence ratio por sitio de RELAX (2 ln ER). Posición = codón del alineamiento filtrado "
           "(`piloto_seleccion/entradas/<GEN>.phy`), contado desde 1. Grupos: Cam = Camelidae (7), Bov = Bovidae (8), "
@@ -150,9 +153,14 @@ if __name__ == "__main__":
           "*B. grunniens*; Bbis y Bbon = *Bison bison* y *B. bonasus*; Bbub = *Bubalus bubalis*; Chir = *Capra hircus*; "
           "Oari = *Ovis aries*.", ""]
     for g in GENES:
+        # codones de la entrada de codeml (entradas/<GEN>.phy), la que vieron codeml y RELAX; se avisa si la matriz
+        # cambio despues (ATP2A2: a24 enmascaro 6 codones de C. ferus despues de la corrida completa)
+        filas_phy = [l.split() for l in (P / f"entradas/{g}.phy").read_text().split("\n")[1:] if l.strip()]
+        orden = [x[0] for x in filas_phy]
+        seqs = {x[0]: x[1] for x in filas_phy}
         aln = fasta(R / f"alineamientos/{g}.codon.filt.fasta")
-        orden = [l.split()[0] for l in (P / f"entradas/{g}.phy").read_text().split("\n")[1:] if l.strip()]
-        seqs = {k: aln[k].upper() for k in orden}
+        dif_matriz = {k: [i // 3 + 1 for i in range(0, len(seqs[k]), 3) if aln[k].upper()[i:i + 3] != seqs[k][i:i + 3]]
+                      for k in orden if aln[k].upper() != seqs[k]}
         L = len(next(iter(seqs.values()))) // 3
         col = [{k: seqs[k][3 * i:3 * i + 3] for k in orden} for i in range(L)]
         (lc, dc), (lm, dm) = mejor(g, "CmC"), mejor(g, "M2a_rel")
@@ -224,6 +232,8 @@ if __name__ == "__main__":
                f"- **Coinciden** {len(top_c & top_r)} de los {TOP} sitios principales de cada prueba.",
                f"- **Cambios de aminoácido exclusivos** (residuo que solo tiene el grupo): Camelidae {cam_exc} sitios, Bovidae {bov_exc}. "
                f"**Sitios variables dentro del grupo:** Camelidae {cam_var}, Bovidae {bov_var}.",
+               "- **Entrada de codeml frente a la matriz actual:** " + ("; ".join(f"{k}, codones {' '.join(map(str, v))} distintos "
+               "(corrección posterior a la corrida)" for k, v in dif_matriz.items()) or "idénticas") + ".",
                "- **Correcciones desde el genoma en este gen:** " + ("; ".join(f"{c['taxon']} ({c['cambios (aa-codon-aa; sinN = sinonimo)']})" for c in corr_g) or "ninguna") + ".",
                "", f"### Los {TOP} sitios que más aportan al LRT de CmC", "",
                "| Pos | Aporte | NEB clase 2 | RELAX 2 ln ER | Cam | Camélidos con el residuo minoritario | Bov | Resto | Marcas |", "|---|---|---|---|---|---|---|---|---|"]
@@ -254,4 +264,4 @@ if __name__ == "__main__":
         md.append("")
         print(g, f"LRT {tot_c:.2f}", f"top1 {pos_c[0]['delta_LRT_CmC']:.2f}", f"top5 {acum(pos_c, 'delta_LRT_CmC', 5):.2f}",
               f"n>0.1 {n_pos}", f"relax n>0.1 {n_r}", f"coinciden {len(top_c & top_r)}", f"cam_exc {cam_exc} bov_exc {bov_exc}")
-    (OUT / "SITIOS.md").write_text("\n".join(md), encoding="utf-8", newline="\n")
+    (OUT / ("SITIOS.md" if sys.argv[1:] in ([], ["STIM1", "WEE2"]) else f"SITIOS_{'_'.join(GENES)}.md")).write_text("\n".join(md), encoding="utf-8", newline="\n")

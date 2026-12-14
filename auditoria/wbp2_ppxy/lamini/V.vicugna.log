@@ -1,0 +1,9 @@
+[M::mp_ntseq_read@0.003*0.55] read 37923 bases in 1 contigs
+[M::mp_idx_build@0.004*0.50] 298 blocks
+[M::mp_idx_build@0.006*0.61] collected syncmers
+[M::mp_idx_build@0.071*0.97] 24618 kmer-block pairs
+[M::mp_idx_print_stat] 23664 distinct k-mers; mean occ of infrequent k-mers: 1.04; 0 frequent k-mers accounting for 0 occurrences
+[M::worker_pipeline::0.080*0.91] mapped 1 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /home/erikj/micromamba/envs/camelidos/bin/miniprot -t 2 -N 0 --gff --trans V.vicugna.region.fna alpaca_X1.faa
+[M::main] Real time: 0.088 sec; CPU: 0.077 sec; Peak RSS: 0.066 GB
