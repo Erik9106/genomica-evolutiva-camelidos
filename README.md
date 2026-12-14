@@ -27,10 +27,7 @@ El cuaderno de laboratorio completo, con cada decisión y cada número, está en
 
 ---
 
-## E · Para quién es este texto
-
-Está escrito para alguien con nociones básicas de biología molecular (qué es un gen, una proteína, una mutación) que
-no trabaja en evolución molecular. Las ideas que hacen falta:
+## Diccionario de términos
 
 | Término | Qué significa aquí |
 |---|---|
@@ -55,7 +52,7 @@ no trabaja en evolución molecular. Las ideas que hacen falta:
 | Modulación y lectura | *CALM1*, *MARCKS*, *CAMK2G* | Traducen la frecuencia de las oscilaciones en señales para la célula |
 | Salida del arresto | *CCNB1*, *CDK1*, *CDC20*, *FBXO43*, *WEE2*, *PLK1* | Desmontan el freno del ciclo celular del óvulo |
 
-## P · Por qué los camélidos y por qué tantas especies
+## Por qué los camélidos y por qué tantas especies
 
 **Los camélidos son una rama aislada y antigua de los mamíferos con pezuña.** Dromedarios, camellos, llamas, alpacas,
 guanacos y vicuñas son lo único que queda de un linaje (Tylopoda) que se separó del resto de los artiodáctilos hace
@@ -74,7 +71,7 @@ la vaca, puede que el cambio esté en la vaca. Por eso la matriz reúne:
 camélidos, qué elementos funcionales ganaron o perdieron, y cambió en ellos la intensidad de la selección (más
 restricción, relajación o selección positiva) en comparación con los bóvidos?
 
-## I · Lo que encontramos
+## Lo hallazgos
 
 ### 1. Los camélidos tienen cambios propios, pero son puntuales
 
@@ -132,7 +129,7 @@ genes más largos y tres variantes de ASTRAL): los camélidos son el grupo herma
 murciélago, que no afecta a las ramas estudiadas. La alpaca aparece junto a las llamas en vez de junto a la vicuña,
 la huella conocida del cruce histórico entre llamas y alpacas.
 
-## C · Qué significa y qué queda abierto
+## Qué significa y qué queda abierto
 
 **Para la biología de los camélidos.** La activación del óvulo es una maquinaria muy conservada, y en los camélidos
 también. Sus cambios propios son sustituciones puntuales en unas pocas proteínas, no un cambio de régimen selectivo.
