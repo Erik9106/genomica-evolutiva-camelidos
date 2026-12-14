@@ -10,7 +10,7 @@ piloto_seleccion/relax/*.relax.json y los registros de tiempo (registro/*.tsv). 
   relax.csv             k, LRT, p y q (BH), lnL, segundos
   tiempos.csv           segundos por analisis y factor frente al mismo analisis del OE1 con 14 taxones
                         (rehacer/paquete_codeml/<GEN>/<M0|dosratios|M2a>_r0/salida.txt, solo lectura)
-  RESUMEN.md            tablas legibles, avance del piloto y extrapolacion a la corrida completa
+  RESUMEN.md            tablas de resultados (codeml, convergencia de las replicas y RELAX)
 Chi-cuadrado con 2 g. l.: p = exp(-LRT/2). Se usa solo la biblioteca estandar.
 """
 import csv, json, math, re, statistics
@@ -176,21 +176,15 @@ if __name__ == "__main__":
     # ---- RESUMEN.md
     ent = (P / "registro/entorno.txt").read_text().strip().split("\n")
     completo = hechos == len(tareas) and all(f["estado"] == "ok" for f in rel)
-    L = ["# Selección: codeml y RELAX sobre la matriz de 33 taxones (piloto de 7 h y corrida completa)", "",
-         "Generado por `scripts/a18_resumir_piloto.py` a partir de `piloto_seleccion/registro/` y de las salidas de codeml",
-         "y HyPhy. Diseño, árboles y ajustes en `scripts/a17_preparar_seleccion.py`; ejecución en `scripts/a17_piloto_wsl.sh`.",
-         "Réplicas nuevas y cola de la corrida completa en `scripts/a19_preparar_completo.py` y `scripts/a19_completo_wsl.sh`.", "",
-         "## Ejecución", "", "```", *ent, "```", "",
-         f"- codeml: **{hechos} de {len(tareas)}** análisis terminados (estados en `resultados/codeml_replicas.csv`).",
-         f"- RELAX: **{sum(1 for f in rel if f['estado'] == 'ok')} de {len(rel)}** genes terminados.", ""]
-    if factores:
-        L += ["### Tiempo frente al OE1 (14 taxones, mismo análisis y gen)", "", "| Análisis | Genes | Factor mediano | Intervalo |", "|---|---|---|---|"]
-        for a, v in factores.items():
-            L.append(f"| {a} (OE1: {EQUIV_OE1[a]}) | {len(v)} | {statistics.median(v):.1f} | {min(v):.1f}-{max(v):.1f} |")
-        L += ["", "CmC se compara con M2a del OE1 (no se corrió CmC con 14 taxones): es una referencia, no un factor exacto.", ""]
+    # RESUMEN.md solo con resultados; la ejecucion (horas, maquina, tiempos) queda en registro/ y tiempos.csv
+    L = ["# Selección natural: codeml y RELAX (21 genes, 33 taxones)", "",
+         "Generado por `scripts/a18_resumir_piloto.py` a partir de las salidas de codeml y HyPhy. Diseño y abreviaturas en",
+         "`LEEME.md` (sección 7). Ejecución: `registro/` y `resultados/tiempos.csv`.", "",
+         f"- codeml: **{hechos} de {len(tareas)}** análisis terminados (réplicas en `resultados/codeml_replicas.csv`).",
+         f"- RELAX: **{sum(1 for f in rel if f['estado'] == 'ok')} de {len(rel)}** genes terminados.",
+         "- *ATP2A2*: su CmC significativo es un artefacto de isoformas (último codón no homólogo; `LEEME.md`, sección 7).", ""]
     if falta:
-        L += [f"**Lo que falta de codeml** ({len(falta)} análisis) se estima en {cpu_falta / 3600:.1f} CPU-h "
-              f"(mediana de segundos por codón de cada análisis), unas {cpu_falta / 3600 / 14:.1f} h de reloj con 14 procesos.", ""]
+        L += [f"**Faltan {len(falta)} análisis de codeml.**", ""]
     L += ["## codeml", "", "Mejor réplica de cada modelo. LRT con 2 g. l.; q de Benjamini-Hochberg sobre los genes con la prueba completa.", "",
           "| Gen | ω M0 | ω fondo | ω troncal Camelidae | ω troncal Bovidae | p (q) ramas | ω2 CmC fondo / Camelidae / Bovidae | p (q) CmC | ω troncal Camelidae con T4 |",
           "|---|---|---|---|---|---|---|---|---|"]
@@ -209,9 +203,9 @@ if __name__ == "__main__":
           + (" (" + ", ".join(f"{g} {a}" for g, a in solas) + "). Si es CmC, su LRT frente a M2a_rel puede estar "
              "subestimado (la prueba es conservadora); si es M2a_rel, sobrestimado." if solas else "."), ""]
     L += ["## RELAX (prueba: Camelidae; referencia: Bovidae)", "", "k < 1: relajación en Camelidae respecto de Bovidae; k > 1: intensificación.", "",
-          "| Gen | Estado | k | LRT | p | q (BH) | Segundos |", "|---|---|---|---|---|---|---|"]
-    for f in rel:
-        L.append(f"| {f['gen']} | {f['estado']} | {fmt(f.get('k'), 3)} | {fmt(f.get('LRT'), 3)} | {fmt(f.get('p'), 3)} | {fmt(f.get('q'), 3)} | {fmt(f.get('segundos'))} |")
+          "| Gen | k | LRT | p | q (BH) |", "|---|---|---|---|---|"]
+    for f in sorted(rel, key=lambda f: f["gen"]):
+        L.append(f"| {f['gen']} | {fmt(f.get('k'), 3)} | {fmt(f.get('LRT'), 3)} | {fmt(f.get('p'), 3)} | {fmt(f.get('q'), 3)} |")
     L += ["", "Corrida completa: los q de BH se calculan sobre los 21 genes." if completo else
           "Corrida incompleta: los q se calculan solo sobre los genes terminados y cambiarán al completarla.", ""]
     (OUT / "RESUMEN.md").write_text("\n".join(L), encoding="utf-8", newline="\n")

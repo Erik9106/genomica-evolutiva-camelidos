@@ -99,7 +99,7 @@ if __name__ == "__main__":
     md = ["# Pruebas de sensibilidad de *STIM1* y *WEE2*", "",
           "Generado por `scripts/a22_resumir_sensibilidad.py`. Preparación en `scripts/a21_preparar_sensibilidad.py`; ejecución en "
           "`scripts/a21_sensibilidad_wsl.sh`; registro en `piloto_seleccion/sensibilidad/registro/`. Motivo: revisión de sitios "
-          "(`resultados/sitios/SITIOS.md`; LEEME, sección 6c).", "",
+          "(`resultados/sitios/SITIOS.md`; LEEME, sección 7).", "",
           "```", (S / "registro/entorno.txt").read_text().strip(), "```", ""]
 
     # ---- STIM1 sin alpaca: codeml

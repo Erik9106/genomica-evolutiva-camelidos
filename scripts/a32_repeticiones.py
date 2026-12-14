@@ -15,6 +15,8 @@ Pasos:
   python a26_sustituciones_linaje.py preparar; (WSL) a26_asr_wsl.sh; python a26_sustituciones_linaje.py leer
   python a18_resumir_piloto.py          resumen de los 21 genes (los 15 no repetidos conservan sus salidas)
   python a32_repeticiones.py diferencias  antes y despues: codeml, RELAX, concordancia y sustituciones
+Nota: las carpetas */anterior_a32/ se retiraron del repositorio despues de la comparacion; siguen en el commit
+df754cb. archivar, comparar y diferencias ya no se pueden repetir sin recuperarlas (git checkout df754cb -- ...).
 """
 import csv
 import hashlib

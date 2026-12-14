@@ -1,6 +1,6 @@
 # Pruebas de sensibilidad de *STIM1* y *WEE2*
 
-Generado por `scripts/a22_resumir_sensibilidad.py`. Preparación en `scripts/a21_preparar_sensibilidad.py`; ejecución en `scripts/a21_sensibilidad_wsl.sh`; registro en `piloto_seleccion/sensibilidad/registro/`. Motivo: revisión de sitios (`resultados/sitios/SITIOS.md`; LEEME, sección 6c).
+Generado por `scripts/a22_resumir_sensibilidad.py`. Preparación en `scripts/a21_preparar_sensibilidad.py`; ejecución en `scripts/a21_sensibilidad_wsl.sh`; registro en `piloto_seleccion/sensibilidad/registro/`. Motivo: revisión de sitios (`resultados/sitios/SITIOS.md`; LEEME, sección 7).
 
 ```
 inicio: 2026-12-13 13:13:44 -05   tope: 2026-12-14 01:13:44 -05
